@@ -129,12 +129,12 @@ Headings use Noto Serif and everything else uses Noto Sans. Every size comes fro
 | text-body-lg | 16px / 1.65 | 18px / 1.65 | 18px / 1.65 | 18px / 1.65 | Home feature card text from tablet upright up (team check, 26 November 2026), inner page text, the back link (founder decision) and the Contact form's labels, boxes, word counter and privacy note |
 | text-button | 19px bold / 1.2 | 19px bold / 1.2 | 19px bold / 1.2 | 19px bold / 1.2 | Every button, terracotta and olive (founder decision) |
 | text-body | 16px / 1.6 | 16px / 1.6 | 16px / 1.6 | 16px / 1.6 | Home text, the waitlist 'Email address' label, warnings, failure messages, 'Last updated', footer |
-| text-small | 16px | 16px | 16px | 16px | Copyright, pinyin and 'ALMOST THERE' (16px, founder decision, 28 November 2026). 'ALMOST THERE' is accent-active, never terracotta |
+| text-small | 14px | 14px | 14px | 14px | Pinyin on the Home phrase cards only (founder decision, 28 November 2026) |
 | text-chinese | 32px | 36px | 40px | 40px | Phrase cards. Inside sentences, match the sentence |
 
 - Weights are 400 for text and 500 for headings, banner and pinyin. Buttons, links, labels, warnings and FAQ questions use 700. Only those load (Noto Serif 500, Noto Sans 400, 500 and 700, Noto Sans TC and SC 400).
 - Chinese uses Noto Sans TC first, then SC.
-- Nothing goes below 16px, with no exceptions (founder decision, 28 November 2026).
+- Nothing goes below 16px except the phrase card pinyin (text-small). Copyright, 'ALMOST THERE' and 'Last updated' are 16px (founder decision, 28 November 2026). 'ALMOST THERE' is accent-active, never terracotta.
 - A lower heading is never bigger than the one above it.
 - Lines run 45 to 75 characters, spaces included (width-paragraph, section 2). On phones below 360px, 35 to 75.
 - Sentence case everywhere. Capitals only for 16px labels, spaced 0.08em.
