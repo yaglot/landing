@@ -99,7 +99,7 @@
       footer .footer-social a { display: inline-flex; border-radius: 6px; transition: transform 0.2s, opacity 0.2s; }
       @media (hover: hover) { footer .footer-social a:hover { transform: translateY(-2px); opacity: 0.9; } }
       .footer-bottom { border-top: 1px dashed #3d3d3a; padding-top: 24px; text-align: center; }
-      .footer-bottom p { font-size: 14px; color: #87867f; }
+      .footer-bottom p { font-size: 16px; color: #87867f; }
 
       @media (max-width: 768px) {
         h1 { font-size: 40px; }
@@ -128,7 +128,7 @@
       .legal h1 { font-size: 60px; line-height: 1.15; margin-bottom: 8px; }
       @media (max-width: 1023px) { .legal h1 { font-size: 48px; } }
       .legal .squiggle { margin-left: 0; }
-      .legal .updated { font-size: 14px; color: var(--meta); margin: 16px 0 32px; }
+      .legal .updated { font-size: 16px; color: var(--meta); margin: 16px 0 32px; }
       .legal h2 { font-size: 24px; line-height: 1.25; margin: 36px 0 10px; }
       .legal p, .legal li { font-size: 18px; line-height: 1.65; color: var(--muted); }
       .legal p { margin-bottom: 12px; }
@@ -179,7 +179,7 @@
       .uc-bar-wrap { width: 320px; max-width: 100%; height: 18px; background: var(--surface); border: 2px solid var(--ink); border-radius: 999px; overflow: hidden; margin-bottom: 12px; padding: 2px; }
       .uc-bar { height: 100%; width: 80%; border-radius: 999px; background: repeating-linear-gradient(-45deg, var(--accent) 0 8px, #ef9a4a 8px 16px); animation: load 4s ease forwards; }
       @keyframes load { from { width: 0%; } to { width: 80%; } }
-      .uc-pct { font-size: 14px; font-weight: 700; color: var(--accent); letter-spacing: 0.08em; margin-bottom: 32px; }
+      .uc-pct { font-size: 16px; font-weight: 700; color: var(--accent); letter-spacing: 0.08em; margin-bottom: 32px; }
       .uc-notify { display: inline-flex; align-items: center; gap: 10px; background: var(--surface); border: 2px solid var(--ink); border-radius: 999px; padding: 10px 20px; box-shadow: 0 4px 0 0 rgba(58, 47, 42, 0.85); }
       .uc-notify span { font-size: 16px; color: var(--muted); }
       .uc-dots { display: flex; gap: 5px; align-items: center; }
@@ -261,7 +261,7 @@
       @media (max-width: 359px) { nav .btn { padding-left: 16px; padding-right: 16px; } }
       /* Links on light backgrounds: link colour, bold, underlined on hover */
       main a:not(.btn) { color: var(--link); font-weight: 700; text-decoration: none; }
-      @media (hover: hover) { main a:not(.btn):hover { text-decoration: underline; text-decoration-color: #5f7146; } }
+      @media (hover: hover) { main a:not(.btn):hover { text-decoration: underline; text-decoration-color: #5f7146; text-decoration-thickness: 2px; text-underline-offset: 3px; } }
       /* Skip link, shown on focus */
       .skip-link { position: absolute; left: 16px; top: 8px; z-index: 300; background: var(--surface); color: var(--link); font-size: 16px; font-weight: 700; text-decoration: none; padding: 10px 16px; border: 2px solid var(--ink); border-radius: var(--wobble); }
       .skip-link:not(:focus) { width: 1px; height: 1px; padding: 0; border: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
@@ -284,7 +284,7 @@
       .legal { padding: 48px 16px 64px; }
       @media (min-width: 769px) { .legal { padding: 64px 24px 96px; } }
       .legal .updated { font-size: 16px; }
-      .legal p, .legal li { max-width: 34em; }
+      .legal p, .legal li { max-width: 40em; }
       .legal .faq p, .legal .values li, .contact-form p { max-width: none; }
       .legal .belief h3 { font-size: 24px; line-height: 1.25; text-wrap: balance; }
       .uc-pct { color: var(--accent-active); }
@@ -313,14 +313,19 @@
         .m-see-b, .m-hear-b, .m-speak-b { opacity: 0; }
       }
       /* Profile page */
-      .profile-head { display: flex; flex-direction: column; align-items: flex-start; gap: 20px; }
-      @media (min-width: 769px) { .profile-head { flex-direction: row; align-items: center; gap: 32px; } }
+      /* Header: centred on phone; photo beside the name, left-aligned, from 769px (founder decision, 28 November 2026) */
+      .profile-head { display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center; }
+      .legal .profile-head .squiggle { margin-left: auto; margin-right: auto; }
+      @media (min-width: 769px) {
+        .profile-head { flex-direction: row; align-items: center; gap: 32px; text-align: left; }
+        .legal .profile-head .squiggle { margin-left: 0; margin-right: auto; }
+      }
       .portrait { flex: none; width: 120px; height: 120px; border-radius: 50%; border: 2px solid var(--ink); box-shadow: 0 4px 0 0 rgba(58, 47, 42, 0.85); overflow: hidden; }
       @media (min-width: 769px) { .portrait { width: 160px; height: 160px; } }
       .portrait img { display: block; width: 100%; height: 100%; object-fit: cover; }
       .legal .profile-head h1 { margin-bottom: 8px; white-space: nowrap; }
       @media (max-width: 768px) { .legal .profile-head h1 { font-size: clamp(28px, 9vw, 40px); } }
-      .legal .profile-role { font-size: 16px; color: var(--muted); margin: 12px 0 0; }
+      .legal .profile-role { font-size: 18px; color: var(--muted); margin: 12px 0 0; } @media (max-width: 768px) { .legal .profile-role { font-size: 16px; } }
       .legal .profile-sec-h { font-size: 32px; line-height: 1.15; margin: 48px 0 16px; }
       .legal .profile-facts { display: flex; flex-direction: column; gap: 24px; margin: 0 0 12px; }
       .legal .profile-fact p { margin: 0; }
@@ -329,7 +334,7 @@
       .legal a.profile-social { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; text-decoration: none; border-radius: 6px; }
       .legal a.profile-social svg { flex: none; display: block; }
       .legal .top-back { margin: 0 0 24px; }
-      .legal .top-back a { font-size: 18px; font-weight: 700; text-decoration: none; display: inline-block; padding: 10px 0; }
+      .legal .top-back a { font-size: 18px; font-weight: 700; text-decoration: none; display: inline-block; padding: 10px 0; } @media (max-width: 768px) { .legal .top-back a { font-size: 16px; } }
   </style>
 </head>
 <body ontouchstart="">
@@ -360,11 +365,11 @@
           <div class="portrait"><picture><source srcset="/images/team/chiawei-wang.webp" type="image/webp"><img src="/images/team/chiawei-wang.jpg" alt="Dr Chiawei Wang" width="440" height="440"></picture></div>
           <div>
             <h1>Dr Chiawei Wang</h1>
-            <svg class="squiggle left" viewBox="0 0 120 14" fill="none" aria-hidden="true"><path d="M2 9 q 9 -8 18 0 t 18 0 t 18 0 t 18 0 t 18 0 t 18 0" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path></svg>
+            <svg class="squiggle" viewBox="0 0 120 14" fill="none" aria-hidden="true"><path d="M2 9 q 9 -8 18 0 t 18 0 t 18 0 t 18 0 t 18 0 t 18 0" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path></svg>
             <p class="profile-role">Founder and CEO</p>
           </div>
         </div>
-        <p class="lead-in" style="margin-top:32px">Chiawei is an Applied Language Scientist with a PhD in Linguistics from the University of Edinburgh, where he trained to find out how language works in our brains and in the world around us.</p>
+        <p class="lead-in" style="margin-top:24px">Chiawei is an Applied Language Scientist with a PhD in Linguistics from the University of Edinburgh, where he trained to find out how language works in our brains and in the world around us.</p>
         <p>He founded Yaglot to put that science to work, so learning a language feels natural and fun from day one.</p>
         <h2 class="profile-sec-h">A few fun facts</h2>
         <div class="profile-facts">
@@ -372,10 +377,6 @@
           <div class="profile-fact"><h3 class="profile-fact-title">Reading between the lines</h3><p>As a trained Pragmatician, he studies the gap between what people say and what they mean. 'Nice weather, isn't it?' is rarely about the weather.</p></div>
           <div class="profile-fact"><h3 class="profile-fact-title">Island-born, mostly left-handed</h3><p>He was born in Taiwan and is based in the UK. He's also about 80% left-handed, which makes every pair of scissors a small adventure.</p></div>
         </div>
-        <!-- Articles: add when the Blog is live, using the Blog card markup
-        <h2 class="profile-sec-h">Articles</h2>
-        <ul class="post-grid profile-grid">...</ul>
-        -->
         <h2 class="profile-sec-h">Find him on</h2>
         <p class="profile-socials"><a class="profile-social" href="https://www.linkedin.com/in/chiaweiwang" target="_blank" rel="noopener" aria-label="Dr Chiawei Wang on LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" width="36" height="36" aria-hidden="true" focusable="false"><rect width="24" height="24" rx="4" fill="#0A66C2"></rect><path fill="#fff" transform="translate(2.4 2.4) scale(0.8)" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"></path></svg></a><a class="profile-social" href="https://orcid.org/0000-0001-7107-3491" target="_blank" rel="noopener" aria-label="Dr Chiawei Wang on ORCID (opens in a new tab)"><svg viewBox="0 0 256 256" width="36" height="36" aria-hidden="true" focusable="false"><circle cx="128" cy="128" r="128" fill="#A6CE39"></circle><path fill="#fff" d="M86.3 186.2H70.9V79.1h15.4v107.1zM78.6 69.7c-5.6 0-10.2-4.6-10.2-10.2s4.6-10.2 10.2-10.2 10.2 4.6 10.2 10.2-4.6 10.2-10.2 10.2zM108.9 79.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7 0-21.5-13.7-39.7-43.7-39.7h-23.7v79.4z"></path></svg></a></p>
       </div>
