@@ -187,6 +187,7 @@ Icon tints #fbe0d6, #dcedf6 and #fbecc4 sit only behind icons.
 | accent-active | #833f26 | Pressed 'Join the waitlist', warnings, word counter over 500, box border on error, focus outline on light backgrounds, 'ALMOST THERE' | 7.5 to 1 on cream. Only 2.4 to 1 on fg, so never in the footer |
 | accent-on | #f7f0e3 | Text on every button, focus outline in the footer (founder decision) | 4.0 to 1 on accent, 4.7 to 1 on olive, 16.3 to 1 on fg |
 | olive | #5f7146 | Every other button, pinyin (founder decision) | 5.1 to 1 on surface |
+| ochre-dark | #8a5f14 | Only 'glot' and 'language' in the FAQ 'What does Yaglot mean?' ('ya' and 'you' are olive), bold (founder decision, 29 November 2026) | 5.4 to 1 on surface |
 | olive-pressed | #45532f | Pressed olive button | 7.3 to 1 under accent-on |
 | fg | #141413 | Headings (including 'You're in!'), main text, labels, footer background | 17.7 to 1 on cream |
 | muted | #5e5d59 | Paragraphs, feature card text | 6.0 to 1 on parchment |
