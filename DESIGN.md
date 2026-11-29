@@ -255,7 +255,7 @@ Each component has one job and behaves the same wherever it appears.
 | Button | 48px tall, 16px side padding (space-4) | 52px tall, 24px side padding (space-5) | 52px tall, 24px side padding (space-5) | 52px tall, 24px side padding (space-5) | text-button. Form buttons fill the width on phone |
 | Text box and Topic | 48px tall | 52px tall | 52px tall | 52px tall | Match the button height. 16px inside on the left and right (space-4), no padding top or bottom. Contact boxes use text-body-lg on tablet and computer |
 | Message box | 150px tall | 150px tall | 150px tall | 150px tall | People can drag it taller |
-| Label | text-body bold | Contact text-body-lg bold, waitlist text-body bold | Contact text-body-lg bold, waitlist text-body bold | Contact text-body-lg bold, waitlist text-body bold | Above the box, 8px gap. Lines up with the text inside the box (18px in, the 2px border plus 16px) |
+| Label | text-body bold | Contact text-body-lg bold, waitlist text-body bold | Contact text-body-lg bold, waitlist text-body bold | Contact text-body-lg bold, waitlist text-body bold | Above the box, 8px gap. Lines up with the text inside the box (18px in, the 2px border plus 16px). The privacy notes under both forms line up the same way (founder decision, 29 November 2026) |
 | Warning | text-body bold, accent-active, under the box | text-body bold, accent-active, under the box | text-body bold, accent-active, under the box | text-body bold, accent-active, under the box | One per box |
 | Word counter | text-body | text-body-lg | text-body-lg | text-body-lg | Right-aligned under Message. Reads '0 / 500 words' |
 | FAQ card | 59px closed | 66px closed, 16px apart | 66px closed, 16px apart | 66px closed, 16px apart | Whole question row opens it |
