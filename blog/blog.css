@@ -361,6 +361,8 @@
       /* An article's opening line: a short serif stand-first, larger than the body */
       .legal .article-lead { font-family: var(--font-display); font-weight: 500; font-size: 22px; line-height: 1.4; color: var(--fg); margin: 0 0 20px; text-wrap: pretty; }
       @media (min-width: 769px) { .legal .article-lead { font-size: 24px; } }
+      /* Article paragraphs fill the reading column (720px on computer, about 75 characters a line) so every right edge lines up with the picture */
+      article.legal p, article.legal li { max-width: none; }
       /* A list of points in an article: the mission page's icon and words, as on 'What makes Yaglot different' */
       .beliefs { display: grid; gap: 28px; margin-top: 20px; }
       .belief { display: flex; gap: 20px; align-items: flex-start; }
