@@ -363,6 +363,8 @@
       @media (min-width: 769px) { .legal .article-lead { font-size: 24px; } }
       /* Article paragraphs fill the reading column (720px on computer, about 75 characters a line) so every right edge lines up with the picture */
       article.legal p, article.legal li { max-width: none; }
+      /* Section headings above a list of points are bigger than the point titles, as on Our mission (founder decision, 28 November 2026) */
+      article.legal .legal-inner > h2 { font-size: 32px; line-height: 1.15; margin: 48px 0 12px; }
       /* A list of points in an article: the mission page's icon and words, as on 'What makes Yaglot different' */
       .beliefs { display: grid; gap: 28px; margin-top: 20px; }
       .belief { display: flex; gap: 20px; align-items: flex-start; }

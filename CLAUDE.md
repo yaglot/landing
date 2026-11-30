@@ -17,6 +17,7 @@
   - One round for everything: fix all agreed items in a single build pass, never split work into several rounds.
   - One combined fix pass, then one quick re-check. No second full review unless something must be fixed.
 - Show changes on the canvas first (computer and phone boards), then change the site. Tablets have their own layouts (upright and sideways) but no canvas boards; they are checked on the site. The canvas's first page keeps the Blog and Article templates. Each new article gets its own computer and phone boards on the canvas's 'Blog' page. A change to the blog's design goes on the templates first.
+- Be consistent without being reminded. Before building or changing any page, template or component, compare it with the pages already live (column width, headings and their sizes, the squiggle under page titles, list style, buttons and links, spacing) and reuse what they do. Measure it with the same script on both and fix any difference before showing the founder.
 - Check every change at 390, 360 and 320px first, then tablet upright at 820 and 768px, then tablet sideways at 1180 and 1024px (touch), then computer at 1024 and 1440px.
 - After a change, update DESIGN.md and the 'Landing design versions' document, and say which documents were updated.
 - This repository is public. Never add confidential product details, prices or patent information.
