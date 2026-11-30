@@ -4,7 +4,7 @@
     <title>Yaglot blog</title>
     <link>https://yaglot.com/blog/</link>
     <atom:link href="https://yaglot.com/blog/feed.xml" rel="self" type="application/rss+xml"/>
-    <description>Stories about languages, culture and how to learn, from the Yaglot team.</description>
+    <description>News and stories about languages, culture and how to learn, from the Yaglot team.</description>
     <language>en-gb</language>
     <!-- Newest first. Each new article adds one <item> at the top -->
     <item>

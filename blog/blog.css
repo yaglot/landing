@@ -337,7 +337,7 @@
       /* Blog (28 November 2026): theme labels are #4a5a36 on #e8edda so small text passes 4.5:1 */
       .legal-inner.wide { max-width: 1040px; }
       .post-grid { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 40px; }
-      @media (min-width: 1024px) { .post-grid { grid-template-columns: 1fr 1fr; } }
+      @media (min-width: 1024px) { .post-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; } }
       .legal .post-grid li { max-width: none; margin: 0; }
       .post-card { display: block; height: 100%; box-sizing: border-box; background: var(--surface); border: 2px solid var(--ink); border-radius: var(--wobble-lg); box-shadow: var(--chunky); overflow: hidden; color: var(--fg); text-decoration: none; }
       .legal a.post-card { font-weight: 400; }
@@ -357,6 +357,13 @@
       .legal .byline { font-size: 16px; color: var(--muted); margin: 16px 0 28px; }
       .article-art { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 2px solid var(--ink); border-radius: var(--wobble-lg); box-shadow: var(--chunky); margin: 0 0 32px; box-sizing: border-box; }
       .legal .placeholder { color: #6f6e68; font-style: italic; }
+      /* Blog page: the three newest articles show first, then an olive 'Show more articles' button shows three more at a time (only when there are more than three) */
+      .btn-olive { background: #5f7146; }
+      .btn-olive:active { background: #45532f; }
+      .post-grid li[hidden] { display: none; }
+      .legal .more-posts { margin: 48px 0 0; max-width: none; text-align: center; }
+      .legal .more-posts .btn { color: var(--accent-on); }
+      @media (hover: hover) { .legal .more-posts .btn:hover { text-decoration: none; } }
       /* An article's opening line: a short serif stand-first, larger than the body */
       .legal .article-lead { font-family: var(--font-display); font-weight: 500; font-size: 22px; line-height: 1.4; color: var(--fg); margin: 0 0 20px; text-wrap: pretty; max-width: 720px; }
       @media (min-width: 769px) { .legal .article-lead { font-size: 24px; } }
