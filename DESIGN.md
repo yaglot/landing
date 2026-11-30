@@ -502,6 +502,7 @@ The site uses a hand-drawn, felt-tip doodle style. This section is the summary; 
   - Taiwan map: compass with 'N', heart on Miaoli, Taipei 101, Jiufen lanterns, Turtle Island, Taoyuan Airport plane, Gaomei wind turbines, Taroko Gorge, Sun Moon Lake, Alishan train, Tainan temple, Lotus Pond pagodas, Taitung balloon, Kenting lighthouse, plus Penghu, Green Island and Orchid Island
   - Night market (waitlist postcard): sky lanterns, moon, three stalls with food at realistic sizes (地瓜球, 珍珠奶茶, 臭豆腐)
   - Kenting beach (construction page): sandcastle, palms with ringed trunks, red-and-white striped umbrella, lighthouse on a complete hill, starfish and shell; shown in full on phones (not cropped)
+- A sun always has beams: short straight golden (#e0a526) lines all round it, clear of the sun's edge, like the hero and Kenting beach suns (founder decision, 30 November 2026)
 - Cartoon people in side-on, active poses (walking, pointing, kneeling, lifting), not stick figures; every person looks different (hair, clothes, skin tone, age), never repeated across pictures
 - Doodle star, bell and three monkeys (no emoji GIFs); the monkeys are layered (face, expression, hands) and animated with CSS to match the original emoji
 - Taipei 101 appears only in the hero and as a landmark on the map
