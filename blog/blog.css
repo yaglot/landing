@@ -357,7 +357,7 @@
       .legal .byline { font-size: 16px; color: var(--muted); margin: 16px 0 28px; }
       .article-art { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 2px solid var(--ink); border-radius: var(--wobble-lg); box-shadow: var(--chunky); margin: 0 0 32px; box-sizing: border-box; }
       .legal .placeholder { color: #6f6e68; font-style: italic; }
-      /* Blog page: the three newest articles show first, then an olive 'Show more articles' button shows three more at a time (only when there are more than three) */
+      /* Blog page: the three newest articles show first, then an olive 'See more stories' button shows three more at a time (only when there are more than three) */
       .btn-olive { background: #5f7146; }
       .btn-olive:active { background: #45532f; }
       .post-grid li[hidden] { display: none; }

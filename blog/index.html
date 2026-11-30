@@ -61,7 +61,7 @@
         <ul class="post-grid" id="post-list">
           <li><a class="post-card" href="/blog/meet-yaglot"><picture><source srcset="/images/blog/meet-yaglot.webp" type="image/webp"><img class="post-art" src="/images/blog/meet-yaglot.png" alt="" width="640" height="360"></picture><div class="post-body"><p class="post-theme">News</p><h2>Meet Yaglot, starting with Mandarin</h2><p class="post-date"><time datetime="2026-12-01">1 December 2026</time></p><p class="post-summary">Why Yaglot starts with the differences, and what we believe.</p></div></a></li>
         </ul>
-        <p class="more-posts" hidden><button type="button" class="btn btn-primary btn-olive" aria-controls="post-list">Show more articles</button></p>
+        <p class="more-posts" hidden><button type="button" class="btn btn-primary btn-olive" aria-controls="post-list">See more stories</button></p>
         <p class="uc-back"><a href="/"><span aria-hidden="true">←</span> Back to the home page</a></p>
       </div>
     </section>
@@ -129,7 +129,7 @@
     document.querySelectorAll('.copyright-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });
   </script>
   <script>
-    // Blog page: show the three newest articles, then three more each time 'Show more articles' is pressed. Without scripts every article shows
+    // Blog page: show the three newest articles, then three more each time 'See more stories' is pressed. Without scripts every article shows
     (function () {
       var cards = Array.prototype.slice.call(document.querySelectorAll('#post-list > li'));
       var more = document.querySelector('.more-posts');
