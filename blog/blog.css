@@ -358,11 +358,20 @@
       .legal .byline { font-size: 16px; color: var(--muted); margin: 16px 0 28px; }
       .article-art { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 2px solid var(--ink); border-radius: var(--wobble-lg); box-shadow: var(--chunky); margin: 0 0 32px; box-sizing: border-box; }
       .legal .placeholder { color: #6f6e68; font-style: italic; }
-      .legal .article-lead { color: var(--fg); }
-      /* 'Join the waitlist' buttons in an article jump to the postcard at the end. Words after a button stay beside it, even at 320px */
-      .legal .article-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin: 28px 0 32px; }
-      .legal .article-cta .btn, .legal .article-cta .btn:hover { color: var(--accent-on); text-decoration: none; }
-      .legal .article-cta span { flex: 1 1 7em; min-width: 7em; margin: 0; }
+      /* An article's opening line: a short serif stand-first, larger than the body */
+      .legal .article-lead { font-family: var(--font-display); font-weight: 500; font-size: 22px; line-height: 1.4; color: var(--fg); margin: 0 0 20px; text-wrap: pretty; }
+      @media (min-width: 769px) { .legal .article-lead { font-size: 24px; } }
+      /* A list of points in an article: the mission page's icon and words, as on 'What makes Yaglot different' */
+      .beliefs { display: grid; gap: 28px; margin-top: 20px; }
+      .belief { display: flex; gap: 20px; align-items: flex-start; }
+      .belief-icon { flex: none; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; border-radius: 46% 54% 42% 58% / 55% 44% 56% 45%; color: var(--accent); line-height: 0; }
+      .belief:nth-child(3n+1) .belief-icon { background: var(--tint-clay); }
+      .belief:nth-child(3n+2) .belief-icon { background: var(--tint-sage); }
+      .belief:nth-child(3n) .belief-icon { background: var(--tint-gold); }
+      .belief-icon svg { width: 32px; height: 32px; }
+      .legal .belief h3 { font-family: var(--font-display); font-weight: 500; font-size: 24px; line-height: 1.25; color: var(--fg); margin: 4px 0 6px; text-wrap: balance; }
+      .legal .belief p { margin: 0; }
+      @media (max-width: 768px) { .belief { gap: 16px; } .belief-icon { width: 48px; height: 48px; } .belief-icon svg { width: 26px; height: 26px; } }
       .more-sec { background: var(--bg); padding: 8px 16px 88px; }
       @media (min-width: 769px) { .more-sec { padding: 8px 24px 112px; } }
       .more-sec .legal-inner h2 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; }
