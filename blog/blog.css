@@ -358,6 +358,11 @@
       .legal .byline { font-size: 16px; color: var(--muted); margin: 16px 0 28px; }
       .article-art { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 2px solid var(--ink); border-radius: var(--wobble-lg); box-shadow: var(--chunky); margin: 0 0 32px; box-sizing: border-box; }
       .legal .placeholder { color: #6f6e68; font-style: italic; }
+      .legal .article-lead { color: var(--fg); }
+      /* 'Join the waitlist' buttons in an article jump to the postcard at the end. Words after a button stay beside it, even at 320px */
+      .legal .article-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 16px; margin: 28px 0 32px; }
+      .legal .article-cta .btn, .legal .article-cta .btn:hover { color: var(--accent-on); text-decoration: none; }
+      .legal .article-cta span { flex: 1 1 7em; min-width: 7em; margin: 0; }
       .more-sec { background: var(--bg); padding: 8px 16px 88px; }
       @media (min-width: 769px) { .more-sec { padding: 8px 24px 112px; } }
       .more-sec .legal-inner h2 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; }

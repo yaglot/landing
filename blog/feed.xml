@@ -8,12 +8,12 @@
     <language>en-gb</language>
     <!-- Newest first. Each new article adds one <item> at the top -->
     <item>
-      <title>Introducing Yaglot: Mandarin, made for English speakers</title>
-      <link>https://yaglot.com/blog/introducing-yaglot</link>
-      <guid>https://yaglot.com/blog/introducing-yaglot</guid>
-      <pubDate>Tue, 08 Dec 2026 09:00:00 +0000</pubDate>
+      <title>Meet Yaglot, starting with Mandarin</title>
+      <link>https://yaglot.com/blog/meet-yaglot</link>
+      <guid>https://yaglot.com/blog/meet-yaglot</guid>
+      <pubDate>Tue, 01 Dec 2026 08:45:00 +0000</pubDate>
       <category>News</category>
-      <description>Why we're building Yaglot and what makes it different.</description>
+      <description>Why Yaglot starts with the differences, and what we believe. Our first course teaches Mandarin to English speakers.</description>
     </item>
   </channel>
 </rss>
