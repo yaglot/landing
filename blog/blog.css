@@ -349,7 +349,11 @@
       .legal .post-card h2, .legal .post-card h3 { font-size: 24px; line-height: 1.25; margin: 0 0 8px; color: var(--fg); text-wrap: balance; }
       .legal .post-date { font-size: 16px; color: #6f6e68; margin: 0 0 10px; }
       .legal .post-summary { font-size: 16px; color: var(--muted); margin: 0; }
-      @media (hover: hover) { .post-card:hover h2, .post-card:hover h3 { text-decoration: underline; text-decoration-color: #5f7146; } }
+      /* The whole card is the link: nothing is underlined. On hover it lifts slightly with a deeper shadow, so it reads as one thing to press */
+      .post-card { transition: transform 0.15s, box-shadow 0.15s; }
+      @media (hover: hover) { .post-card:hover { transform: translateY(-4px); box-shadow: 0 10px 0 0 #dccfb6; } }
+      .post-card:active { transform: translateY(2px); box-shadow: 0 3px 0 0 #dccfb6; }
+      .legal a.post-card, .legal a.post-card:hover { text-decoration: none; }
       .post-card:focus-visible { outline: 3px solid var(--accent-active, #833f26); outline-offset: 3px; }
       .legal .article-top { margin: 0 0 24px; }
       .legal .article-top a { display: inline-block; padding: 10px 0; }
@@ -396,5 +400,6 @@
         html { scroll-behavior: auto; }
         *, *::before, *::after { animation: none !important; }
         .m-see-b, .m-hear-b, .m-speak-b { opacity: 0; }
+        .post-card, .post-card:hover, .post-card:active { transition: none; transform: none; }
       }
   
