@@ -1,12 +1,20 @@
 // Counts page visits for yaglot.com: page, device type, where the visitor came from, time on the
 // page, how far down it was scrolled and which FAQs were opened.
-// No cookies, nothing stored on the device and nothing that identifies a person. The visit id is
+// No cookies, nothing stored on the device (except the 'don't count me' note below, only when a visitor asks for it) and nothing that identifies a person. The visit id is
 // random, made fresh on every page load and kept only in memory, so it only links the visit row to
 // its own later updates.
 // Skipped on test copies of the site and when the browser asks not to be tracked.
 (function () {
   if (!/^(www\.)?yaglot\.com$/.test(location.hostname)) return;
   if (navigator.doNotTrack === '1' || navigator.globalPrivacyControl === true) return;
+  // Anyone can switch counting off for their own browser: open yaglot.com/?notrack once (yaglot.com/?track turns it back on).
+  // This saves one 'yaglot-notrack' note in the browser, only when asked, and nothing else
+  try {
+    var switchParams = new URLSearchParams(location.search);
+    if (switchParams.has('notrack')) localStorage.setItem('yaglot-notrack', '1');
+    if (switchParams.has('track')) localStorage.removeItem('yaglot-notrack');
+    if (localStorage.getItem('yaglot-notrack') === '1') return;
+  } catch (err) {}
 
         function deviceType() {
           var ua = navigator.userAgent || '';
