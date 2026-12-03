@@ -26,6 +26,6 @@
 ## Teams and tools (founder decision, 3 December 2026)
 
 - Each Yaglot chat is one team: Landing (this website), Visual (images), Media (video and audio), App, Mandarin (course content) and Marketing. Work for another team goes to that team's chat, not here.
-- Blog article pictures: the Landing team draws them here in the site's hand-drawn style. If the founder doesn't like one, the brief goes to the Yaglot visual chat, which redoes it in ChatGPT; then put the new picture on the site and the canvas. This chat runs in the cloud and can't use the founder's Chrome, so if it can't reach Yaglot visual, give the founder the brief to pass on.
+- Blog article pictures: the Landing team draws them here in the site's hand-drawn style. If the founder doesn't like one, or wants a ChatGPT picture from the start, the brief goes to the Yaglot visual chat, which makes it in ChatGPT; then put the new picture on the site and the canvas. This chat runs in the cloud and can't use the founder's Chrome, so if it can't reach Yaglot visual, give the founder the brief to pass on.
 - Tools: ChatGPT for drawings (with the character sheet); Claude for brand videos, planning, writing, checking, layouts and code; Google Vids for quick simple videos and English voice and music; Gemini for short moving clips, checked frame by frame; Google AI Studio for Mandarin voice, with no course content.
 - Always: free tools only, the founder approves first, and every Mandarin character, pinyin and audio clip is checked before use. Never put sign-in details in this repository.
