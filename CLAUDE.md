@@ -22,3 +22,10 @@
 - After a change, update DESIGN.md and the 'Landing design versions' document, and say which documents were updated.
 - This repository is public. Never add confidential product details, prices or patent information.
 - Writing style: British English, single quotation marks, no em dashes, no unnecessary Oxford commas or colons.
+
+## Teams and tools (founder decision, 3 December 2026)
+
+- Each Yaglot chat is one team: Landing (this website), Media (images, video and audio), App, Mandarin (course content) and Marketing. Work for another team goes to that team's chat, not here.
+- Blog article pictures: the Landing team draws them here in the site's hand-drawn style. If the founder doesn't like one, send the brief to the Yaglot media chat, which redoes it in ChatGPT; then put the new picture on the site and the canvas.
+- Tools: ChatGPT for drawings (with the character sheet); Claude for brand videos, planning, writing, checking, layouts and code; Google Vids for quick simple videos and English voice and music; Gemini for short moving clips, checked frame by frame; Google AI Studio for Mandarin voice, with no course content.
+- Always: free tools only, the founder approves first, and every Mandarin character, pinyin and audio clip is checked before use. Never put sign-in details in this repository.
