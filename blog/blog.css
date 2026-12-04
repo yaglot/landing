@@ -293,7 +293,7 @@
       .waitlist-inline { display: flex; gap: 12px; margin-top: 24px; }
       .waitlist-inline input { flex: 1; min-width: 0; padding: 14px 18px; border: 2px solid var(--ink); border-radius: var(--wobble); font-family: var(--font-body); font-size: 16px; height: 52px; background: #fff; color: var(--fg); outline: none; transition: box-shadow 0.2s; }
       .waitlist-inline input:focus { box-shadow: 0 0 0 4px rgba(184, 92, 56, 0.25); }
-      .btn-notify { height: 52px; padding: 0 26px; background: var(--accent); color: var(--accent-on); border: 2px solid var(--ink); border-radius: var(--wobble); font-family: var(--font-body); font-size: 16px; font-weight: 700; cursor: pointer; white-space: nowrap; box-shadow: 0 5px 0 0 var(--ink); transition: transform 0.15s, box-shadow 0.15s, background 0.2s; }
+      .btn-notify { height: 52px; background: var(--accent); color: var(--accent-on); border: 2px solid var(--ink); border-radius: var(--wobble); font-family: var(--font-body); font-weight: 700; cursor: pointer; white-space: nowrap; box-shadow: 0 5px 0 0 var(--ink); transition: transform 0.15s, box-shadow 0.15s, background 0.2s; }
       @media (hover: hover) { .btn-notify:hover { transform: translateY(3px); box-shadow: 0 2px 0 0 var(--ink); } }
       .form-error { color: var(--accent-active); font-size: 16px; font-weight: 700; margin: 10px 0 0; }
       .waitlist-inline input[aria-invalid="true"] { border-color: var(--accent-active); box-shadow: 0 0 0 4px rgba(131, 63, 38, 0.18); }
@@ -349,6 +349,7 @@
       .legal .post-card h2, .legal .post-card h3 { font-size: 24px; line-height: 1.25; margin: 0 0 8px; color: var(--fg); text-wrap: balance; }
       .legal .post-date { font-size: 16px; color: #6f6e68; margin: 0 0 10px; }
       .legal .post-summary { font-size: 16px; color: var(--muted); margin: 0; }
+      @media (min-width: 769px) { .legal .post-summary { font-size: 18px; } }
       /* The whole card is the link: nothing is underlined. On hover it lifts slightly with a deeper shadow, so it reads as one thing to press */
       .post-card { transition: transform 0.15s, box-shadow 0.15s; }
       @media (hover: hover) { .post-card:hover { transform: translateY(-4px); box-shadow: 0 10px 0 0 #dccfb6; } }
@@ -395,6 +396,7 @@
       .more-sec .post-card h3 { font-size: 24px; line-height: 1.25; margin: 0 0 8px; }
       .more-sec .post-date { font-size: 16px; color: #6f6e68; margin: 0 0 10px; }
       .more-sec .post-summary { font-size: 16px; color: var(--muted); margin: 0; line-height: 1.65; }
+      @media (min-width: 769px) { .more-sec .post-summary { font-size: 18px; } }
       /* Reduced motion: every loop, float, slide-in, progress bar and smooth scroll stops at rest. Kept last so it wins */
       @media (prefers-reduced-motion: reduce) {
         html { scroll-behavior: auto; }
