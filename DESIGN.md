@@ -37,7 +37,7 @@ Every Yaglot page should feel friendly, obvious and consistent.
 5. **Always show what is happening.** Pressing a button gives an instant response, then a clear result (Nielsen's 'visibility of system status', approximate).
 6. **Forgive mistakes.** Check forms only when people press the button, say exactly what to fix and never clear what they typed.
 7. **Easy to tap.** On phones every control is at least 48px tall and on tablets 52px. On both every link has at least 44px to tap, except links inside sentences (Material 48dp and Apple 44pt, both approximate).
-8. **Drawings decorate, controls act.** Doodles never look clickable. Only controls move or change when hovered or pressed (section 6). Hover effects apply only with a mouse or trackpad, so nothing stays 'hovered' after a tap; a tap shows the pressed look.
+8. **Drawings decorate, controls act.** Doodles never look clickable. Only controls move or change when hovered or pressed (section 6). Hover effects apply only with a mouse or trackpad, so nothing stays 'hovered' after a tap; a tap shows the pressed look. The browser's own tap box is off on every page (`-webkit-tap-highlight-color: transparent`), so every control has its own pressed look that shows the moment a finger lands: buttons darken and move down; article cards press down; FAQ question cards fill with card-hover; text links show the 2px olive underline; footer links and icons turn #e8a387; profile icons press down and fade slightly; the logo presses down and shows its doodle. Every new control needs a designed pressed look (founder request, 5 December 2026).
 
 ### Screen sizes
 

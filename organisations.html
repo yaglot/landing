@@ -330,6 +330,17 @@
         *, *::before, *::after { animation: none !important; }
         .m-see-b, .m-hear-b, .m-speak-b { opacity: 0; }
       }
+      /* Taps on phones and touch tablets: no browser tap box; each control shows its own pressed look at once (DESIGN.md section 6) */
+      html { -webkit-tap-highlight-color: transparent; }
+      .faq summary { -webkit-user-select: none; user-select: none; }
+      .faq:has(> summary:active) { background-color: #f3efe6; transition-duration: 0s; }
+      main a:not(.btn):not(.post-card):active { text-decoration: underline; text-decoration-color: #5f7146; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+      footer a:active, footer .footer-social a:active { color: #e8a387; transition-duration: 0s; }
+      footer .footer-social a:active { transform: translateY(1px); }
+      .logo-link:active { transform: translateY(2px); }
+      .logo-link:active .logo-doodle { opacity: 1; clip-path: inset(-50% 0 -50% 0); transition-duration: 0.15s; }
+      .legal a.profile-social { transition: transform 0.15s, opacity 0.15s; }
+      .legal a.profile-social:active { transform: translateY(2px); opacity: 0.8; }
   </style>
 </head>
 <body ontouchstart="">
