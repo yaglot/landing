@@ -209,13 +209,13 @@ Icon tints #fbe0d6, #dcedf6 and #fbecc4 sit only behind icons.
 
 Hand-drawn doodles sit behind the page, and flat outlined elements sit on top.
 
-**Styles (founder decision, 5 December 2026).** Yaglot has two picture styles. Light sketchbook is for everything that stays still: the website, articles, covers, banners, posts, fact cards and app pictures. Soft flat is for everything that moves: app animation, videos and short clips. Every picture on this site is Light sketchbook, which is always light: daytime, light skies, never a dark or night scene. Light sketchbook means warm hand-drawn outlines that wobble slightly, with only a little pencil hatching, mostly in shadows, and areas behind text kept clear so words stay easy to read on a phone (founder update, 5 December 2026). Pictures are made by the Yaglot visual chat in ChatGPT from a prompt written here, never drawn here.
+**Styles (founder decision, 5 December 2026).** Yaglot has two picture styles. Light sketchbook level 2 is for everything that stays still: the website, articles, covers, banners, posts, fact cards and app pictures. Soft flat is for everything that moves: app animation, videos and short clips. Every picture on this site is Light sketchbook level 2, which is always light: daytime, light skies, never a dark or night scene. Light sketchbook level 2 (founder decision, 5 December 2026) is a coloured-pencil and watercolour picture-book style, at the same level of finish as the five pictures on the site, so quality doesn't vary from picture to picture: soft watercolour washes with coloured-pencil texture, warm hand-drawn outlines that wobble slightly, with only a little pencil hatching, mostly in shadows, and areas behind text kept clear so words stay easy to read on a phone (founder update, 5 December 2026). Pictures are made by the Yaglot visual chat in ChatGPT from a prompt written here, never drawn here.
 
-- Doodles have wobbly outlines with only a little hatching, mostly in shadows (Light sketchbook). Since 5 December 2026 the five big pictures (hero, Taiwan map, market postcard, Kenting beach and the Meet Yaglot article) are Light sketchbook pictures from Yaglot visual. The small doodles (star, bell, monkeys and icons) are older rough.js drawings with fuller scribbled fills and are replaced as new Light sketchbook pictures arrive. Doodles are never flat with an ink border.
+- Doodles have wobbly outlines with only a little hatching, mostly in shadows (Light sketchbook level 2). Since 5 December 2026 the five big pictures (hero, Taiwan map, market postcard, Kenting beach and the Meet Yaglot article) are Light sketchbook level 2 pictures from Yaglot visual. The small doodles (star, bell, monkeys and icons) are older rough.js drawings with fuller scribbled fills and are replaced as new Light sketchbook level 2 pictures arrive. Doodles are never flat with an ink border.
 - Among flat items with one fill and a 2px ink border, only controls move or change when hovered or pressed. Reading cards (phrase cards, feature cards and the construction 'Reach out' box) stay still. The one exception (founder's choice, 20 November 2026): the feature cards themselves stay still, but on a computer each card's icon bounces and wiggles while the card is hovered (up 8px, a tilt of up to 12 degrees and a 15% grow, settling within 0.7s and repeating every 1.4s); it is off with reduced motion. A single small wiggle was too subtle, and a card lift was turned down.
 - Outlines are ink, 1.4 to 2.2px wide at full artwork size. Wood and trunks may use #7a5236.
 - Drawings stay at least 12px from text, buttons, other lines and picture edges on computer and tablet, 8px on phone. They never touch.
-- The illustration palette is sky #cae9f6 (the Light sketchbook sky), sea #a9d2e6, leaf #8cc084, deep green #5a9a5f, yellow #f6c453, persimmon #d9573b, orange #ef9a4a and sand #eadcbc. No night colours: pictures are always daytime.
+- The illustration palette is sky #cae9f6 (the Light sketchbook level 2 sky), sea #a9d2e6, leaf #8cc084, deep green #5a9a5f, yellow #f6c453, persimmon #d9573b, orange #ef9a4a and sand #eadcbc. No night colours: pictures are always daytime.
 - Big pictures are saved as WebP with a JPEG fallback inside `<picture>` (PNG when the picture needs a see-through background, like the map), sized at twice the largest width they are shown at. Their file names end in `-sketch`.
 - Icons are doodle line icons with round ends, never emoji. Line width is the icon size divided by 20.
 
@@ -498,8 +498,8 @@ This is Part B. It is the earlier DESIGN.md, kept as it was apart from headings 
 
 The site uses a hand-drawn, felt-tip doodle style. This section is the summary; sections 1 to 11 give the details. All of them describe the live site.
 
-**Illustrations** (`images/illustrations/`; big pictures are Light sketchbook WebP and JPEG from Yaglot visual since 5 December 2026, small doodles are SVG made with rough.js)
-- Warm hand-drawn outlines that wobble slightly, light pencil colour with a little hatching, always daytime
+**Illustrations** (`images/illustrations/`; big pictures are Light sketchbook level 2 WebP and JPEG from Yaglot visual since 5 December 2026, small doodles are SVG made with rough.js)
+- Light sketchbook level 2: coloured-pencil and watercolour picture-book style, warm hand-drawn outlines that wobble slightly, a little hatching, always daytime
 - Illustration palette: sky `#cae9f6`, sea `#a9d2e6`, leaf green `#8cc084`, deep green `#5a9a5f`, sunny yellow `#f6c453`, persimmon `#d9573b`, orange `#ef9a4a`, sand ground `#eadcbc`
 - Taiwan scenes:
   - Hero panorama (`hero-sketch`): a wide empty sky over a strip of snow-capped mountains, red lanterns, a temple, pine trees, a high-speed train, two hikers on a dotted path, the sun with beams, a rain cloud, Taipei 101 and a light-blue scooter
@@ -535,7 +535,7 @@ The site uses a hand-drawn, felt-tip doodle style. This section is the summary; 
 - Icon shape: a terracotta circle with the cream symbol, used for the browser tab icons (`favicon.ico`, `favicon.svg`, `favicon-96x96.png`) and `images/brand/yaglot_circle.png` (the circle on a transparent background)
 - Phone home-screen and app icons (`apple-touch-icon.png`, `web-app-manifest-*.png`) stay full squares, because phones cut them into their own rounded or circle shape
 - Icon links (in `index.html`, `construction.html` and `site.webmanifest`) end in a version tag, currently `?v=2`. Raise the number whenever an icon file changes, so browsers fetch the new icons instead of showing their saved copies
-- Social preview picture: `images/social-preview-v3.png` (1200 × 630, redrawn from the Light sketchbook hero on 5 December 2026; `social-preview-v2.png` and `social_preview.png` are kept as copies of it): the logo and 'Language learning that makes sense' (no exclamation mark; was 'Language learning, reimagined!' until 4 December 2026) above the hero scene; not a logo file. To refresh a cached preview, give the picture a new file name, and keep a copy under the old name so posts already shared still show a picture
+- Social preview picture: `images/social-preview-v3.png` (1200 × 630, redrawn from the Light sketchbook level 2 hero on 5 December 2026; `social-preview-v2.png` and `social_preview.png` are kept as copies of it): the logo and 'Language learning that makes sense' (no exclamation mark; was 'Language learning, reimagined!' until 4 December 2026) above the hero scene; not a logo file. To refresh a cached preview, give the picture a new file name, and keep a copy under the old name so posts already shared still show a picture
 - The nine logo files, all in `images/brand/` (names use underscores, `_`):
   - `yaglot_name_with_symbol.png`: terracotta symbol and name, transparent (the header logo)
   - `yaglot_circle.png`: the circle on its own, transparent
@@ -556,7 +556,7 @@ The site uses a hand-drawn, felt-tip doodle style. This section is the summary; 
 
 #### 1. Visual identity
 
-Warm, playful and hand-made: a sketchbook of Taiwan. Felt-tip doodle scenes sit behind clean, flat interactive elements (buttons, cards, form) with dark ink outlines, so the whole site feels like one drawn page.
+Warm, playful and hand-made: a picture book of Taiwan. Coloured-pencil and watercolour scenes (Light sketchbook level 2) sit behind clean, flat interactive elements (buttons, cards, form) with dark ink outlines, so the whole site feels like one drawn page.
 
 **Key characteristics**
 - Cream and parchment surfaces, never pure white page backgrounds
