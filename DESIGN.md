@@ -216,7 +216,7 @@ Hand-drawn doodles sit behind the page, and flat outlined elements sit on top.
 - Outlines are ink, 1.4 to 2.2px wide at full artwork size. Wood and trunks may use #7a5236.
 - Drawings stay at least 12px from text, buttons, other lines and picture edges on computer and tablet, 8px on phone. They never touch.
 - The illustration palette is sky #d3effc (the Light sketchbook level 2 sky), sea #a9d2e6, leaf #8cc084, deep green #5a9a5f, yellow #f6c453, persimmon #d9573b, orange #ef9a4a and sand #eadcbc. Night scenes use a deep blue sky with warm lantern light.
-- Big pictures are saved as WebP with a JPEG fallback inside `<picture>` (PNG when the picture needs a see-through background, like the map), sized at twice the largest width they are shown at. Their file names end in `-sketch`.
+- Big pictures are saved as WebP with a JPEG fallback inside `<picture>` (PNG when the picture needs a see-through background, like the map), sized at twice the largest width they are shown at. Their file names end in `-sketch`. `picture` is set to `display: contents` and its `source` to `display: none`, so the picture sits in grids exactly as a plain image would.
 - Icons are doodle line icons with round ends, never emoji. Line width is the icon size divided by 20.
 
 | Token | Phone | Tablet upright | Tablet sideways | Computer | Rule |
