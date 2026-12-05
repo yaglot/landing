@@ -10,13 +10,13 @@
   <meta property="og:description" content="We show you what's different, starting with Mandarin. Join the waitlist.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yaglot.com/">
-  <meta property="og:image" content="https://yaglot.com/images/social-preview-v2.png">
+  <meta property="og:image" content="https://yaglot.com/images/social-preview-v3.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Yaglot: language learning that makes sense">
   <meta name="twitter:description" content="We show you what's different, starting with Mandarin. Join the waitlist.">
-  <meta name="twitter:image" content="https://yaglot.com/images/social-preview-v2.png">
+  <meta name="twitter:image" content="https://yaglot.com/images/social-preview-v3.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="icon" type="image/png" href="/favicon-96x96.png?v=2" sizes="96x96">
@@ -87,7 +87,7 @@
       .btn-primary:active { background: var(--accent-active); transform: translateY(5px); box-shadow: none; }
   
       /* Hero */
-      .hero { background: #d6eaf5; padding: 80px 0 0; text-align: center; position: relative; }
+      .hero { background: #d3effc; padding: 80px 0 0; text-align: center; position: relative; }
       .hero-text { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
       .hero h1 { color: var(--fg); max-width: 1040px; margin: 0 auto 28px; font-size: 60px; text-wrap: balance; }
       .hero .lead { font-size: 26px; max-width: 48ch; margin: 0 auto; text-wrap: balance; }
@@ -140,7 +140,8 @@
       /* Waitlist postcard */
       .waitlist-sec { background: var(--bg); padding: 24px 0 112px; }
       .postcard { position: relative; display: grid; grid-template-columns: 1fr 1fr; background: var(--surface); border: 2px solid var(--ink); border-radius: var(--wobble-lg); box-shadow: 0 8px 0 0 rgba(58, 47, 42, 0.85); overflow: hidden; rotate: -0.5deg; }
-      .postcard-art { width: 100%; height: 100%; min-height: 360px; object-fit: cover; object-position: 50% 60%; background: #2d3561; display: block; border-right: 2px dashed #d8c9ad; }
+      picture { display: contents; }
+      .postcard-art { width: 100%; height: 100%; min-height: 360px; object-fit: cover; object-position: 50% 60%; background: #e9f1f5; display: block; border-right: 2px dashed #d8c9ad; }
       .postcard-body { padding: 56px 48px; display: flex; flex-direction: column; justify-content: center; position: relative; }
       .stamp { position: absolute; top: 22px; right: 22px; width: 64px; height: 76px; border: 2px dashed var(--accent); border-radius: 6px; display: flex; align-items: center; justify-content: center; rotate: 6deg; color: var(--accent); }
       .postcard h2 { font-size: 40px; line-height: 1.2; margin: 0 0 8px; padding-right: 80px; text-wrap: balance; }
@@ -195,7 +196,7 @@
         .char-pinyin { font-size: 16px; }
         .char-mean { font-size: 16px; }
         .char-label { gap: 10px; margin-bottom: 6px; }
-        .scene-art { position: static; width: 100%; height: auto; aspect-ratio: 9 / 4; object-position: 50% bottom; }
+        .scene-art { position: static; width: 100%; height: auto; aspect-ratio: 7 / 2; object-position: 50% bottom; }
         .cards { order: -1; }
         @keyframes float-sm { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
       }
@@ -433,7 +434,7 @@
       <div class="lead">We're transforming the way you learn languages <picture><img src="images/illustrations/star.svg" alt="" width="32" height="32"></picture></div>
     </div>
     <div class="scene">
-      <img class="scene-art" src="images/illustrations/hero.svg" alt="" aria-hidden="true">
+      <picture><source srcset="images/illustrations/hero-sketch.webp" type="image/webp"><img class="scene-art" src="images/illustrations/hero-sketch.jpg" width="1774" height="887" alt="" aria-hidden="true"></picture>
       <div class="cards">
         <div class="char-card char-card-1">
           <div class="char-label">
@@ -467,7 +468,7 @@
   <!-- Focus -->
   <section class="focus" id="product-focus">
     <div class="container focus-grid">
-      <img class="focus-map" src="images/illustrations/taiwan-map.svg" alt="A hand-drawn map of Taiwan.">
+      <picture><source srcset="images/illustrations/taiwan-map-sketch.webp" type="image/webp"><img class="focus-map" src="images/illustrations/taiwan-map-sketch.png" width="960" height="960" alt="A hand-drawn map of Taiwan."></picture>
       <div class="focus-text">
         <h2>Starting with Mandarin</h2>
         <svg class="squiggle left" viewBox="0 0 120 14" fill="none" aria-hidden="true"><path d="M2 9 q 9 -8 18 0 t 18 0 t 18 0 t 18 0 t 18 0 t 18 0" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path></svg>
@@ -522,7 +523,7 @@
   <section class="waitlist-sec">
     <div class="container">
       <div class="postcard">
-        <img class="postcard-art" src="images/illustrations/night-market.svg" alt="" aria-hidden="true">
+        <picture><source srcset="images/illustrations/market-sketch.webp" type="image/webp"><img class="postcard-art" src="images/illustrations/market-sketch.jpg" width="1200" height="800" alt="" aria-hidden="true"></picture>
         <!-- #waitlist is the postcard's words and form, so the header link stops with the email box on screen, even at 320 by 568 -->
         <div class="postcard-body" id="waitlist">
           <div class="stamp" aria-hidden="true"><svg width="30" height="28" viewBox="0 0 30 28" fill="currentColor"><path d="M15 27 C 6 20 1 15 1 9 C 1 4 5 1 9 1 C 12 1 14 3 15 5 C 16 3 18 1 21 1 C 25 1 29 4 29 9 C 29 15 24 20 15 27 Z"></path></svg></div>

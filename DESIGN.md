@@ -173,7 +173,7 @@ Warm neutrals carry the page. Terracotta marks the brand and 'Join the waitlist'
 | surface | #faf9f5 | Cards, postcard, phrase cards |
 | cream | #fffaf0 | Header, inner pages (the site calls it --sky) |
 | sand | #efe7d6 | Features section |
-| hero-sky | #d6eaf5 | Hero section |
+| hero-sky | #d3effc | Hero section |
 | white | #ffffff | Form boxes only |
 | card-hover | #f3efe6 | FAQ card on hover |
 
@@ -209,11 +209,14 @@ Icon tints #fbe0d6, #dcedf6 and #fbecc4 sit only behind icons.
 
 Hand-drawn doodles sit behind the page, and flat outlined elements sit on top.
 
-- Doodles are felt-tip style (rough.js), with wobbly lines and scribbled fills. Doodles are never flat with an ink border.
+**Styles (founder decision, 5 December 2026).** Yaglot has two picture styles. Light sketchbook level 2 is for everything that stays still: the website, articles, covers, banners, posts, fact cards and app pictures. Soft flat is for everything that moves: app animation, videos and short clips. Every picture on this site is Light sketchbook level 2, which is always light: daytime, light skies, never a dark or night scene. Light sketchbook level 2 (founder decision, 5 December 2026) is a coloured-pencil and watercolour picture-book style, at the same level of finish as the five pictures on the site, so quality doesn't vary from picture to picture: soft watercolour washes with coloured-pencil texture, warm hand-drawn outlines that wobble slightly, with only a little pencil hatching, mostly in shadows, and areas behind text kept clear so words stay easy to read on a phone (founder update, 5 December 2026). Pictures are made by the Yaglot visual chat in ChatGPT from a prompt written here, never drawn here.
+
+- Doodles have wobbly outlines with only a little hatching, mostly in shadows (Light sketchbook level 2). Since 5 December 2026 the five big pictures (hero, Taiwan map, market postcard, Kenting beach and the Meet Yaglot article) are Light sketchbook level 2 pictures from Yaglot visual. The small doodles (star, bell, monkeys and icons) are older rough.js drawings with fuller scribbled fills and are replaced as new Light sketchbook level 2 pictures arrive. Doodles are never flat with an ink border.
 - Among flat items with one fill and a 2px ink border, only controls move or change when hovered or pressed. Reading cards (phrase cards, feature cards and the construction 'Reach out' box) stay still. The one exception (founder's choice, 20 November 2026): the feature cards themselves stay still, but on a computer each card's icon bounces and wiggles while the card is hovered (up 8px, a tilt of up to 12 degrees and a 15% grow, settling within 0.7s and repeating every 1.4s); it is off with reduced motion. A single small wiggle was too subtle, and a card lift was turned down.
 - Outlines are ink, 1.4 to 2.2px wide at full artwork size. Wood and trunks may use #7a5236.
 - Drawings stay at least 12px from text, buttons, other lines and picture edges on computer and tablet, 8px on phone. They never touch.
-- The illustration palette is sky #d6eaf5, sea #a9d2e6, leaf #8cc084, deep green #5a9a5f, yellow #f6c453, persimmon #d9573b, orange #ef9a4a, sand #eadcbc and night #2d3561.
+- The illustration palette is sky #d3effc (the Light sketchbook level 2 sky), sea #a9d2e6, leaf #8cc084, deep green #5a9a5f, yellow #f6c453, persimmon #d9573b, orange #ef9a4a and sand #eadcbc. No night colours: pictures are always daytime.
+- Big pictures are saved as WebP with a JPEG fallback inside `<picture>` (PNG when the picture needs a see-through background, like the map), sized at twice the largest width they are shown at. Their file names end in `-sketch`.
 - Icons are doodle line icons with round ends, never emoji. Line width is the icon size divided by 20.
 
 | Token | Phone | Tablet upright | Tablet sideways | Computer | Rule |
@@ -330,7 +333,7 @@ The Blog lives at /blog/ (founder decision, 28 November 2026: called 'Blog', lin
 - **Article page:** '← Back to the blog', the theme label, the h1 title with the terracotta squiggle under it (like every page title), the byline 'By Dr Chiawei Wang' (links to his profile) · the date, one 16:9 picture with alt text, then the body at text-body-lg with h2 section headings at 32px (bigger than the point titles, as on Our mission), every paragraph capped at 40em (720px), the same rule as every other page (founder decision, 30 November 2026) so its right edge lines up with the picture, with short h2 subheads. Articles are 600 to 900 words in short paragraphs. The header button jumps to the waitlist on the same page. Inside an article there is no 'Join the waitlist' line or button: the header button and the postcard are enough. The closing section points readers to the waitlist form at the end of the page with a bold text link. An article opens with a short stand-first in serif (Noto Serif 500, 22px phone, 24px from 769px, near-black). A list of points uses the mission page's icon and words (tinted blob icons, serif heading, body below), never plain bullets (founder decisions, 30 November 2026).
 - **End of each article:** the home waitlist postcard with the same fields and consent line (no new data), then 'More from the blog' with two or three related article cards once there are others.
 - **For Google and sharing:** each page has its own title, description, canonical link, Open Graph and Twitter tags and preview picture. The Open Graph and Twitter tags are written in the page's HTML, never added by JavaScript, so X, Facebook and LinkedIn can read them, and the Twitter tags repeat the Open Graph values with the large picture card. Articles carry BlogPosting structured data (author, date, picture, publisher) and the Blog page carries Blog structured data. Every page is in sitemap.xml and every article is in the RSS feed at /blog/feed.xml.
-- **Article pictures:** each article has its own hand-drawn picture in the illustration palette, saved as PNG and WebP at 1280 by 720 so the Chinese text looks the same on every device. A 1200 by 630 social version adds the title and logo on cream and is the article's link preview. When a title has two parts ('Meet Yaglot, starting with Mandarin'), the page title, heading and feed keep the second part lower case after the comma. On social images, where the second part becomes its own subtitle line, it starts with a capital ('Meet Yaglot' above 'Starting with Mandarin') (founder decision, 1 December 2026). The founder also gets a 1080 by 1350 version for Instagram (not on the site).
+- **Article pictures:** each article has its own hand-drawn picture in the illustration palette, saved as WebP with a JPEG fallback at 1280 by 720 so the Chinese text looks the same on every device. A 1200 by 630 social version adds the title and logo on cream and is the article's link preview. When a title has two parts ('Meet Yaglot, starting with Mandarin'), the page title, heading and feed keep the second part lower case after the comma. On social images, where the second part becomes its own subtitle line, it starts with a capital ('Meet Yaglot' above 'Starting with Mandarin') (founder decision, 1 December 2026). The founder also gets a 1080 by 1350 version for Instagram (not on the site).
 - **Adding an article:** computer and phone boards on the canvas's 'Blog' page, under a title with its date and name; the first page keeps only the Blog and Article templates (founder decision, 30 November 2026). Then one small pull request with the new page in /blog/, its card at the top of the Blog page (and in its structured data), its sitemap entry and its feed item. Before it goes live, the facts, Mandarin and pinyin are checked and nothing confidential appears.
 
 ## 8. Page patterns and content
@@ -495,14 +498,14 @@ This is Part B. It is the earlier DESIGN.md, kept as it was apart from headings 
 
 The site uses a hand-drawn, felt-tip doodle style. This section is the summary; sections 1 to 11 give the details. All of them describe the live site.
 
-**Illustrations** (`images/illustrations/`, all SVG, made with rough.js)
-- Wobbly brown ink outlines (`#3a2f2a`) with scribbled hachure fills over flat colour, on cream paper
-- Illustration palette: sky `#d6eaf5`, sea `#a9d2e6`, leaf green `#8cc084`, deep green `#5a9a5f`, sunny yellow `#f6c453`, persimmon `#d9573b`, orange `#ef9a4a`, sand ground `#eadcbc`, navy night `#2d3561`
+**Illustrations** (`images/illustrations/`; big pictures are Light sketchbook level 2 WebP and JPEG from Yaglot visual since 5 December 2026, small doodles are SVG made with rough.js)
+- Light sketchbook level 2: coloured-pencil and watercolour picture-book style, warm hand-drawn outlines that wobble slightly, a little hatching, always daytime
+- Illustration palette: sky `#d3effc`, sea `#a9d2e6`, leaf green `#8cc084`, deep green `#5a9a5f`, sunny yellow `#f6c453`, persimmon `#d9573b`, orange `#ef9a4a`, sand ground `#eadcbc`
 - Taiwan scenes:
-  - Hero panorama: mountains, temple with lanterns, high-speed train, Taipei 101, two hikers, a parked light-blue scooter centred under the temple (clear of the railway)
-  - Taiwan map: compass with 'N', heart on Miaoli, Taipei 101, Jiufen lanterns, Turtle Island, Taoyuan Airport plane, Gaomei wind turbines, Taroko Gorge, Sun Moon Lake, Alishan train, Tainan temple, Lotus Pond pagodas, Taitung balloon, Kenting lighthouse, plus Penghu, Green Island and Orchid Island
-  - Night market (waitlist postcard): sky lanterns, moon, three stalls with food at realistic sizes (地瓜球, 珍珠奶茶, 臭豆腐)
-  - Kenting beach (construction page): sandcastle, palms with ringed trunks, red-and-white striped umbrella, lighthouse on a complete hill, starfish and shell; shown in full on phones (not cropped)
+  - Hero panorama (`hero-sketch`): a wide empty sky over a strip of snow-capped mountains, red lanterns, a temple, pine trees, a high-speed train, two hikers on a dotted path, the sun with beams, a rain cloud, Taipei 101 and a light-blue scooter
+  - Taiwan map (`taiwan-map-sketch`, see-through background): compass, plane, Taipei 101, lanterns, Turtle Island, wind turbines, mountains, a lake, high-speed train, temple, hot-air balloon, lighthouses, a sailing boat and the outlying islands
+  - Market (waitlist postcard, `market-sketch`): a sunny daytime market with striped stalls, lanterns, a temple roof and shoppers with bubble tea; the signs are blank
+  - Kenting beach (construction and 404 pages, `kenting-beach-sketch`): sandcastle, palms, striped umbrella, lighthouse on a hill, sailing boat, starfish and shell; shown in full on phones (not cropped), in a 2px ink frame with the wobbly radius and chunky shadow so its square edges sit neatly on the page
 - In pictures, Chinese and pinyin are always centre-aligned: each character and its pinyin syllable share one centre line (nǐ under 你, hǎo under 好), and a word, its pinyin and any English are centred as a group. The centre is judged by eye, so check a close-up and show the founder before it is final (founder decision, 30 November 2026)
 - A sun always has beams: short straight golden (#e0a526) lines all round it, clear of the sun's edge, like the hero and Kenting beach suns. A picture shows either day (sun) or night (moon), never both (founder decisions, 30 November 2026)
 - Cartoon people in side-on, active poses (walking, pointing, kneeling, lifting), not stick figures; every person looks different (hair, clothes, skin tone, age), never repeated across pictures
@@ -511,14 +514,14 @@ The site uses a hand-drawn, felt-tip doodle style. This section is the summary; 
 - Drawings must not touch or overlap other lines or picture edges at any screen size
 
 **Surfaces and shapes**
-- Hero background sky `#d6eaf5`; paper `#fffaf0`; sand section `#efe7d6`
+- Hero background sky `#d3effc` (matches the hero picture's sky, so there is no seam); paper `#fffaf0`; sand section `#efe7d6`
 - Cards and buttons: 2px ink border, wobbly radius (`18px 22px 16px 24px / 22px 16px 24px 18px`), chunky ink shadow (`0 5px 0 0` ink), slight tilt (no more than 0.5° on text cards)
 - Wavy SVG edges between sections; squiggle under headings; postcard-style waitlist with stamp
 - Banner: soft sand stripes (`#eadcbc` / `#e2d1ab`), warm grey text `#57534e`, three blinking dots (9px, yellow, orange, terracotta, one after another, centred on the text) like the 'Reach out to us at' box on the construction page; text 'We're building our first Mandarin course. Coming soon!'; stays at the top while scrolling on screens wider than 760px (where it fits on one line), scrolls away below that
 
 **Phrase cards**: dark-outlined cards floating in the hero sky band (desktop) or grouped above the picture (below 1024px); characters in terracotta, pinyin in olive `#5f7146`.
 - Desktop: the hero picture height follows the screen width (`max(420px, 29vw + 215px)`) so the cards always sit just above the mountains
-- Below 1024px: cards grouped with 30px between rows and 24px between cards, 44px space above; picture shown at 9:4
+- Below 1024px: cards grouped with 30px between rows and 24px between cards, 44px space above; picture shown at 7:2, which trims empty sky so the scene sits right under the cards
 
 **Text and small details**
 - Hero subtitle 26px (20px on phones); doodle star 42px (32px on phones); bell beside the waitlist heading 50px (40px on phones)
@@ -532,7 +535,7 @@ The site uses a hand-drawn, felt-tip doodle style. This section is the summary; 
 - Icon shape: a terracotta circle with the cream symbol, used for the browser tab icons (`favicon.ico`, `favicon.svg`, `favicon-96x96.png`) and `images/brand/yaglot_circle.png` (the circle on a transparent background)
 - Phone home-screen and app icons (`apple-touch-icon.png`, `web-app-manifest-*.png`) stay full squares, because phones cut them into their own rounded or circle shape
 - Icon links (in `index.html`, `construction.html` and `site.webmanifest`) end in a version tag, currently `?v=2`. Raise the number whenever an icon file changes, so browsers fetch the new icons instead of showing their saved copies
-- Social preview picture: `images/social-preview-v2.png` (1200 × 630, renamed from `social_preview.png` on 4 December 2026 so X, Facebook and LinkedIn fetch it afresh): the logo and 'Language learning that makes sense' (no exclamation mark; was 'Language learning, reimagined!' until 4 December 2026) above the hero scene; not a logo file. To refresh a cached preview, give the picture a new file name, and keep a copy under the old name so posts already shared still show a picture
+- Social preview picture: `images/social-preview-v3.png` (1200 × 630, redrawn from the Light sketchbook level 2 hero on 5 December 2026; `social-preview-v2.png` and `social_preview.png` are kept as copies of it): the logo and 'Language learning that makes sense' (no exclamation mark; was 'Language learning, reimagined!' until 4 December 2026) above the hero scene; not a logo file. To refresh a cached preview, give the picture a new file name, and keep a copy under the old name so posts already shared still show a picture
 - The nine logo files, all in `images/brand/` (names use underscores, `_`):
   - `yaglot_name_with_symbol.png`: terracotta symbol and name, transparent (the header logo)
   - `yaglot_circle.png`: the circle on its own, transparent
@@ -553,7 +556,7 @@ The site uses a hand-drawn, felt-tip doodle style. This section is the summary; 
 
 #### 1. Visual identity
 
-Warm, playful and hand-made: a sketchbook of Taiwan. Felt-tip doodle scenes sit behind clean, flat interactive elements (buttons, cards, form) with dark ink outlines, so the whole site feels like one drawn page.
+Warm, playful and hand-made: a picture book of Taiwan. Coloured-pencil and watercolour scenes (Light sketchbook level 2) sit behind clean, flat interactive elements (buttons, cards, form) with dark ink outlines, so the whole site feels like one drawn page.
 
 **Key characteristics**
 - Cream and parchment surfaces, never pure white page backgrounds
@@ -578,7 +581,7 @@ All values are hex. Neutrals are warm (yellow-brown undertone), never cool grey.
 | `--surface` | `#faf9f5` | Cards, postcard, phrase cards |
 | `--sand` | `#efe7d6` | Features section background |
 | `--sky` | `#fffaf0` | Cream paper; header background |
-| Hero sky | `#d6eaf5` | Hero section background |
+| Hero sky | `#d3effc` | Hero section background |
 
 ##### Text and ink
 
@@ -717,7 +720,7 @@ Buttons press down on hover (`translateY(3px)`, shadow 2px) and fully on click (
 - Logo left (72px tall, 52px on phones, 46px under 375px wide), button right; a squiggle draws under the logo on hover, and the logo takes you back to the top
 
 ##### Waitlist postcard
-- Two halves: night-market picture and form; stacks on screens 1024px and below
+- Two halves: market picture and form; stacks on screens 1024px and below
 - Dashed stamp with the bell, dashed postcard lines
 - Email box: 2px ink border, `--wobble`, white, 52px tall (48px on phone), terracotta focus ring (superseded, see section 7); spoken label 'Email address' for screen readers (superseded, see section 7)
 - Sends each sign-up to the Google Sheet through Google Apps Script with these fields (no personal data beyond the email):
@@ -779,7 +782,7 @@ Buttons press down on hover (`translateY(3px)`, shadow 2px) and fully on click (
 | Width | Key changes |
 |---|---|
 | 1024px and above | Phrase cards float in the hero sky; map beside text; postcard side by side |
-| Below 1024px | Phrase cards grouped above the hero picture (picture at 9:4); map above text; postcard stacked |
+| Below 1024px | Phrase cards grouped above the hero picture (picture at 7:2); map above text; postcard stacked |
 | 768px and below | Smaller text sizes, one-column feature cards, full-width button, two-column footer, 52px logo (46px under 375px) |
 | 760px and below | Banner no longer sticky |
 | 520px and below | Smaller banner text |
