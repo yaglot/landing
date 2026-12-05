@@ -168,7 +168,8 @@
       .uc-back { margin-top: 28px; }
       .uc-back a { font-size: 18px; font-weight: 700; text-decoration: none; }
       @media (hover: hover) { .uc-back a:hover { text-decoration: underline; } }
-      .uc-art { display: block; width: 100%; max-width: 1400px; height: auto; margin: 40px auto 0; }
+      picture { display: contents; }
+      .uc-art { display: block; width: 100%; max-width: 1400px; height: auto; margin: 40px auto 0; border: 2px solid var(--ink); border-radius: var(--wobble); box-shadow: var(--chunky); box-sizing: border-box; }
       @media (max-width: 1023px) { .uc-heading { font-size: 48px; } }
       @media (max-width: 768px) {
         .uc-wrap { padding: 48px 16px 0; }
@@ -356,7 +357,7 @@
       <p class="nf-cta"><a class="btn btn-primary btn-olive" href="/">Go to the home page</a></p>
       <p class="nf-more">Or try our <a href="/faqs">FAQs</a> or <a href="/contact">contact us</a>.</p>
 
-      <img class="uc-art" src="/images/illustrations/kenting-beach.svg" alt="" aria-hidden="true">
+      <picture><source srcset="/images/illustrations/kenting-beach-sketch.webp" type="image/webp"><img class="uc-art" src="/images/illustrations/kenting-beach-sketch.jpg" width="1600" height="600" alt="" aria-hidden="true"></picture>
     </div>
   </main>
   <svg class="footer-wave" style="background: #fffaf0;" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 180 10 380 66 600 36 S 1000 8 1200 38 S 1380 56 1440 30 V72 H0 Z" fill="#141413"></path></svg>

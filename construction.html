@@ -9,13 +9,13 @@
   <meta property="og:description" content="Sign up for early access and an exclusive price.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yaglot.com/construction">
-  <meta property="og:image" content="https://yaglot.com/images/social-preview-v2.png">
+  <meta property="og:image" content="https://yaglot.com/images/social-preview-v3.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Yaglot is coming soon!">
   <meta name="twitter:description" content="Sign up for early access and an exclusive price.">
-  <meta name="twitter:image" content="https://yaglot.com/images/social-preview-v2.png">
+  <meta name="twitter:image" content="https://yaglot.com/images/social-preview-v3.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="icon" type="image/png" href="/favicon-96x96.png?v=2" sizes="96x96">
@@ -169,7 +169,8 @@
       .uc-back { margin-top: 28px; }
       .uc-back a { font-size: 18px; font-weight: 700; text-decoration: none; }
       @media (hover: hover) { .uc-back a:hover { text-decoration: underline; } }
-      .uc-art { display: block; width: 100%; max-width: 1400px; height: auto; margin: 40px auto 0; }
+      picture { display: contents; }
+      .uc-art { display: block; width: 100%; max-width: 1400px; height: auto; margin: 40px auto 0; border: 2px solid var(--ink); border-radius: var(--wobble); box-shadow: var(--chunky); box-sizing: border-box; }
       @media (max-width: 1023px) { .uc-heading { font-size: 48px; } }
       @media (max-width: 768px) {
         .uc-wrap { padding: 48px 16px 0; }
@@ -360,7 +361,7 @@
 
       <p class="uc-back"><a href="./"><span aria-hidden="true">←</span> Back to the home page</a></p>
 
-      <img class="uc-art" src="images/illustrations/kenting-beach.svg" alt="" aria-hidden="true">
+      <picture><source srcset="images/illustrations/kenting-beach-sketch.webp" type="image/webp"><img class="uc-art" src="images/illustrations/kenting-beach-sketch.jpg" width="1600" height="600" alt="" aria-hidden="true"></picture>
     </div>
   </main>
   <svg class="footer-wave" style="background: #fffaf0;" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 180 10 380 66 600 36 S 1000 8 1200 38 S 1380 56 1440 30 V72 H0 Z" fill="#141413"></path></svg>
