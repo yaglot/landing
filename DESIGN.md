@@ -209,6 +209,8 @@ Icon tints #fbe0d6, #dcedf6 and #fbecc4 sit only behind icons.
 
 Hand-drawn doodles sit behind the page, and flat outlined elements sit on top.
 
+**Styles (founder decision, 5 December 2026).** Yaglot has two picture styles. Sketchbook is for everything that stays still: the website, articles, covers, banners, posts, fact cards and app pictures. Soft flat is for everything that moves: app animation, videos and short clips. Every picture on this site is Sketchbook, in the light version only: daytime, light skies, never a dark or night scene. Pictures are made by the Yaglot visual chat in ChatGPT from a prompt written here, never drawn here.
+
 - Doodles are felt-tip style (rough.js), with wobbly lines and scribbled fills. Doodles are never flat with an ink border.
 - Among flat items with one fill and a 2px ink border, only controls move or change when hovered or pressed. Reading cards (phrase cards, feature cards and the construction 'Reach out' box) stay still. The one exception (founder's choice, 20 November 2026): the feature cards themselves stay still, but on a computer each card's icon bounces and wiggles while the card is hovered (up 8px, a tilt of up to 12 degrees and a 15% grow, settling within 0.7s and repeating every 1.4s); it is off with reduced motion. A single small wiggle was too subtle, and a card lift was turned down.
 - Outlines are ink, 1.4 to 2.2px wide at full artwork size. Wood and trunks may use #7a5236.
