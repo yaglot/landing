@@ -173,7 +173,7 @@ Warm neutrals carry the page. Terracotta marks the brand and 'Join the waitlist'
 | surface | #faf9f5 | Cards, postcard, phrase cards |
 | cream | #fffaf0 | Header, inner pages (the site calls it --sky) |
 | sand | #efe7d6 | Features section |
-| hero-sky | #cae9f6 | Hero section |
+| hero-sky | #d3effc | Hero section |
 | white | #ffffff | Form boxes only |
 | card-hover | #f3efe6 | FAQ card on hover |
 
@@ -215,7 +215,7 @@ Hand-drawn doodles sit behind the page, and flat outlined elements sit on top.
 - Among flat items with one fill and a 2px ink border, only controls move or change when hovered or pressed. Reading cards (phrase cards, feature cards and the construction 'Reach out' box) stay still. The one exception (founder's choice, 20 November 2026): the feature cards themselves stay still, but on a computer each card's icon bounces and wiggles while the card is hovered (up 8px, a tilt of up to 12 degrees and a 15% grow, settling within 0.7s and repeating every 1.4s); it is off with reduced motion. A single small wiggle was too subtle, and a card lift was turned down.
 - Outlines are ink, 1.4 to 2.2px wide at full artwork size. Wood and trunks may use #7a5236.
 - Drawings stay at least 12px from text, buttons, other lines and picture edges on computer and tablet, 8px on phone. They never touch.
-- The illustration palette is sky #cae9f6 (the Light sketchbook level 2 sky), sea #a9d2e6, leaf #8cc084, deep green #5a9a5f, yellow #f6c453, persimmon #d9573b, orange #ef9a4a and sand #eadcbc. No night colours: pictures are always daytime.
+- The illustration palette is sky #d3effc (the Light sketchbook level 2 sky), sea #a9d2e6, leaf #8cc084, deep green #5a9a5f, yellow #f6c453, persimmon #d9573b, orange #ef9a4a and sand #eadcbc. No night colours: pictures are always daytime.
 - Big pictures are saved as WebP with a JPEG fallback inside `<picture>` (PNG when the picture needs a see-through background, like the map), sized at twice the largest width they are shown at. Their file names end in `-sketch`.
 - Icons are doodle line icons with round ends, never emoji. Line width is the icon size divided by 20.
 
@@ -500,7 +500,7 @@ The site uses a hand-drawn, felt-tip doodle style. This section is the summary; 
 
 **Illustrations** (`images/illustrations/`; big pictures are Light sketchbook level 2 WebP and JPEG from Yaglot visual since 5 December 2026, small doodles are SVG made with rough.js)
 - Light sketchbook level 2: coloured-pencil and watercolour picture-book style, warm hand-drawn outlines that wobble slightly, a little hatching, always daytime
-- Illustration palette: sky `#cae9f6`, sea `#a9d2e6`, leaf green `#8cc084`, deep green `#5a9a5f`, sunny yellow `#f6c453`, persimmon `#d9573b`, orange `#ef9a4a`, sand ground `#eadcbc`
+- Illustration palette: sky `#d3effc`, sea `#a9d2e6`, leaf green `#8cc084`, deep green `#5a9a5f`, sunny yellow `#f6c453`, persimmon `#d9573b`, orange `#ef9a4a`, sand ground `#eadcbc`
 - Taiwan scenes:
   - Hero panorama (`hero-sketch`): a wide empty sky over a strip of snow-capped mountains, red lanterns, a temple, pine trees, a high-speed train, two hikers on a dotted path, the sun with beams, a rain cloud, Taipei 101 and a light-blue scooter
   - Taiwan map (`taiwan-map-sketch`, see-through background): compass, plane, Taipei 101, lanterns, Turtle Island, wind turbines, mountains, a lake, high-speed train, temple, hot-air balloon, lighthouses, a sailing boat and the outlying islands
@@ -514,7 +514,7 @@ The site uses a hand-drawn, felt-tip doodle style. This section is the summary; 
 - Drawings must not touch or overlap other lines or picture edges at any screen size
 
 **Surfaces and shapes**
-- Hero background sky `#cae9f6` (matches the hero picture's sky, so there is no seam); paper `#fffaf0`; sand section `#efe7d6`
+- Hero background sky `#d3effc` (matches the hero picture's sky, so there is no seam); paper `#fffaf0`; sand section `#efe7d6`
 - Cards and buttons: 2px ink border, wobbly radius (`18px 22px 16px 24px / 22px 16px 24px 18px`), chunky ink shadow (`0 5px 0 0` ink), slight tilt (no more than 0.5° on text cards)
 - Wavy SVG edges between sections; squiggle under headings; postcard-style waitlist with stamp
 - Banner: soft sand stripes (`#eadcbc` / `#e2d1ab`), warm grey text `#57534e`, three blinking dots (9px, yellow, orange, terracotta, one after another, centred on the text) like the 'Reach out to us at' box on the construction page; text 'We're building our first Mandarin course. Coming soon!'; stays at the top while scrolling on screens wider than 760px (where it fits on one line), scrolls away below that
@@ -581,7 +581,7 @@ All values are hex. Neutrals are warm (yellow-brown undertone), never cool grey.
 | `--surface` | `#faf9f5` | Cards, postcard, phrase cards |
 | `--sand` | `#efe7d6` | Features section background |
 | `--sky` | `#fffaf0` | Cream paper; header background |
-| Hero sky | `#cae9f6` | Hero section background |
+| Hero sky | `#d3effc` | Hero section background |
 
 ##### Text and ink
 
