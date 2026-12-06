@@ -514,7 +514,7 @@ The site uses a hand-drawn, felt-tip doodle style. This section is the summary; 
 - Drawings must not touch or overlap other lines or picture edges at any screen size
 
 **Surfaces and shapes**
-- Hero background sky `#ddeefa` (matches the hero picture's sky, so there is no seam); paper `#fffaf0`; sand section `#efe7d6`
+- Hero background: the hero picture's own pencil-sky texture (`hero-sky`, a seamless strip cut from the picture's sky, repeated down the whole hero at the picture's scale) over sky `#ddeefa`; the picture's top edge fades into it over 96px, so the hero reads as one drawing with no seam (founder request, 6 December 2026); paper `#fffaf0`; sand section `#efe7d6`
 - Cards and buttons: 2px ink border, wobbly radius (`18px 22px 16px 24px / 22px 16px 24px 18px`), chunky ink shadow (`0 5px 0 0` ink), slight tilt (no more than 0.5° on text cards)
 - Wavy SVG edges between sections; squiggle under headings; postcard-style waitlist with stamp
 - Banner: soft sand stripes (`#eadcbc` / `#e2d1ab`), warm grey text `#57534e`, three blinking dots (9px, yellow, orange, terracotta, one after another, centred on the text) like the 'Reach out to us at' box on the construction page; text 'We're building our first Mandarin course. Coming soon!'; stays at the top while scrolling on screens wider than 760px (where it fits on one line), scrolls away below that
@@ -581,7 +581,7 @@ All values are hex. Neutrals are warm (yellow-brown undertone), never cool grey.
 | `--surface` | `#faf9f5` | Cards, postcard, phrase cards |
 | `--sand` | `#efe7d6` | Features section background |
 | `--sky` | `#fffaf0` | Cream paper; header background |
-| Hero sky | `#ddeefa` | Hero section background |
+| Hero sky | `#ddeefa` | Hero section background, under the `hero-sky` pencil texture |
 
 ##### Text and ink
 
