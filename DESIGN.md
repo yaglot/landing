@@ -133,7 +133,7 @@ Headings use Noto Serif and everything else uses Noto Sans. Every size comes fro
 | text-small | 16px | 16px | 16px | 16px | Pinyin on the Home phrase cards, copyright, 'ALMOST THERE', 'Last updated', the blog byline and post dates (kept below the 18px body so they read as notes, founder check, 4 December 2026). The smallest size on the site (founder decision, 28 November 2026) |
 | text-chinese | 32px | 36px | 40px | 40px | Phrase cards. Inside sentences, match the sentence |
 
-- Weights are 400 for text and 500 for headings, banner and pinyin. Buttons, links, labels, warnings and FAQ questions use 700. Only those load (Noto Serif 500, Noto Sans 400, 500 and 700, Noto Sans TC and SC 400).
+- Weights are 400 for text and pinyin, and 500 for headings and banner. On phrase cards, pinyin and English are the same size and weight, so the characters lead and learners don't lean on the helpers (founder decision, 7 December 2026); pinyin keeps its olive colour. Buttons, links, labels, warnings and FAQ questions use 700. Only those load (Noto Serif 500, Noto Sans 400, 500 and 700, Noto Sans TC and SC 400).
 - Chinese uses Noto Sans TC first, then SC.
 - Nothing goes below 16px, with no exceptions (founder decision, 28 November 2026). 'ALMOST THERE' is accent-active, never terracotta.
 - A lower heading is never bigger than the one above it.
