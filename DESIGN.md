@@ -135,7 +135,7 @@ Headings use Noto Serif and everything else uses Noto Sans. Every size comes fro
 
 - Weights are 400 for text and 500 for headings, banner and pinyin. On phrase cards, pinyin and English are both 16px and much smaller than the characters, so the characters lead; the three lines have the same space between them, about 10px of clear space (founder decision, 7 December 2026; widened from 6px the same day). Buttons, links, labels, warnings and FAQ questions use 700. Only those load (Noto Serif 500, Noto Sans 400, 500 and 700, Noto Sans TC and SC 400).
 - Chinese uses Noto Sans TC first, then SC.
-- Nothing goes below 16px, with no exceptions (founder decision, 28 November 2026). 'ALMOST THERE' is accent-active, never terracotta.
+- Nothing goes below 16px, with no exceptions (founder decision, 28 November 2026). 'ALMOST THERE' is soft navy, never terracotta.
 - A lower heading is never bigger than the one above it.
 - Lines run 45 to 75 characters, spaces included (width-paragraph, section 2). On phones below 360px, 35 to 75.
 - Sentence case everywhere. Capitals only for 16px labels, spaced 0.08em.
@@ -163,7 +163,7 @@ The nine logo files live in images/brand and are listed in Part B (Logo). The he
 
 ## 5. Colour
 
-Warm neutrals carry the page. Terracotta marks the brand and 'Join the waitlist', and olive marks every other button. Colours are the same on every device.
+Warm neutrals carry the page. Terracotta marks the brand and 'Join the waitlist', and olive marks every other button. Soft navy marks highlighted words that aren't clickable (founder decision, 10 December 2026). Colours are the same on every device.
 
 ### Surfaces
 
@@ -185,9 +185,10 @@ Icon tints #fbe0d6, #dcedf6 and #fbecc4 sit only behind icons.
 |---|---|---|---|
 | accent | #b85c38 | Logo, 'Join the waitlist' buttons and decoration such as squiggles, icons, the stamp and the progress bar (founder decision). Also Chinese characters at 24px and above | 4.4 to 1 on cream, 4.3 to 1 on surface. Never for text under 24px |
 | link | #9b4d2f | Every link on a light background, inside sentences and standalone such as '← Back to the home page' (founder decision). The site calls it --accent-hover | 5.8 to 1 on cream, at least 5.4 to 1 on other light backgrounds |
-| accent-active | #833f26 | Pressed 'Join the waitlist', warnings, word counter over 500, box border on error, focus outline on light backgrounds, 'ALMOST THERE' | 7.5 to 1 on cream. Only 2.4 to 1 on fg, so never in the footer |
+| accent-active | #833f26 | Pressed 'Join the waitlist', warnings, word counter over 500, box border on error, focus outline on light backgrounds | 7.5 to 1 on cream. Only 2.4 to 1 on fg, so never in the footer |
 | accent-on | #f7f0e3 | Text on every button, focus outline in the footer (founder decision) | 4.0 to 1 on accent, 4.7 to 1 on olive, 16.3 to 1 on fg |
-| olive | #5f7146 | Every other button, pinyin (founder decision) | 5.1 to 1 on surface |
+| olive | #5f7146 | Every other button (founder decision) | 5.1 to 1 on surface |
+| navy | #34497a | Highlighted words that are not links: pinyin, FAQ 'ya' and 'glot', 'ALMOST THERE' (founder decision, 10 December 2026) | 8.4 to 1 on surface |
 | olive-pressed | #45532f | Pressed olive button | 7.3 to 1 under accent-on |
 | fg | #141413 | Headings (including 'You're in!'), main text, labels, footer background | 17.7 to 1 on cream |
 | muted | #5e5d59 | Paragraphs, feature card text | 6.0 to 1 on parchment |
@@ -410,9 +411,9 @@ Contrast is how much text stands out from its background. Small text needs 4.5 t
 | accent-on on accent | 'Join the waitlist', every page | 19px bold | 4.0 to 1 | Passes only as large text, so button text is always text-button |
 | link on cream or surface | Links in text, '← Back to the home page', 'privacy notice' under both forms, FAQ links | 16 to 18px bold | 5.4 to 5.8 to 1 | Pass. Terracotta here would fail (4.3 to 4.4 to 1) |
 | accent on surface | Phrase-card characters (text, but large) | 32 to 40px | 4.3 to 1 | Pass (large) |
-| accent-active on cream | 'ALMOST THERE', warnings | 16px | 7.5 to 1 | Pass |
+| accent-active on cream | Warnings | 16px | 7.5 to 1 | Pass |
 | accent-on on olive | 'Send message', 'Get in touch' | 19px bold | 4.7 to 1 | Pass |
-| olive on surface | Pinyin, FAQ 'ya' and 'glot' | 14 to 18px | 5.1 to 1 | Pass |
+| navy on surface | Pinyin, FAQ 'ya' and 'glot', 'ALMOST THERE' | 16 to 18px | 8.4 to 1 | Pass |
 | placeholder on white | Example text in boxes | 16px | 4.6 to 1 | Pass, just. Do not lighten it |
 | accent-active or fg on any light background | Warnings, headings, labels | All | 7.4 to 18.4 to 1 | Pass |
 
@@ -519,7 +520,7 @@ The site uses a hand-drawn, felt-tip doodle style. This section is the summary; 
 - Wavy SVG edges between sections; squiggle under headings; postcard-style waitlist with stamp
 - Banner: soft sand stripes (`#eadcbc` / `#e2d1ab`), warm grey text `#57534e`, three blinking dots (9px, yellow, orange, terracotta, one after another, centred on the text) like the 'Reach out to us at' box on the construction page; text 'We're building our first Mandarin course. Coming soon!'; stays at the top while scrolling on screens wider than 760px (where it fits on one line), scrolls away below that
 
-**Phrase cards**: dark-outlined cards floating in the hero sky band (desktop) or grouped above the picture (below 1024px); characters in terracotta, pinyin in olive `#5f7146`.
+**Phrase cards**: dark-outlined cards floating in the hero sky band (desktop) or grouped above the picture (below 1024px); characters in terracotta, pinyin in soft navy `#34497a`.
 - Desktop: the hero picture height follows the screen width (`max(420px, 29vw + 215px)`) so the cards always sit just above the mountains
 - Below 1024px: cards grouped with 30px between rows and 24px between cards, 44px space above; picture shown at 7:2, which trims empty sky so the scene sits right under the cards
 
@@ -591,7 +592,7 @@ All values are hex. Neutrals are warm (yellow-brown undertone), never cool grey.
 | `--ink` | `#3a2f2a` | Outlines and shadows |
 | `--muted` | `#5e5d59` | Body paragraphs, consent line under the waitlist button |
 | `--meta` | `#87867f` | Small print (copyright, privacy page date) |
-| Pinyin | `#5f7146` | Pinyin under Chinese characters (olive) |
+| Pinyin | `#34497a` | Pinyin under Chinese characters (soft navy) |
 | Footer links | `#b0aea5` | Footer link text; hover `#e8a387`; headings ochre `#c8963e` |
 
 ##### Accent
@@ -709,7 +710,7 @@ Buttons press down on hover (`translateY(3px)`, shadow 2px) and fully on click (
 
 ##### Phrase cards (hero)
 - Surface background, 2px ink border, `--wobble`, small tilt, float animation
-- Chinese characters in terracotta, pinyin in olive, meaning in muted text
+- Chinese characters in terracotta, pinyin in soft navy, meaning in muted text
 
 ##### Feature cards
 - Surface background, 2px ink border, `--wobble-lg`, padding 32px 28px, tilts of -0.5°, 0.4° and -0.2°
