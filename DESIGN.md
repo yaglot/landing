@@ -308,7 +308,7 @@ The topics are General question, Feedback or a problem, Organisations, Working w
 
 ### Phrase cards and feature cards
 
-Both are for reading only and never look clickable. Phrase cards show characters (text-chinese), pinyin and meaning and float gently in the hero. Feature cards hold an icon, a text-title heading and a short paragraph in muted. They stay still on hover. They sit in three columns on computer, two on tablet and one on phone, gap-cards apart.
+Both are for reading only and never look clickable. Phrase cards show characters (text-chinese, terracotta), pinyin and meaning (both 16px, weight 400, muted grey) with about 14px of clear space between the three lines, and float gently in the hero (founder decisions, 10 December 2026). Feature cards hold an icon, a text-title heading and a short paragraph in muted. They stay still on hover. They sit in three columns on computer, two on tablet and one on phone, gap-cards apart.
 
 ### FAQ accordion
 
@@ -591,8 +591,8 @@ All values are hex. Neutrals are warm (yellow-brown undertone), never cool grey.
 | `--fg` | `#141413` | Headings and main text; footer background |
 | `--ink` | `#3a2f2a` | Outlines and shadows |
 | `--muted` | `#5e5d59` | Body paragraphs, consent line under the waitlist button |
-| `--meta` | `#87867f` | Small print (copyright, privacy page date) |
-| Pinyin | `#5e5d59` | Pinyin under Chinese characters (muted grey) |
+| `--meta` | `#87867f` | Small print (copyright, privacy page date) (superseded, see section 5) |
+| Pinyin | `#5f7146` | Pinyin under Chinese characters (olive) (superseded, see section 5) |
 | Footer links | `#b0aea5` | Footer link text; hover `#e8a387`; headings ochre `#c8963e` |
 
 ##### Accent
@@ -641,9 +641,9 @@ Nine text sizes: 14, 16, 18, 20, 24, 32, 40, 48, 60 (plus the hero subtitle at 2
 | Page text on Privacy, Terms and Contact (paragraphs, lists, contact intro, 'Or email us' line) and '← Back to the home page' on every page | 18 | 18 | 16 |
 | Body text (paragraphs, feature cards, banner, consent line, form notes and warnings, footer links, construction email line) | 16 | 16 | 16 |
 | Buttons (superseded, see section 3), footer headings | 16 | 16 | 16 |
-| Small text, only for labels people don't need to read closely ('ALMOST THERE', 'Last updated', copyright) | 14 | 14 | 14 |
+| Small text, only for labels people don't need to read closely ('ALMOST THERE', 'Last updated', copyright) (superseded, see section 3) | 14 | 14 | 14 |
 | Chinese characters on phrase cards | 40 | 32 | 32 |
-| Pinyin | 14 | 14 | 14 |
+| Pinyin (superseded, see section 3) | 14 | 14 | 14 |
 | Phrase-card meaning | 16 | 16 | 16 |
 
 ##### Visual sizes
@@ -710,7 +710,7 @@ Buttons press down on hover (`translateY(3px)`, shadow 2px) and fully on click (
 
 ##### Phrase cards (hero)
 - Surface background, 2px ink border, `--wobble`, small tilt, float animation
-- Chinese characters in terracotta, pinyin and meaning in muted grey
+- Chinese characters in terracotta, pinyin in olive, meaning in muted text (superseded, see section 5)
 
 ##### Feature cards
 - Surface background, 2px ink border, `--wobble-lg`, padding 32px 28px, tilts of -0.5°, 0.4° and -0.2°
@@ -738,7 +738,7 @@ Buttons press down on hover (`translateY(3px)`, shadow 2px) and fully on click (
 - Empty or wrong email is not sent: a warning shows under the box in dark terracotta (`--accent-active`, 16px bold) and the box gets a terracotta outline (superseded, see section 7): 'Please enter your email address.' or 'Please enter a valid email address, like name@example.com.' The warning disappears as soon as the visitor types
 
 ##### Stealth banner
-- Sand stripes, warm grey text, blinking terracotta dot
+- Sand stripes, warm grey text, blinking terracotta dot (superseded, see section 6)
 - Sticky above 760px wide; scrolls away at 760px and below
 
 ##### Footer
