@@ -202,6 +202,11 @@
         .cards { order: -1; }
         @keyframes float-sm { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
       }
+      /* Phones show the hero scene 1.5 times closer, from the train to the scooter, so the hikers are big enough to see (founder decision, 10 December 2026) */
+      @media (max-width: 768px) {
+        .scene picture { display: block; position: relative; overflow: hidden; aspect-ratio: 2.6 / 1; -webkit-mask-image: linear-gradient(to bottom, transparent, #000 20px); mask-image: linear-gradient(to bottom, transparent, #000 20px); }
+        .scene picture .scene-art { position: absolute; top: auto; right: auto; bottom: 0; left: -36.75%; width: 150%; max-width: none; height: auto; aspect-ratio: 2 / 1; -webkit-mask-image: none; mask-image: none; }
+      }
       @media (max-width: 768px) {
         h1, .hero h1 { font-size: 40px; }
         .hero .lead { font-size: 20px; }

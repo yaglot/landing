@@ -218,6 +218,7 @@ Hand-drawn doodles sit behind the page, and flat outlined elements sit on top.
 - Drawings stay at least 12px from text, buttons, other lines and picture edges on computer and tablet, 8px on phone. They never touch.
 - The illustration palette is sky #ddeefa (the Light sketchbook level 2 sky), sea #a9d2e6, leaf #8cc084, deep green #5a9a5f, yellow #f6c453, persimmon #d9573b, orange #ef9a4a and sand #eadcbc. Night scenes use a deep blue sky with warm lantern light.
 - Big pictures are saved as WebP with a JPEG fallback inside `<picture>` (PNG when the picture needs a see-through background, like the map), sized at twice the largest width they are shown at. Their file names end in `-sketch`. `picture` is set to `display: contents` and its `source` to `display: none`, so the picture sits in grids exactly as a plain image would.
+- The home hero picture shows in full on computer and tablet (7:2 on tablet upright). On phones (768px and below) it shows 1.5 times closer at 2.6:1, from the train to the scooter, so the hikers are big enough to see; the temple and lanterns are cut off there (founder decision, 10 December 2026). Its top edge fades into the sky over 20px on phones (short, so the sun keeps its colour) and 96px elsewhere.
 - Icons are doodle line icons with round ends, never emoji. Line width is the icon size divided by 20.
 
 | Token | Phone | Tablet upright | Tablet sideways | Computer | Rule |
@@ -522,7 +523,7 @@ The site uses a hand-drawn, felt-tip doodle style. This section is the summary; 
 
 **Phrase cards**: dark-outlined cards floating in the hero sky band (desktop) or grouped above the picture (below 1024px); characters in terracotta, pinyin and English meaning in muted grey `#5e5d59`, so the characters stand out and learners don't lean on the helpers (founder decision, 10 December 2026).
 - Desktop: the hero picture height follows the screen width (`max(420px, 29vw + 215px)`) so the cards always sit just above the mountains
-- Below 1024px: cards grouped with 30px between rows and 24px between cards, 44px space above; picture shown at 7:2, which trims empty sky so the scene sits right under the cards
+- Below 1024px: cards grouped with 30px between rows and 24px between cards, 44px space above; picture shown at 7:2, which trims empty sky so the scene sits right under the cards; on phones (768px and below) it shows 1.5 times closer at 2.6:1, from the train to the scooter (10 December 2026)
 
 **Text and small details**
 - Hero subtitle 26px (20px on phones); doodle star 42px (32px on phones); bell beside the waitlist heading 50px (40px on phones)
@@ -783,7 +784,7 @@ Buttons press down on hover (`translateY(3px)`, shadow 2px) and fully on click (
 | Width | Key changes |
 |---|---|
 | 1024px and above | Phrase cards float in the hero sky; map beside text; postcard side by side |
-| Below 1024px | Phrase cards grouped above the hero picture (picture at 7:2); map above text; postcard stacked |
+| Below 1024px | Phrase cards grouped above the hero picture (picture at 7:2) (superseded on phones, see section 6); map above text; postcard stacked |
 | 768px and below | Smaller text sizes, one-column feature cards, full-width button, two-column footer, 52px logo (46px under 375px) |
 | 760px and below | Banner no longer sticky |
 | 520px and below | Smaller banner text |
