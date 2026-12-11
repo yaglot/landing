@@ -260,7 +260,7 @@ Each component has one job and behaves the same wherever it appears.
 | Header | 79px tall, 152px below 360px | 87px tall | 87px tall | 87px tall | Logo (section 4) on the left links home, 'Join the waitlist' on the right, at least 16px apart on phone. Sticks under the banner. When space runs short the button's side padding shrinks evenly, never its words. If the words still do not fit, as with wider text spacing at 360 to 390px, they wrap and the button grows taller instead of spilling out. Normal view keeps one line, so the header stays 79px. Below 360px the button sits under the logo and the header scrolls away. The button lines up with the logo drawing, not the image box (the file has a 10px transparent edge at 46px tall), and there is 22px of clear space above the drawing, between the drawing and the button, and below the button's shadow. On short screens (600px tall or less) the header scrolls away at every width |
 | Button | 48px tall, 16px side padding (space-4) | 52px tall, 24px side padding (space-5) | 52px tall, 24px side padding (space-5) | 52px tall, 24px side padding (space-5) | text-button. Form buttons fill the width on phone |
 | Text box and Topic | 48px tall | 52px tall | 52px tall | 52px tall | Match the button height. 16px inside on the left and right (space-4), no padding top or bottom. Contact boxes use text-body-lg on tablet and computer |
-| Message box | 150px tall | 150px tall | 150px tall | 150px tall | People can drag it taller |
+| Message box | 220px tall | 220px tall | 220px tall | 220px tall | About 8 lines, so a short message can be reread without scrolling (founder decision, 11 December 2026). People can drag it taller |
 | Label | text-body bold | Contact text-body-lg bold, waitlist text-body bold | Contact text-body-lg bold, waitlist text-body bold | Contact text-body-lg bold, waitlist text-body bold | Above the box, 8px gap. Lines up with the text inside the box (18px in, the 2px border plus 16px) |
 | Warning | text-body bold, accent-active, under the box | text-body bold, accent-active, under the box | text-body bold, accent-active, under the box | text-body bold, accent-active, under the box | One per box |
 | Word counter | text-body | text-body-lg | text-body-lg | text-body-lg | Right-aligned under Message. Reads '0 / 250 words' |
@@ -301,7 +301,7 @@ Button words start with a verb and use three words at most, such as 'Send messag
 
 ### Word counter
 
-It sits under the Message box on the right and counts words as people type. Over 250 it turns accent-active and bold. The box gets a warning only when they press 'Send message'. Screen readers hear the counter only when the count goes over 500.
+It sits under the Message box on the right and counts words as people type. Over 250 it turns accent-active and bold. The box gets a warning only when they press 'Send message'. Screen readers hear the counter only when the count goes over 250.
 
 ### Topic select
 
