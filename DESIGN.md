@@ -263,7 +263,7 @@ Each component has one job and behaves the same wherever it appears.
 | Message box | 220px tall | 220px tall | 220px tall | 220px tall | About 8 lines, so a short message can be reread without scrolling (founder decision, 11 December 2026). People can drag it taller |
 | Label | text-body bold | Contact text-body-lg bold, waitlist text-body bold | Contact text-body-lg bold, waitlist text-body bold | Contact text-body-lg bold, waitlist text-body bold | Above the box, 8px gap. Lines up with the text inside the box (18px in, the 2px border plus 16px) |
 | Warning | text-body bold, accent-active, under the box | text-body bold, accent-active, under the box | text-body bold, accent-active, under the box | text-body bold, accent-active, under the box | One per box |
-| Word counter | text-body | text-body-lg | text-body-lg | text-body-lg | Right-aligned under Message, its right edge in line with the box edge (founder decision, 11 December 2026). Reads '0 / 250 words' |
+| Word counter | text-body | text-body-lg | text-body-lg | text-body-lg | Right-aligned under Message, its right edge in line with the end of the text inside the box (18px in from the box edge: the 2px border plus 16px), mirroring the labels on the left (founder decision, 11 December 2026). Reads '0 / 250 words' |
 | FAQ card | 59px closed | 66px closed, 16px apart | 66px closed, 16px apart | 66px closed, 16px apart | Whole question row opens it |
 | Back link | 46px to tap | 50px to tap | 50px to tap | 50px to tap | text-body-lg bold in link colour |
 | Footer link | 44px to tap, social icons too | 44px to tap, social icons too | 44px to tap, social icons too | 22px tall, 44px on any touch screen | Two columns on phone, four on tablet and computer |

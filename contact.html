@@ -266,7 +266,7 @@
       .btn-olive:active { background: #45532f; }
       .contact-form label, .contact-form .field-error { padding-left: 20px; } /* line up with the text inside the boxes (18px padding + 2px border) */
       .contact-form input, .contact-form select { padding-top: 0; padding-bottom: 0; } /* fixed-height boxes: no vertical padding, so text is never cut off */
-      .contact-form .word-count { font-size: 16px; color: var(--muted); margin: 6px 0 0; text-align: right; }
+      .contact-form .word-count { font-size: 16px; color: var(--muted); margin: 6px 0 0; padding-right: 20px; text-align: right; }
       .contact-form .word-count.over { color: var(--accent-active); font-weight: 700; }
       @media (max-width: 374px) { .logo-img { height: 46px; } }
       /* While sending, the button reads 'Sending…' and stays still with its normal colour, shadow and an arrow cursor */
@@ -311,6 +311,7 @@
       .waitlist-inline input[aria-invalid="true"], .contact-form [aria-invalid="true"] { box-shadow: none; }
       .contact-form label { margin-bottom: 8px; }
       .contact-form label, .contact-form .field-error { padding-left: 18px; } /* lines up with the text in the box: 2px border plus 16px */
+      .contact-form .word-count { padding-right: 18px; }
       /* Contact on tablet and computer: the form text matches the 18px body */
       @media (min-width: 769px) {
         .contact-form label, .contact-form input, .contact-form select, .contact-form textarea, .contact-form .word-count, .contact-form .form-note { font-size: 18px; }
