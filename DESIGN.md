@@ -185,7 +185,7 @@ Icon tints #fbe0d6, #dcedf6 and #fbecc4 sit only behind icons.
 |---|---|---|---|
 | accent | #b85c38 | Logo, 'Join the waitlist' buttons and decoration such as squiggles, icons, the stamp and the progress bar (founder decision). Also Chinese characters at 24px and above | 4.4 to 1 on cream, 4.3 to 1 on surface. Never for text under 24px |
 | link | #9b4d2f | Every link on a light background, inside sentences and standalone such as '← Back to the home page' (founder decision). The site calls it --accent-hover | 5.8 to 1 on cream, at least 5.4 to 1 on other light backgrounds |
-| accent-active | #833f26 | Pressed 'Join the waitlist', warnings, word counter over 500, box border on error, focus outline on light backgrounds | 7.5 to 1 on cream. Only 2.4 to 1 on fg, so never in the footer |
+| accent-active | #833f26 | Pressed 'Join the waitlist', warnings, word counter over 250, box border on error, focus outline on light backgrounds | 7.5 to 1 on cream. Only 2.4 to 1 on fg, so never in the footer |
 | accent-on | #f7f0e3 | Text on every button, focus outline in the footer (founder decision) | 4.0 to 1 on accent, 4.7 to 1 on olive, 16.3 to 1 on fg |
 | olive | #5f7146 | Every other button (founder decision) | 5.1 to 1 on surface |
 | navy | #34497a | Highlighted words that are not links: FAQ 'ya' and 'glot', 'ALMOST THERE' (founder decision, 10 December 2026) | 8.4 to 1 on surface |
@@ -263,7 +263,7 @@ Each component has one job and behaves the same wherever it appears.
 | Message box | 150px tall | 150px tall | 150px tall | 150px tall | People can drag it taller |
 | Label | text-body bold | Contact text-body-lg bold, waitlist text-body bold | Contact text-body-lg bold, waitlist text-body bold | Contact text-body-lg bold, waitlist text-body bold | Above the box, 8px gap. Lines up with the text inside the box (18px in, the 2px border plus 16px) |
 | Warning | text-body bold, accent-active, under the box | text-body bold, accent-active, under the box | text-body bold, accent-active, under the box | text-body bold, accent-active, under the box | One per box |
-| Word counter | text-body | text-body-lg | text-body-lg | text-body-lg | Right-aligned under Message. Reads '0 / 500 words' |
+| Word counter | text-body | text-body-lg | text-body-lg | text-body-lg | Right-aligned under Message. Reads '0 / 250 words' |
 | FAQ card | 59px closed | 66px closed, 16px apart | 66px closed, 16px apart | 66px closed, 16px apart | Whole question row opens it |
 | Back link | 46px to tap | 50px to tap | 50px to tap | 50px to tap | text-body-lg bold in link colour |
 | Footer link | 44px to tap, social icons too | 44px to tap, social icons too | 44px to tap, social icons too | 22px tall, 44px on any touch screen | Two columns on phone, four on tablet and computer |
@@ -301,7 +301,7 @@ Button words start with a verb and use three words at most, such as 'Send messag
 
 ### Word counter
 
-It sits under the Message box on the right and counts words as people type. Over 500 it turns accent-active and bold. The box gets a warning only when they press 'Send message'. Screen readers hear the counter only when the count goes over 500.
+It sits under the Message box on the right and counts words as people type. Over 250 it turns accent-active and bold. The box gets a warning only when they press 'Send message'. Screen readers hear the counter only when the count goes over 500.
 
 ### Topic select
 
@@ -368,7 +368,7 @@ Count only the page content, not the header. A screen shows at most one filled b
 | Email | Empty | 'Please enter your email address.' |
 | Email | Not like name@example.com | 'Please enter a valid email address, like name@example.com.' |
 | Message | Empty | 'Please write your message.' |
-| Message | Over 500 words | 'Please keep your message under 500 words.' |
+| Message | Over 250 words | 'Please keep your message under 250 words.' |
 
 Warnings say what to do, start with 'Please' and never use words like 'invalid' or 'error'.
 
@@ -758,7 +758,7 @@ Buttons press down on hover (`translateY(3px)`, shadow 2px) and fully on click (
 - Careers page: 'No open roles yet, but we'd love to hear from you', then 'We'll post jobs here once we start hiring.' as its own paragraph, and a 'Get in touch' button that opens the contact form with 'Working with us' already picked (contact?topic=Working%20with%20us)
 - FAQs page: intro line ('Answers to the questions we hear most. Can't find yours? Contact us.'), then 15 questions in six groups, most important first and similar questions together (founder decision, 29 November 2026): About Yaglot (What does Yaglot mean?, What is Yaglot?, How does Yaglot work?, How is Yaglot different from Duolingo and others?, Who is behind Yaglot?); Learning with Yaglot (languages, experience); Launch and the waitlist; Plans and prices; Organisations; Your privacy. Each question is a card that opens and closes (the same ink border, wobbly corners and chevron as the Topic dropdown); questions 18 bold, answers 18 (16 on phone). Never mention how paid plans work or any prices. Versions are named faqs-vYY.N (faqs-v26.24 now); record the full wording of every version in the 'Yaglot FAQs versions' document
 - Company details (Yaglot Ltd, England and Wales, company number 17220926, registered office) are on the Terms page, which meets the UK requirement; the footer shows only the copyright line
-- Contact page: intro line 'We'd love to hear whatever is on your mind. We aim to reply within 3 working days.' (founder decision, 29 November 2026), then a form with light grey example text in the boxes, like the waitlist ('John Doe', 'you@example.com', 'What's on your mind?') (Name, Email, Topic dropdown: General question, Feedback or a problem, Suggest a language, Organisations, Working with us, Something else; Message) with 'Send message'; a hidden trap field and a 3-second minimum stop robots; sends `form=contact`, name, email, topic, message and `consent` to the same Google Apps Script, saved in the sheet's 'contact' tab (waitlist sign-ups go to the 'waitlist' tab; the script picks each tab by name and creates it if it's missing); 'Or email us at hello@yaglot.com' underneath; Message is limited to 500 words, with a counter under the box on the right ('0 / 500 words', dark terracotta bold when over) and the warning 'Please keep your message under 500 words.'; Name, Email and Message must be filled in, otherwise a warning shows under each missing box ('Please enter your name.', the same email warnings as the waitlist, 'Please write your message.') and nothing is sent; the Topic dropdown uses our own arrow (a rounded ink-coloured chevron) instead of the browser's
+- Contact page: intro line 'We'd love to hear whatever is on your mind. We aim to reply within 3 working days.' (founder decision, 29 November 2026), then a form with light grey example text in the boxes, like the waitlist ('John Doe', 'you@example.com', 'What's on your mind?') (Name, Email, Topic dropdown: General question, Feedback or a problem, Suggest a language, Organisations, Working with us, Something else; Message) with 'Send message'; a hidden trap field and a 3-second minimum stop robots; sends `form=contact`, name, email, topic, message and `consent` to the same Google Apps Script, saved in the sheet's 'contact' tab (waitlist sign-ups go to the 'waitlist' tab; the script picks each tab by name and creates it if it's missing); 'Or email us at hello@yaglot.com' underneath; Message is limited to 250 words (founder decision, 11 December 2026; was 500), with a counter under the box on the right ('0 / 250 words', dark terracotta bold when over) and the warning 'Please keep your message under 500 words.'; Name, Email and Message must be filled in, otherwise a warning shows under each missing box ('Please enter your name.', the same email warnings as the waitlist, 'Please write your message.') and nothing is sent; the Topic dropdown uses our own arrow (a rounded ink-coloured chevron) instead of the browser's
 - Add back later: Pricing (when there is a public price), Investors (when fundraising), more social icons (as each account goes live)
 
 ---
