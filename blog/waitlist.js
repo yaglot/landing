@@ -137,7 +137,7 @@
           btn.removeAttribute('aria-disabled');
           btn.textContent = 'Join the waitlist';
           btn.style.minWidth = '';
-          failBox.innerHTML = 'Something went wrong. Please try again or email us at&nbsp;<a href="mailto:hello@yaglot.com">hello@yaglot.com</a>.';
+          failBox.innerHTML = 'Something went wrong. Try again or email us at&nbsp;<a href="mailto:hello@yaglot.com">hello@yaglot.com</a>.';
           failBox.hidden = false;
           // Bring the message into view if it is below the screen, without sliding under reduced motion
           const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
