@@ -263,7 +263,7 @@ Each component has one job and behaves the same wherever it appears.
 | Message box | 220px tall | 220px tall | 220px tall | 220px tall | About 8 lines, so a short message can be reread without scrolling (founder decision, 11 December 2026). People can drag it taller |
 | Label | text-body bold | Contact text-body-lg bold, waitlist text-body bold | Contact text-body-lg bold, waitlist text-body bold | Contact text-body-lg bold, waitlist text-body bold | Above the box, 8px gap. Lines up with the text inside the box (18px in, the 2px border plus 16px) |
 | Warning | text-body bold, accent-active, under the box | text-body bold, accent-active, under the box | text-body bold, accent-active, under the box | text-body bold, accent-active, under the box | One per box |
-| Word counter | text-body | text-body-lg | text-body-lg | text-body-lg | Right-aligned under Message, its right edge in line with the end of the text inside the box (18px in from the box edge: the 2px border plus 16px), mirroring the labels on the left (founder decision, 11 December 2026). Reads '0 / 250 words' |
+| Word counter | text-body | text-body-lg | text-body-lg | text-body-lg | On the same line as the Message label, right-aligned (founder decision, 13 December 2026), its right edge in line with the end of the text inside the box (18px in from the box edge: the 2px border plus 16px), mirroring the labels on the left (founder decision, 11 December 2026). Reads '0 / 250 words' |
 | FAQ card | 59px closed | 66px closed, 16px apart | 66px closed, 16px apart | 66px closed, 16px apart | Whole question row opens it |
 | Back link | 46px to tap | 50px to tap | 50px to tap | 50px to tap | text-body-lg bold in link colour |
 | Footer link | 44px to tap, social icons too | 44px to tap, social icons too | 44px to tap, social icons too | 22px tall, 44px on any touch screen | Two columns on phone, four on tablet and computer |
@@ -301,7 +301,7 @@ Button words start with a verb and use three words at most, such as 'Send messag
 
 ### Word counter
 
-It sits under the Message box on the right and counts words as people type. Over 250 it turns accent-active and bold. The box gets a warning only when they press 'Send message'. Screen readers hear the counter only when the count goes over 250.
+It sits on the same line as the Message label, on the right, and counts words as people type (founder decision, 13 December 2026). Over 250 it turns accent-active and bold, and at the same moment 'Keep your message to 250 words.' shows under the box and the box border turns accent-active. Both go as soon as the message is back to 250 words or fewer. Screen readers hear the warning once when the count goes over 250, not after every word. This is the one warning that shows while typing; all others wait for 'Send message'.
 
 ### Topic select
 
@@ -358,19 +358,19 @@ Count only the page content, not the header. A screen shows at most one filled b
 
 ### Form flows
 
-**When we check.** Only when the visitor presses the button. Never while typing or when they leave a box (GOV.UK pattern, approximate).
+**When we check.** When the visitor presses the button. Never while typing or when they leave a box (GOV.UK pattern, approximate), except the Message word limit, which shows as soon as it goes over 250 (founder decision, 13 December 2026).
 
 **What happens on a problem.** Nothing is sent. Every problem shows at once, each warning under its own box. The cursor jumps to the first one, which reads its warning out (section 9). A warning disappears as soon as the visitor types in that box.
 
 | Box | Problem | Warning |
 |---|---|---|
-| Name | Empty | 'Please enter your name.' |
-| Email | Empty | 'Please enter your email address.' |
-| Email | Not like name@example.com | 'Please enter a valid email address, like name@example.com.' |
-| Message | Empty | 'Please write your message.' |
-| Message | Over 250 words | 'Please keep your message under 250 words.' |
+| Name | Empty | 'Enter your name.' |
+| Email | Empty | 'Enter your email address.' |
+| Email | Not like name@example.com | 'Enter a valid email address.' |
+| Message | Empty | 'Write your message.' |
+| Message | Over 250 words | 'Keep your message to 250 words.' |
 
-Warnings say what to do, start with 'Please' and never use words like 'invalid' or 'error'.
+Warnings say what to do in a few words, without 'Please' (founder decision, 13 December 2026), and never use words like 'invalid' or 'error'. The waitlist forms use the same email warnings.
 
 **Sending.** The button reads 'Sending…', keeps its width and focus and cannot be pressed again (section 7). A `role="status"` area says 'Sending…' to screen readers. The result shows after one second at the earliest, so 'Sending…' never flashes. With 'no-cors' we cannot read the answer, so the send counts as done unless the network fails or there is no answer within 15 seconds.
 
@@ -736,7 +736,7 @@ Buttons press down on hover (`translateY(3px)`, shadow 2px) and fully on click (
 - Nothing is stored on the visitor's device (no cookies or browser storage), so no cookie banner is needed. The one exception is the 'don't count me' switch: opening yaglot.com/?notrack saves a single 'yaglot-notrack' note in that browser, only because the visitor asked, and the visit counter then skips that browser. yaglot.com/?track removes it. The privacy notice explains both links (founder decision, 3 December 2026)
 - Privacy notice page: `privacy.html` at yaglot.com/privacy (the earlier /privacy-notice address forwards there), linked from the consent line and the footer 'Privacy' link; same banner, header and footer as the construction page
 - Shows 'Sending…' then a thank-you message
-- Empty or wrong email is not sent: a warning shows under the box in dark terracotta (`--accent-active`, 16px bold) and the box gets a terracotta outline (superseded, see section 7): 'Please enter your email address.' or 'Please enter a valid email address, like name@example.com.' The warning disappears as soon as the visitor types
+- Empty or wrong email is not sent: a warning shows under the box in dark terracotta (`--accent-active`, 16px bold) and the box gets a terracotta outline (superseded, see section 7): 'Enter your email address.' or 'Enter a valid email address.' (no 'Please', founder decision, 13 December 2026) The warning disappears as soon as the visitor types
 
 ##### Stealth banner
 - Sand stripes, warm grey text, blinking terracotta dot (superseded, see section 6)
@@ -758,7 +758,7 @@ Buttons press down on hover (`translateY(3px)`, shadow 2px) and fully on click (
 - Careers page: 'No open roles yet, but we'd love to hear from you', then 'We'll post jobs here once we start hiring.' as its own paragraph, and a 'Get in touch' button that opens the contact form with 'Working with us' already picked (contact?topic=Working%20with%20us)
 - FAQs page: intro line ('Answers to the questions we hear most. Can't find yours? Contact us.'), then 15 questions in six groups, most important first and similar questions together (founder decision, 29 November 2026): About Yaglot (What does Yaglot mean?, What is Yaglot?, How does Yaglot work?, How is Yaglot different from Duolingo and others?, Who is behind Yaglot?); Learning with Yaglot (languages, experience); Launch and the waitlist; Plans and prices; Organisations; Your privacy. Each question is a card that opens and closes (the same ink border, wobbly corners and chevron as the Topic dropdown); questions 18 bold, answers 18 (16 on phone). Never mention how paid plans work or any prices. Versions are named faqs-vYY.N (faqs-v26.24 now); record the full wording of every version in the 'Yaglot FAQs versions' document
 - Company details (Yaglot Ltd, England and Wales, company number 17220926, registered office) are on the Terms page, which meets the UK requirement; the footer shows only the copyright line
-- Contact page: intro line 'We'd love to hear whatever is on your mind. We aim to reply within 3 working days.' (founder decision, 29 November 2026), then a form with light grey example text in the boxes, like the waitlist ('John Doe', 'you@example.com', 'What's on your mind?') (Name, Email, Topic dropdown: General question, Feedback or a problem, Suggest a language, Organisations, Working with us, Something else; Message) with 'Send message'; a hidden trap field and a 3-second minimum stop robots; sends `form=contact`, name, email, topic, message and `consent` to the same Google Apps Script, saved in the sheet's 'contact' tab (waitlist sign-ups go to the 'waitlist' tab; the script picks each tab by name and creates it if it's missing); 'Or email us at hello@yaglot.com' underneath; Message is limited to 250 words (founder decision, 11 December 2026; was 500), with a counter under the box on the right ('0 / 250 words', dark terracotta bold when over) and the warning 'Please keep your message under 250 words.'; Name, Email and Message must be filled in, otherwise a warning shows under each missing box ('Please enter your name.', the same email warnings as the waitlist, 'Please write your message.') and nothing is sent; the Topic dropdown uses our own arrow (a rounded ink-coloured chevron) instead of the browser's
+- Contact page: intro line 'We'd love to hear whatever is on your mind. We aim to reply within 3 working days.' (founder decision, 29 November 2026), then a form with light grey example text in the boxes, like the waitlist ('John Doe', 'you@example.com', 'What's on your mind?') (Name, Email, Topic dropdown: General question, Feedback or a problem, Suggest a language, Organisations, Working with us, Something else; Message) with 'Send message'; a hidden trap field and a 3-second minimum stop robots; sends `form=contact`, name, email, topic, message and `consent` to the same Google Apps Script, saved in the sheet's 'contact' tab (waitlist sign-ups go to the 'waitlist' tab; the script picks each tab by name and creates it if it's missing); 'Or email us at hello@yaglot.com' underneath; Message is limited to 250 words (founder decision, 11 December 2026; was 500), with a counter on the Message label line, on the right ('0 / 250 words', dark terracotta bold when over) and the warning 'Keep your message to 250 words.', shown as soon as it goes over (founder decision, 13 December 2026); Name, Email and Message must be filled in, otherwise a warning shows under each missing box ('Enter your name.', the same email warnings as the waitlist, 'Write your message.') and nothing is sent; the Topic dropdown uses our own arrow (a rounded ink-coloured chevron) instead of the browser's
 - Add back later: Pricing (when there is a public price), Investors (when fundraising), more social icons (as each account goes live)
 
 ---
