@@ -219,12 +219,12 @@ Hand-drawn doodles sit behind the page, and flat outlined elements sit on top.
 - The illustration palette is sky #ddeefa (the Light sketchbook level 2 sky), sea #a9d2e6, leaf #8cc084, deep green #5a9a5f, yellow #f6c453, persimmon #d9573b, orange #ef9a4a and sand #eadcbc. Night scenes use a deep blue sky with warm lantern light.
 - Big pictures are saved as WebP with a JPEG fallback inside `<picture>` (PNG when the picture needs a see-through background, like the map), sized at twice the largest width they are shown at. Their file names end in `-sketch`. `picture` is set to `display: contents` and its `source` to `display: none`, so the picture sits in grids exactly as a plain image would.
 - The home hero picture shows in full on computer and tablet (7:2 on tablet upright). On phones (768px and below) it shows 1.5 times closer at 2.6:1, from the train to the scooter, so the hikers are big enough to see; the temple and lanterns are cut off there (founder decision, 10 December 2026). Its top edge fades into the sky over 20px on phones (short, so the sun keeps its colour) and 96px elsewhere.
-- Icons are doodle line icons with round ends, never emoji. Line width is the icon size divided by 20.
+- Icons come from the Yaglot icon set, shared with the Yaglot app (Yaglot visual, Icons page; founder decision, 20 December 2026). Each one is redrawn with the matching Lucide icon as the reference: a little fuller, softer corners, fewer small details, round ends, line 1.75 on a 24 grid, never emoji. An icon is never taken straight from Lucide or drawn from nothing: a new one is redrawn, added to the set board first, then used here and in the app. The six feature icons are target, search, person-standing, tree-palm, globe and lightbulb (person-standing, tree-palm and globe drawn for the set on 20 December 2026). Lucide's ISC notice, and Feather's MIT notice for target and search, sit in a hidden comment before the first icon on each page.
 
 | Token | Phone | Tablet upright | Tablet sideways | Computer | Rule |
 |---|---|---|---|---|---|
-| icon-feature | 40px in 76px blob | 40px in 76px blob | 40px in 76px blob | 40px in 76px blob | Line 2px |
-| icon-belief | 26px in 48px blob | 32px in 60px blob | 32px in 60px blob | 32px in 60px blob | Line 1.6px / 1.3px |
+| icon-feature | 40px in 76px blob | 40px in 76px blob | 40px in 76px blob | 40px in 76px blob | Line 1.75 on the 24 grid (2.9px) |
+| icon-belief | 26px in 48px blob | 32px in 60px blob | 32px in 60px blob | 32px in 60px blob | Line 1.75 on the 24 grid (2.3px / 1.9px) |
 | icon-social | 34px, 44px tap area | 34px, 44px tap area | 34px, 44px tap area | 34px | Official logo only |
 | doodle-star | 32px | 42px | 42px | 42px | Hero subtitle |
 | doodle-bell | 40px | 50px | 50px | 50px | Waitlist heading |
@@ -260,10 +260,10 @@ Each component has one job and behaves the same wherever it appears.
 | Header | 79px tall, 152px below 360px | 87px tall | 87px tall | 87px tall | Logo (section 4) on the left links home, 'Join the waitlist' on the right, at least 16px apart on phone. Sticks under the banner. When space runs short the button's side padding shrinks evenly, never its words. If the words still do not fit, as with wider text spacing at 360 to 390px, they wrap and the button grows taller instead of spilling out. Normal view keeps one line, so the header stays 79px. Below 360px the button sits under the logo and the header scrolls away. The button lines up with the logo drawing, not the image box (the file has a 10px transparent edge at 46px tall), and there is 22px of clear space above the drawing, between the drawing and the button, and below the button's shadow. On short screens (600px tall or less) the header scrolls away at every width |
 | Button | 48px tall, 16px side padding (space-4) | 52px tall, 24px side padding (space-5) | 52px tall, 24px side padding (space-5) | 52px tall, 24px side padding (space-5) | text-button. Form buttons fill the width on phone |
 | Text box and Topic | 48px tall | 52px tall | 52px tall | 52px tall | Match the button height. 16px inside on the left and right (space-4), no padding top or bottom. Contact boxes use text-body-lg on tablet and computer |
-| Message box | 150px tall | 150px tall | 150px tall | 150px tall | People can drag it taller |
+| Message box | 220px tall | 220px tall | 220px tall | 220px tall | About 8 lines, so a short message can be reread without scrolling (founder decision, 11 December 2026). People can drag it taller |
 | Label | text-body bold | Contact text-body-lg bold, waitlist text-body bold | Contact text-body-lg bold, waitlist text-body bold | Contact text-body-lg bold, waitlist text-body bold | Above the box, 8px gap. Lines up with the text inside the box (18px in, the 2px border plus 16px) |
 | Warning | text-body bold, accent-active, under the box | text-body bold, accent-active, under the box | text-body bold, accent-active, under the box | text-body bold, accent-active, under the box | One per box |
-| Word counter | text-body | text-body-lg | text-body-lg | text-body-lg | Right-aligned under Message. Reads '0 / 250 words' |
+| Word counter | text-body | text-body-lg | text-body-lg | text-body-lg | On the same line as the Message label, right-aligned (founder decision, 13 December 2026), its right edge in line with the end of the text inside the box (18px in from the box edge: the 2px border plus 16px), mirroring the labels on the left (founder decision, 11 December 2026). Reads '0 / 250 words' |
 | FAQ card | 59px closed | 66px closed, 16px apart | 66px closed, 16px apart | 66px closed, 16px apart | Whole question row opens it |
 | Back link | 46px to tap | 50px to tap | 50px to tap | 50px to tap | text-body-lg bold in link colour |
 | Footer link | 44px to tap, social icons too | 44px to tap, social icons too | 44px to tap, social icons too | 22px tall, 44px on any touch screen | Two columns on phone, four on tablet and computer |
@@ -301,7 +301,7 @@ Button words start with a verb and use three words at most, such as 'Send messag
 
 ### Word counter
 
-It sits under the Message box on the right and counts words as people type. Over 250 it turns accent-active and bold. The box gets a warning only when they press 'Send message'. Screen readers hear the counter only when the count goes over 250.
+It sits on the same line as the Message label, on the right, and counts words as people type (founder decision, 13 December 2026). Over 250 it turns accent-active and bold, and at the same moment 'Keep your message to 250 words.' shows under the box and the box border turns accent-active. Both go as soon as the message is back to 250 words or fewer. Screen readers hear the warning once when the count goes over 250, not after every word. This is the one warning that shows while typing; all others wait for 'Send message'.
 
 ### Topic select
 
@@ -358,19 +358,19 @@ Count only the page content, not the header. A screen shows at most one filled b
 
 ### Form flows
 
-**When we check.** Only when the visitor presses the button. Never while typing or when they leave a box (GOV.UK pattern, approximate).
+**When we check.** When the visitor presses the button. Never while typing or when they leave a box (GOV.UK pattern, approximate), except the Message word limit, which shows as soon as it goes over 250 (founder decision, 13 December 2026).
 
 **What happens on a problem.** Nothing is sent. Every problem shows at once, each warning under its own box. The cursor jumps to the first one, which reads its warning out (section 9). A warning disappears as soon as the visitor types in that box.
 
 | Box | Problem | Warning |
 |---|---|---|
-| Name | Empty | 'Please enter your name.' |
-| Email | Empty | 'Please enter your email address.' |
-| Email | Not like name@example.com | 'Please enter a valid email address, like name@example.com.' |
-| Message | Empty | 'Please write your message.' |
-| Message | Over 250 words | 'Please keep your message under 250 words.' |
+| Name | Empty | 'Enter your name.' |
+| Email | Empty | 'Enter your email address.' |
+| Email | Not like name@example.com | 'Enter a valid email address.' |
+| Message | Empty | 'Write your message.' |
+| Message | Over 250 words | 'Keep your message to 250 words.' |
 
-Warnings say what to do, start with 'Please' and never use words like 'invalid' or 'error'.
+Warnings say what to do in a few words, without 'Please' (founder decision, 13 December 2026), and never use words like 'invalid' or 'error'. The waitlist forms use the same email warnings.
 
 **Sending.** The button reads 'Sending…', keeps its width and focus and cannot be pressed again (section 7). A `role="status"` area says 'Sending…' to screen readers. The result shows after one second at the earliest, so 'Sending…' never flashes. With 'no-cors' we cannot read the answer, so the send counts as done unless the network fails or there is no answer within 15 seconds.
 
@@ -380,7 +380,7 @@ Warnings say what to do, start with 'Please' and never use words like 'invalid' 
 
 **Success.** The waitlist shows 'You're in!' and 'We'll let you know as soon as we're ready.' The contact form shows 'Thank you!' and 'Your message is on its way. We aim to reply by email within 3 working days.' Both use the same layout, with no tick. A centred 24px heading in fg sits 8px above one line of text, with 24px of space above and below. The cursor moves to the heading so screen readers announce it.
 
-**Failure.** Only a network failure or 15 seconds with no answer counts. Keep the form and what was typed, and the button reads its normal words again. Show 'Something went wrong. Please try again or email us at hello@yaglot.com.' under the button, in a `role="alert"` area so screen readers read it out. hello@yaglot.com is a mailto link (section 7) and stays on one line with 'at'. The message sits 18px under the button on both forms and in text-body bold accent-active. If it is below the screen, as on phones, it scrolls gently into view (at once with reduced motion). Focus stays on the button, or the box where Enter was pressed. Apart from the hidden box above, never show a success message when nothing was sent.
+**Failure.** Only a network failure or 15 seconds with no answer counts. Keep the form and what was typed, and the button reads its normal words again. Show 'Something went wrong. Try again or email us at hello@yaglot.com.' (no 'Please', founder decision, 13 December 2026) under the button, in a `role="alert"` area so screen readers read it out. hello@yaglot.com is a mailto link (section 7) and stays on one line with 'at'. The message sits 18px under the button on both forms and in text-body bold accent-active. If it is below the screen, as on phones, it scrolls gently into view (at once with reduced motion). Focus stays on the button, or the box where Enter was pressed. Apart from the hidden box above, never show a success message when nothing was sent.
 
 ### Links that pick a topic
 
@@ -736,7 +736,7 @@ Buttons press down on hover (`translateY(3px)`, shadow 2px) and fully on click (
 - Nothing is stored on the visitor's device (no cookies or browser storage), so no cookie banner is needed. The one exception is the 'don't count me' switch: opening yaglot.com/?notrack saves a single 'yaglot-notrack' note in that browser, only because the visitor asked, and the visit counter then skips that browser. yaglot.com/?track removes it. The privacy notice explains both links (founder decision, 3 December 2026)
 - Privacy notice page: `privacy.html` at yaglot.com/privacy (the earlier /privacy-notice address forwards there), linked from the consent line and the footer 'Privacy' link; same banner, header and footer as the construction page
 - Shows 'Sending…' then a thank-you message
-- Empty or wrong email is not sent: a warning shows under the box in dark terracotta (`--accent-active`, 16px bold) and the box gets a terracotta outline (superseded, see section 7): 'Please enter your email address.' or 'Please enter a valid email address, like name@example.com.' The warning disappears as soon as the visitor types
+- Empty or wrong email is not sent: a warning shows under the box in dark terracotta (`--accent-active`, 16px bold) and the box gets a terracotta outline (superseded, see section 7): 'Enter your email address.' or 'Enter a valid email address.' (no 'Please', founder decision, 13 December 2026) The warning disappears as soon as the visitor types
 
 ##### Stealth banner
 - Sand stripes, warm grey text, blinking terracotta dot (superseded, see section 6)
@@ -758,7 +758,7 @@ Buttons press down on hover (`translateY(3px)`, shadow 2px) and fully on click (
 - Careers page: 'No open roles yet, but we'd love to hear from you', then 'We'll post jobs here once we start hiring.' as its own paragraph, and a 'Get in touch' button that opens the contact form with 'Working with us' already picked (contact?topic=Working%20with%20us)
 - FAQs page: intro line ('Answers to the questions we hear most. Can't find yours? Contact us.'), then 15 questions in six groups, most important first and similar questions together (founder decision, 29 November 2026): About Yaglot (What does Yaglot mean?, What is Yaglot?, How does Yaglot work?, How is Yaglot different from Duolingo and others?, Who is behind Yaglot?); Learning with Yaglot (languages, experience); Launch and the waitlist; Plans and prices; Organisations; Your privacy. Each question is a card that opens and closes (the same ink border, wobbly corners and chevron as the Topic dropdown); questions 18 bold, answers 18 (16 on phone). Never mention how paid plans work or any prices. Versions are named faqs-vYY.N (faqs-v26.24 now); record the full wording of every version in the 'Yaglot FAQs versions' document
 - Company details (Yaglot Ltd, England and Wales, company number 17220926, registered office) are on the Terms page, which meets the UK requirement; the footer shows only the copyright line
-- Contact page: intro line 'We'd love to hear whatever is on your mind. We aim to reply within 3 working days.' (founder decision, 29 November 2026), then a form with light grey example text in the boxes, like the waitlist ('John Doe', 'you@example.com', 'What's on your mind?') (Name, Email, Topic dropdown: General question, Feedback or a problem, Suggest a language, Organisations, Working with us, Something else; Message) with 'Send message'; a hidden trap field and a 3-second minimum stop robots; sends `form=contact`, name, email, topic, message and `consent` to the same Google Apps Script, saved in the sheet's 'contact' tab (waitlist sign-ups go to the 'waitlist' tab; the script picks each tab by name and creates it if it's missing); 'Or email us at hello@yaglot.com' underneath; Message is limited to 500 words, with a counter under the box on the right ('0 / 500 words', dark terracotta bold when over) and the warning 'Please keep your message under 500 words.'; Name, Email and Message must be filled in, otherwise a warning shows under each missing box ('Please enter your name.', the same email warnings as the waitlist, 'Please write your message.') and nothing is sent; the Topic dropdown uses our own arrow (a rounded ink-coloured chevron) instead of the browser's
+- Contact page: intro line 'We'd love to hear whatever is on your mind. We aim to reply within 3 working days.' (founder decision, 29 November 2026), then a form with light grey example text in the boxes, like the waitlist ('John Doe', 'you@example.com', 'What's on your mind?') (Name, Email, Topic dropdown: General question, Feedback or a problem, Suggest a language, Organisations, Working with us, Something else; Message) with 'Send message'; a hidden trap field and a 3-second minimum stop robots; sends `form=contact`, name, email, topic, message and `consent` to the same Google Apps Script, saved in the sheet's 'contact' tab (waitlist sign-ups go to the 'waitlist' tab; the script picks each tab by name and creates it if it's missing); 'Or email us at hello@yaglot.com' underneath; Message is limited to 250 words (founder decision, 11 December 2026; was 500), with a counter on the Message label line, on the right ('0 / 250 words', dark terracotta bold when over) and the warning 'Keep your message to 250 words.', shown as soon as it goes over (founder decision, 13 December 2026); Name, Email and Message must be filled in, otherwise a warning shows under each missing box ('Enter your name.', the same email warnings as the waitlist, 'Write your message.') and nothing is sent; the Topic dropdown uses our own arrow (a rounded ink-coloured chevron) instead of the browser's
 - Add back later: Pricing (when there is a public price), Investors (when fundraising), more social icons (as each account goes live)
 
 ---

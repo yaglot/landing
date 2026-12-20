@@ -17,8 +17,8 @@
         // Check the email before sending and show a warning if it's missing or wrong
         const emailInput = waitlistForm.querySelector('input[type="email"]');
         const email = (emailInput.value || '').trim();
-        const problem = !email ? 'Please enter your email address.'
-          : !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ? 'Please enter a valid email address, like name@example.com.' : '';
+        const problem = !email ? 'Enter your email address.'
+          : !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ? 'Enter a valid email address.' : '';
         const errorBox = document.getElementById('waitlist-error');
         if (problem) {
           errorBox.textContent = problem;
@@ -137,7 +137,7 @@
           btn.removeAttribute('aria-disabled');
           btn.textContent = 'Join the waitlist';
           btn.style.minWidth = '';
-          failBox.innerHTML = 'Something went wrong. Please try again or email us at&nbsp;<a href="mailto:hello@yaglot.com">hello@yaglot.com</a>.';
+          failBox.innerHTML = 'Something went wrong. Try again or email us at&nbsp;<a href="mailto:hello@yaglot.com">hello@yaglot.com</a>.';
           failBox.hidden = false;
           // Bring the message into view if it is below the screen, without sliding under reduced motion
           const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
