@@ -509,9 +509,10 @@
       var MAX_WORDS = 250;
       function countWords(t) { return (t.trim().match(/\S+/g) || []).length; }
       var counter = document.getElementById('cf-message-count');
+      counter.textContent = '0 / ' + MAX_WORDS + ' words';
       // As soon as the message goes over 250 words the warning shows under the box (founder decision, 13 December 2026),
       // and it goes again when the message is back to 250 or fewer. Screen readers hear it once, not after every word
-      var LIMIT_WARNING = 'Keep your message to 250 words.';
+      var LIMIT_WARNING = 'Keep your message to ' + MAX_WORDS + ' words.';
       var overNote = document.getElementById('cf-message-over');
       var messageError = document.getElementById('cf-message-error');
       var wasOver = false;
@@ -558,7 +559,7 @@
           name: !name ? 'Enter your name.' : '',
           email: !email ? 'Enter your email address.'
             : !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ? 'Enter a valid email address.' : '',
-          message: !message ? 'Write your message.' : countWords(message) > MAX_WORDS ? 'Keep your message to 250 words.' : ''
+          message: !message ? 'Write your message.' : countWords(message) > MAX_WORDS ? LIMIT_WARNING : ''
         };
         var first = null;
         ['name', 'email', 'message'].forEach(function (k) {
