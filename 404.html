@@ -23,7 +23,7 @@
   <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v=2">
   <meta name="apple-mobile-web-app-title" content="Yaglot">
   <link rel="manifest" href="/site.webmanifest?v=2">
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&family=Noto+Sans+SC:wght@400&family=Noto+Sans+TC:wght@400&family=Noto+Serif:wght@500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&family=Noto+Serif:wght@500&display=swap" rel="stylesheet">
   <style>
       :root {
         --bg: #f5f4ed; --surface: #faf9f5; --sand: #efe7d6; --sky: #fffaf0;
@@ -170,7 +170,7 @@
       @media (hover: hover) { .uc-back a:hover { text-decoration: underline; } }
       picture { display: contents; }
       picture > source { display: none; }
-      .uc-art { display: block; width: 100%; max-width: 1400px; height: auto; margin: 40px auto 0; border: 2px solid var(--ink); border-radius: var(--wobble); box-shadow: var(--chunky); box-sizing: border-box; }
+      .uc-art { display: block; width: 100%; max-width: 1152px; height: auto; margin: 40px auto 40px; border: 2px solid var(--ink); border-radius: var(--wobble); box-shadow: var(--chunky); box-sizing: border-box; }
       @media (max-width: 1023px) { .uc-heading { font-size: 48px; } }
       @media (max-width: 768px) {
         .uc-wrap { padding: 48px 16px 0; }
@@ -303,9 +303,12 @@
       .logo-link:active .logo-doodle { opacity: 1; clip-path: inset(-50% 0 -50% 0); transition-duration: 0.15s; }
       .legal a.profile-social { transition: transform 0.15s, opacity 0.15s; }
       .legal a.profile-social:active { transform: translateY(2px); opacity: 0.8; }
+      /* Keep the picture clear of the footer wave (24px on phones) */
+      @media (max-width: 768px) { .uc-art { margin-bottom: 24px; } }
   </style>
 </head>
 <body ontouchstart="">
+  <a class="skip-link" href="#main">Skip to main content</a>
 <div id="top">
   <div class="stealth-banner" role="region" aria-label="Announcement">
     <span class="stealth-dots" aria-hidden="true"><span class="stealth-dot"></span><span class="stealth-dot sd2"></span><span class="stealth-dot sd3"></span></span>
@@ -313,7 +316,6 @@
   </div>
 
   <header>
-    <a class="skip-link" href="#main">Skip to main content</a>
     <div class="container">
       <nav>
         <a href="/" class="logo-link">
@@ -406,7 +408,6 @@
             <div class="social-row">
               <a href="https://x.com/yaglotlabs" target="_blank" rel="noopener" aria-label="Yaglot on X (opens in a new tab)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z"/></svg></a>
               <a href="https://www.linkedin.com/company/yaglot" target="_blank" rel="noopener" aria-label="Yaglot on LinkedIn (opens in a new tab)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><rect x="1" y="1" width="22" height="22" rx="3" fill="currentColor"/><path fill="#141413" transform="translate(2.4 2.4) scale(0.8)" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
-            </div>
             </div>
           </div>
         </div>
