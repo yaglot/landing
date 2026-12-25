@@ -93,7 +93,7 @@
           referrer: referrerName(),
           language: navigator.language || '',
           region: (Intl.DateTimeFormat().resolvedOptions().timeZone) || '',
-          consent: 'privacy-26.8'
+          consent: 'privacy-26.9'
         });
 
         // POST to Google Apps Script. With 'no-cors' the answer cannot be read, so only a network
