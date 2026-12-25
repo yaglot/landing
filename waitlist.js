@@ -1,7 +1,9 @@
-// The waitlist form at the end of each blog article. Same fields and Apps Script as the home page.
+// The waitlist form on the home page and at the end of each blog article.
+// The Apps Script address and consent version also live in contact.html and visit.js:
+// change all three together (see DESIGN.md).
 (function () {
     // Handle waitlist form submission
-    const waitlistForm = document.getElementById('waitlist-form-article');
+    const waitlistForm = document.getElementById('waitlist-form-main') || document.getElementById('waitlist-form-article');
     if (waitlistForm) {
       waitlistForm.querySelector('input[type="email"]').addEventListener('input', function () {
         this.removeAttribute('aria-invalid');

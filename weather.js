@@ -9,9 +9,9 @@
    from MET Norway (api.met.no, free, CC BY 4.0, credited in the privacy
    notice); if it can't be reached, the random choice stays. A small grey
    icon at the right end of the top banner changes it: snow, rain,
-   sunshine, then round again. Nothing is saved in the browser. The
-   weather is decoration only: hidden from screen readers and never
-   catches a click or tap. With reduced motion there is no weather and
+   sunshine, then round again, and screen readers hear the new weather.
+   Nothing is saved in the browser. The falling weather is decoration
+   only: hidden from screen readers and never catches a click or tap. With reduced motion there is no weather and
    no icon.
    Time zone places: IANA time zone database (public domain).
    Icons: Yaglot icon set, redrawn from Lucide (lucide.dev).
@@ -33,18 +33,20 @@
     'color:#57534e;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:color .2s;-webkit-tap-highlight-color:transparent}' +
     '.weather-btn::before{content:"";position:absolute;left:50%;top:50%;width:32px;height:32px;margin:-16px 0 0 -16px;border-radius:8px;background:transparent;transition:background-color .2s}' +
     '.weather-btn svg{position:relative}' +
-    '.weather-btn:hover,.weather-btn:active{color:#3a2f2a}' +
-    '.weather-btn:hover::before{background:rgba(87,83,78,.14)}' +
+    /* Hover only with a mouse, so the grey box doesn't stay after a tap */
+    '@media (hover:hover){.weather-btn:hover{color:#3a2f2a}.weather-btn:hover::before{background:rgba(87,83,78,.14)}}' +
+    '.weather-btn:active{color:#3a2f2a}' +
     '.weather-btn:active::before{background:rgba(87,83,78,.22)}' +
     '.weather-btn:focus-visible{outline:3px solid #833f26;outline-offset:-3px;border-radius:8px}' +
     /* 24px with a 1.5 line, so the snowflake's small forks stay sharp; all three icons the same size */
     '.weather-btn svg{width:24px;height:24px;display:block}' +
+    '.weather-status{position:absolute;width:1px;height:1px;margin:-1px;padding:0;border:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}' +
     '.stealth-banner.has-weather{padding-left:52px;padding-right:52px}' +
     '@media (max-width:760px),(max-height:600px){.stealth-banner.has-weather{position:relative}}' +
     '@media (max-width:520px){.stealth-banner.has-weather{padding-left:40px;padding-right:40px}.weather-btn{width:40px}}' +
     '@media (max-width:374px){.stealth-banner.has-weather{padding-left:12px;padding-right:38px}.weather-btn{width:36px}}';
 
-  var canvas, ctx, btn, banner, parts = [], w = 0, h = 0, dpr = 1, last = 0, raf = 0;
+  var canvas, ctx, btn, status, banner, parts = [], w = 0, h = 0, dpr = 1, last = 0, raf = 0;
   var mode = MODES[Math.floor(Math.random() * 3)], chosen = false;
 
   /* The main city of each time zone, to one decimal place (about 10km) */
@@ -119,7 +121,13 @@
     var br = banner.getBoundingClientRect().right;
     /* Below 360px the button sits under the logo, so the icon goes to the banner's right edge instead */
     var right = window.innerWidth < 360 ? 2 : br - cta.getBoundingClientRect().right;
-    btn.style.right = Math.max(2, Math.ceil(right)) + 'px';
+    right = Math.max(2, Math.ceil(right));
+    btn.style.right = right + 'px';
+    /* Keep the banner words clear of the icon, even with wider text spacing,
+       and the same space on the left so they stay centred (from 375px) */
+    var room = right + btn.offsetWidth + 4;
+    banner.style.paddingRight = room + 'px';
+    banner.style.paddingLeft = window.innerWidth >= 375 ? room + 'px' : '';
     snap();
   }
 
@@ -214,7 +222,8 @@
     raf = 0;
     if (canvas && canvas.parentNode) canvas.parentNode.removeChild(canvas);
     if (btn && btn.parentNode) btn.parentNode.removeChild(btn);
-    if (banner) banner.classList.remove('has-weather');
+    if (status && status.parentNode) status.parentNode.removeChild(status);
+    if (banner) { banner.classList.remove('has-weather'); banner.style.paddingLeft = banner.style.paddingRight = ''; }
   }
 
   function start() {
@@ -234,9 +243,16 @@
     btn.addEventListener('click', function () {
       chosen = true;
       setMode(MODES[(MODES.indexOf(mode) + 1) % MODES.length]);
+      /* Tell screen readers the new weather (empty on first load, so nothing is read then) */
+      status.textContent = '';
+      setTimeout(function () { status.textContent = NAMES[mode]; }, 50);
     });
     banner.classList.add('has-weather');
     banner.appendChild(btn);
+    status = document.createElement('span');
+    status.className = 'weather-status';
+    status.setAttribute('role', 'status');
+    banner.appendChild(status);
     document.body.appendChild(canvas);
     window.addEventListener('resize', size);
     window.addEventListener('load', place);

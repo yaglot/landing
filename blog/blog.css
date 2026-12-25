@@ -340,6 +340,7 @@
       .legal-inner.wide { max-width: 1040px; }
       .post-grid { list-style: none; margin: 40px 0 0; padding: 0; display: grid; grid-template-columns: 1fr; gap: 40px; }
       @media (min-width: 1024px) { .post-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; } }
+      .legal .post-grid { margin: 40px 0 0; }
       .legal .post-grid li { max-width: none; margin: 0; }
       .post-card { display: block; height: 100%; box-sizing: border-box; background: var(--surface); border: 2px solid var(--ink); border-radius: var(--wobble-lg); box-shadow: var(--chunky); overflow: hidden; color: var(--fg); text-decoration: none; }
       .legal a.post-card { font-weight: 400; }
