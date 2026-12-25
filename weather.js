@@ -89,16 +89,16 @@
     };
     /* Rain works like the snow: mostly soft round drops in different sizes,
        with some thin streaks of different lengths among them */
-    var kind = Math.random() < 0.4 ? 'streak' : 'dot';
+    var kind = Math.random() < 0.18 ? 'streak' : 'dot';
     return {
       x: rnd(-40, w + 40), y: top ? rnd(-60, -10) : rnd(0, h), kind: kind,
-      len: rnd(5, 24), lw: rnd(0.9, 1.6), a: rnd(0.35, 0.6), r: rnd(1.5, 4),
+      len: rnd(5, 24), lw: rnd(0.9, 1.6), a: rnd(0.35, 0.6), r: rnd(2, 5),
       vy: kind === 'streak' ? rnd(48, 75) : rnd(40, 60)
     };
   }
 
   function density() {
-    return Math.round(w * h / ((w < 600 ? 11700 : 21000) * (mode === 'rain' ? 0.8 : 1)));
+    return Math.round(w * h / ((w < 600 ? 11700 : 21000)));
   }
 
   function size() {
@@ -173,11 +173,11 @@
         ctx.beginPath(); ctx.moveTo(f.x, f.y); ctx.lineTo(f.x + f.len * 0.12, f.y - f.len); ctx.stroke();
       } else {
         /* Soft round drops, shaded like the snowflakes but in soft blue */
-        var g = ctx.createRadialGradient(f.x, f.y, 0, f.x, f.y, f.r * 1.5);
+        var g = ctx.createRadialGradient(f.x, f.y, 0, f.x, f.y, f.r * 1.6);
         g.addColorStop(0, 'rgba(176,200,232,1)');
         g.addColorStop(0.55, 'rgba(140,172,214,0.9)');
         g.addColorStop(1, 'rgba(140,172,214,0)');
-        ctx.beginPath(); ctx.arc(f.x, f.y, f.r * 1.5, 0, 6.2832); ctx.fillStyle = g; ctx.fill();
+        ctx.beginPath(); ctx.arc(f.x, f.y, f.r * 1.6, 0, 6.2832); ctx.fillStyle = g; ctx.fill();
       }
     }
   }
