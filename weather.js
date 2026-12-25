@@ -87,7 +87,13 @@
       sway: rnd(8, 22), phase: rnd(0, 6.3), sp: rnd(0.4, 1), star: Math.random() < 0.18,
       spin: rnd(0, 3.1), spinV: rnd(-0.3, 0.3)
     };
-    return { x: rnd(-40, w + 40), y: top ? rnd(-60, -10) : rnd(0, h), len: rnd(9, 15), vy: rnd(40, 70) };
+    /* Rain: thin streaks of different lengths, teardrop drops and small round droplets */
+    var k = Math.random(), kind = k < 0.55 ? 'streak' : k < 0.85 ? 'tear' : 'dot';
+    return {
+      x: rnd(-40, w + 40), y: top ? rnd(-60, -10) : rnd(0, h), kind: kind,
+      len: rnd(7, 17), lw: rnd(0.9, 1.6), a: rnd(0.35, 0.6), r: kind === 'tear' ? rnd(3, 5) : rnd(1.6, 2.6),
+      vy: kind === 'streak' ? rnd(48, 75) : rnd(40, 60)
+    };
   }
 
   function density() {
@@ -156,15 +162,34 @@
   }
 
   function rainFrame(dt) {
-    ctx.strokeStyle = 'rgba(96,128,172,0.5)'; ctx.lineWidth = 1.3; ctx.lineCap = 'round';
-    ctx.beginPath();
+    ctx.lineCap = 'round';
     for (var i = 0; i < parts.length; i++) {
       var f = parts[i];
       f.y += f.vy * dt; f.x -= f.vy * 0.12 * dt;
       if (f.y - f.len > h) { parts[i] = make(true); continue; }
-      ctx.moveTo(f.x, f.y); ctx.lineTo(f.x + f.len * 0.12, f.y - f.len);
+      if (f.kind === 'streak') {
+        ctx.strokeStyle = 'rgba(96,128,172,' + f.a + ')'; ctx.lineWidth = f.lw;
+        ctx.beginPath(); ctx.moveTo(f.x, f.y); ctx.lineTo(f.x + f.len * 0.12, f.y - f.len); ctx.stroke();
+      } else {
+        /* A drop: pointed at the top (teardrop) or round, with a small light spot */
+        var r = f.r;
+        ctx.save(); ctx.translate(f.x, f.y); ctx.rotate(0.12);
+        ctx.beginPath();
+        if (f.kind === 'tear') {
+          ctx.moveTo(0, -r * 2.3);
+          ctx.bezierCurveTo(r * 0.5, -r * 1.2, r, -r * 0.4, r, 0);
+          ctx.arc(0, 0, r, 0, Math.PI);
+          ctx.bezierCurveTo(-r, -r * 0.4, -r * 0.5, -r * 1.2, 0, -r * 2.3);
+        } else {
+          ctx.arc(0, 0, r, 0, 6.2832);
+        }
+        ctx.fillStyle = 'rgba(150,182,220,' + (f.a + 0.15) + ')'; ctx.fill();
+        ctx.strokeStyle = 'rgba(96,128,172,' + (f.a + 0.1) + ')'; ctx.lineWidth = 1; ctx.stroke();
+        ctx.beginPath(); ctx.arc(-r * 0.35, -r * 0.3, r * 0.3, 0, 6.2832);
+        ctx.fillStyle = 'rgba(255,255,255,0.85)'; ctx.fill();
+        ctx.restore();
+      }
     }
-    ctx.stroke();
   }
 
   function frame(t) {
