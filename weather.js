@@ -16,7 +16,7 @@
   var MODES = ['snow', 'rain', 'sun'];
   var NAMES = { snow: 'Snow', rain: 'Rain', sun: 'Sunshine' };
   var ICONS = {
-    snow: '<path d="M12.00 2.50L12.00 21.50"/><path d="M20.23 7.25L3.77 16.75"/><path d="M20.23 16.75L3.77 7.25"/><path d="M9.70 3.30L12.00 5.60L14.30 3.30"/><path d="M16.48 4.27L17.54 7.20L20.62 7.67"/><path d="M20.62 16.33L17.54 16.80L16.48 19.73"/><path d="M14.30 20.70L12.00 18.40L9.70 20.70"/><path d="M7.52 19.73L6.46 16.80L3.38 16.33"/><path d="M3.38 7.67L6.46 7.20L7.52 4.27"/>',
+    snow: '<path d="M12.00 2.50L12.00 21.50"/><path d="M20.23 7.25L3.77 16.75"/><path d="M20.23 16.75L3.77 7.25"/><path d="M14.30 3.30L12.00 5.60L9.70 3.30"/><path d="M20.68 9.64L17.54 8.80L18.38 5.66"/><path d="M18.38 18.34L17.54 15.20L20.68 14.36"/><path d="M9.70 20.70L12.00 18.40L14.30 20.70"/><path d="M3.32 14.36L6.46 15.20L5.62 18.34"/><path d="M5.62 5.66L6.46 8.80L3.32 9.64"/>',
     rain: '<path d="M7 15.5h10.2a3.8 3.8 0 0 0 .4-7.58A5.8 5.8 0 0 0 6.5 7.3 4.1 4.1 0 0 0 7 15.5z"/><path d="M8.6 18.6l-.9 2.4"/><path d="M12.6 18.6l-.9 2.4"/><path d="M16.6 18.6l-.9 2.4"/>',
     sun: '<circle cx="12" cy="12" r="4.4"/><path d="M12.00 4.60L12.00 2.40"/><path d="M17.23 6.77L18.79 5.21"/><path d="M19.40 12.00L21.60 12.00"/><path d="M17.23 17.23L18.79 18.79"/><path d="M12.00 19.40L12.00 21.60"/><path d="M6.77 17.23L5.21 18.79"/><path d="M4.60 12.00L2.40 12.00"/><path d="M6.77 6.77L5.21 5.21"/>'
   };
@@ -33,7 +33,8 @@
     '.weather-btn:hover::before{background:rgba(87,83,78,.14)}' +
     '.weather-btn:active::before{background:rgba(87,83,78,.22)}' +
     '.weather-btn:focus-visible{outline:3px solid #833f26;outline-offset:-3px;border-radius:8px}' +
-    '.weather-btn svg{width:20px;height:20px;display:block}' +
+    /* 24px with a 1.5 line, so the snowflake's small forks stay sharp; all three icons the same size */
+    '.weather-btn svg{width:24px;height:24px;display:block}' +
     '.stealth-banner.has-weather{padding-left:52px;padding-right:52px}' +
     '@media (max-width:760px),(max-height:600px){.stealth-banner.has-weather{position:relative}}' +
     '@media (max-width:520px){.stealth-banner.has-weather{padding-left:40px;padding-right:40px}.weather-btn{width:40px}}' +
@@ -164,6 +165,18 @@
     /* Below 360px the button sits under the logo, so the icon goes to the banner's right edge instead */
     var right = window.innerWidth < 360 ? 2 : br - cta.getBoundingClientRect().right;
     btn.style.right = Math.max(2, Math.ceil(right)) + 'px';
+    snap();
+  }
+
+  /* Move the icon onto whole screen pixels so its thin lines stay sharp
+     (the banner is 41px tall, which would centre it on a half pixel) */
+  function snap() {
+    var svg = btn && btn.querySelector('svg');
+    if (!svg) return;
+    svg.style.transform = '';
+    var r = svg.getBoundingClientRect(), d = window.devicePixelRatio || 1;
+    var fy = (r.top * d - Math.round(r.top * d)) / d, fx = (r.left * d - Math.round(r.left * d)) / d;
+    if (fx || fy) svg.style.transform = 'translate(' + (-fx) + 'px,' + (-fy) + 'px)';
   }
 
   function snowFrame(dt) {
@@ -238,7 +251,8 @@
     btn.setAttribute('aria-label', 'Weather: ' + NAMES[mode] + '. Change to ' + NAMES[next].toLowerCase());
     btn.title = 'Weather: ' + NAMES[mode];
     btn.setAttribute('data-mode', mode);
-    btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICONS[mode] + '</svg>';
+    btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICONS[mode] + '</svg>';
+    snap();
   }
 
   function setMode(m) {
