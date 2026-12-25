@@ -21,6 +21,7 @@
     off: SUN
   };
   /* Things snow settles on: cards, boxes and fields with an ink border */
+  var SNOW = ['rgba(140,186,232,0.85)', 'rgba(118,170,222,0.8)', 'rgba(170,204,238,0.9)', 'rgba(150,180,214,0.75)', 'rgba(196,220,244,0.95)'];
   var LEDGES = '.char-card, .feature-card, .postcard, .post-card, .faq, .contact-form, .uc-art, .uc-notify, .legal .values li, .waitlist-inline input, main .btn-notify';
 
   var css =
@@ -40,31 +41,10 @@
     '@media (max-width:359px){.weather-actions .btn{padding-left:16px;padding-right:16px}}';
 
   var canvas, ctx, btn, parts = [], w = 0, h = 0, dpr = 1, last = 0, raf = 0;
-  var ledges = [], beams = null, sprites = [];
+  var ledges = [], beams = null;
   var mode = MODES[Math.floor(Math.random() * 3)];
 
   function rnd(a, b) { return a + Math.random() * (b - a); }
-
-  /* Snowflake drawn like the icon: six arms, each with a small V near the tip */
-  function flakeSprite(R) {
-    var pad = 3, s = Math.ceil((R + pad) * 2), c = document.createElement('canvas');
-    c.width = s * dpr; c.height = s * dpr;
-    var g = c.getContext('2d');
-    g.scale(dpr, dpr); g.translate(s / 2, s / 2); g.lineCap = 'round'; g.lineJoin = 'round';
-    function arms() {
-      g.beginPath();
-      for (var k = 0; k < 6; k++) {
-        var a = k * Math.PI / 3, ca = Math.cos(a), sa = Math.sin(a);
-        g.moveTo(0, 0); g.lineTo(ca * R, sa * R);
-        var bx = ca * R * 0.58, by = sa * R * 0.58, b = R * 0.3;
-        g.moveTo(bx + Math.cos(a + 0.8) * b, by + Math.sin(a + 0.8) * b); g.lineTo(bx, by);
-        g.lineTo(bx + Math.cos(a - 0.8) * b, by + Math.sin(a - 0.8) * b);
-      }
-    }
-    arms(); g.strokeStyle = 'rgba(112,138,178,0.7)'; g.lineWidth = R > 6 ? 2.8 : 2.4; g.stroke();
-    arms(); g.strokeStyle = 'rgba(255,255,255,0.97)'; g.lineWidth = R > 6 ? 1.3 : 1.1; g.stroke();
-    return { c: c, s: s };
-  }
 
   /* Soft sunbeams, blurred once per screen size, then gently swayed */
   function makeBeams() {
@@ -92,14 +72,13 @@
 
   function make(top) {
     if (mode === 'snow') {
-      var drawn = Math.random() < 0.55;
+      /* Small soft-blue specks, slightly uneven, that tumble as they fall */
       return {
-        x: rnd(0, w), y: top ? -14 : rnd(0, h), drawn: drawn, k: drawn ? Math.floor(Math.random() * sprites.length) : 0,
-        r: rnd(2, 3.8), vy: drawn ? rnd(22, 42) : rnd(18, 34), sway: rnd(8, 24), phase: rnd(0, 6.3), sp: rnd(0.4, 1),
-        spin: rnd(0, 6.3), spinV: rnd(-0.5, 0.5), px: 0, py: 0
+        x: rnd(0, w), y: top ? -8 : rnd(0, h), r: rnd(1.3, 2.7), long: rnd(1, 1.8), c: SNOW[Math.floor(Math.random() * SNOW.length)],
+        vy: rnd(24, 46), sway: rnd(6, 18), phase: rnd(0, 6.3), sp: rnd(0.4, 1), spin: rnd(0, 6.3), spinV: rnd(-1.2, 1.2)
       };
     }
-    if (mode === 'rain') return { x: rnd(-40, w + 40), y: top ? rnd(-60, -10) : rnd(0, h), len: rnd(10, 20), vy: rnd(420, 600) };
+    if (mode === 'rain') return { x: rnd(-40, w + 40), y: top ? rnd(-60, -10) : rnd(0, h), len: rnd(8, 14), vy: rnd(190, 280) };
     return { x: rnd(0, w), y: rnd(0, h), r: rnd(1, 2.2), vx: rnd(-6, 6), vy: rnd(-5, 3), tw: rnd(0, 6.3), twV: rnd(0.6, 1.6) };
   }
 
@@ -114,7 +93,11 @@
   function findLedges() {
     ledges = [];
     var els = document.querySelectorAll(LEDGES);
-    for (var i = 0; i < els.length; i++) ledges.push({ el: els[i], depth: null, cx: 0, cy: 0 });
+    for (var i = 0; i < els.length; i++) {
+      var spots = [];
+      for (var k = 0; k < 14; k++) spots.push([Math.random(), Math.random(), rnd(6, 16), Math.random() < 0.6]);
+      ledges.push({ el: els[i], depth: null, cx: 0, cy: 0, spots: spots });
+    }
   }
 
   function ledgeGeom(L) {
@@ -143,8 +126,8 @@
   function capAt(i, n) {
     /* Thickest in the middle, thinning to nothing before the rounded corners */
     var edge = Math.min(i, n - 1 - i) * 3;
-    var ramp = Math.max(0, Math.min(1, (edge - 12) / 26));
-    return (w < 600 ? 7 : 9) * ramp * (3 - 2 * ramp) * (0.85 + 0.15 * Math.sin(Math.PI * i / (n - 1)));
+    var ramp = Math.max(0, Math.min(1, (edge - 4) / 22));
+    return (w < 600 ? 10 : 13) * ramp * (3 - 2 * ramp) * (0.85 + 0.15 * Math.sin(Math.PI * i / (n - 1)));
   }
 
   function grow(L, dt) {
@@ -168,18 +151,26 @@
     ctx.save();
     ctx.translate(G.cx, G.cy); ctx.rotate(G.a);
     var top = -G.h / 2 + 1;
-    var a = 4, b = n - 5, x0 = -G.w / 2 + a * step, x1 = -G.w / 2 + b * step;
+    var a = 1, b = n - 2, x0 = -G.w / 2 + a * step, x1 = -G.w / 2 + b * step;
     ctx.beginPath(); ctx.moveTo(x0, top);
     for (var k = a; k < b; k++) {
       var x = -G.w / 2 + k * step, xn = x + step / 2;
       ctx.quadraticCurveTo(x, top - d[k], xn, top - (d[k] + d[k + 1]) / 2);
     }
     ctx.lineTo(x1, top);
-    ctx.shadowColor = 'rgba(96,120,160,0.4)'; ctx.shadowBlur = 3; ctx.shadowOffsetY = -1;
-    ctx.strokeStyle = 'rgba(140,165,200,0.6)'; ctx.lineWidth = 1; ctx.stroke();
+    /* Soft pale-blue snow with a fuzzy edge that covers the card's top border */
+    ctx.lineTo(x1, top + 4); ctx.lineTo(x0, top + 4); ctx.closePath();
+    var gr = ctx.createLinearGradient(0, top - 14, 0, top + 4);
+    gr.addColorStop(0, 'rgba(232,242,252,0.97)'); gr.addColorStop(1, 'rgba(206,226,246,0.97)');
+    ctx.shadowColor = 'rgba(190,216,242,0.9)'; ctx.shadowBlur = 7;
+    ctx.fillStyle = gr; ctx.fill();
     ctx.shadowColor = 'transparent';
-    ctx.lineTo(x1, top + 1); ctx.lineTo(x0, top + 1); ctx.closePath();
-    ctx.fillStyle = '#ffffff'; ctx.fill();
+    ctx.clip();
+    for (var m = 0; m < L.spots.length; m++) {
+      var sp = L.spots[m];
+      ctx.beginPath(); ctx.ellipse(x0 + sp[0] * (x1 - x0), top - sp[1] * 8, sp[2], sp[2] * 0.6, 0, 0, 6.2832);
+      ctx.fillStyle = sp[3] ? 'rgba(255,255,255,0.3)' : 'rgba(180,208,238,0.22)'; ctx.fill();
+    }
     ctx.restore();
   }
 
@@ -188,7 +179,6 @@
     w = window.innerWidth; h = window.innerHeight;
     canvas.width = w * dpr; canvas.height = h * dpr;
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-    if (mode === 'snow') sprites = [flakeSprite(5), flakeSprite(6.5), flakeSprite(8.5), flakeSprite(11)];
     beams = mode === 'sun' ? makeBeams() : null;
     var n = mode === 'off' ? 0 : density();
     while (parts.length < n) parts.push(make(false));
@@ -203,7 +193,7 @@
       var ox = f.x + Math.sin(f.phase) * f.sway, oy = f.y;
       f.y += f.vy * dt; f.phase += f.sp * dt; f.spin += f.spinV * dt;
       var x = f.x + Math.sin(f.phase) * f.sway, y = f.y;
-      if (y > h + 14) { parts[p] = make(true); continue; }
+      if (y > h + 8) { parts[p] = make(true); continue; }
       var landed = false;
       for (var j = 0; j < geo.length && !landed; j++) {
         var G = geo[j];
@@ -212,19 +202,14 @@
         var ly0 = (ox - G.cx) * sa + (oy - G.cy) * ca, ly1 = (x - G.cx) * sa + (y - G.cy) * ca;
         var lx = (x - G.cx) * ca - (y - G.cy) * sa;
         var edge = -G.h / 2 - ledges[j].depth[Math.max(0, Math.min(ledges[j].depth.length - 1, Math.round((lx + G.w / 2) / G.w * (ledges[j].depth.length - 1))))];
-        if (ly0 < edge && ly1 >= edge && Math.abs(lx) < G.w / 2 - 14 && Math.random() < 0.85) {
+        if (ly0 < edge && ly1 >= edge && Math.abs(lx) < G.w / 2 - 6 && Math.random() < 0.85) {
           settle(ledges[j], G, lx); landed = true;
         }
       }
       if (landed) { parts[p] = make(true); continue; }
-      if (f.drawn) {
-        var S = sprites[f.k];
-        ctx.save(); ctx.translate(x, y); ctx.rotate(f.spin);
-        ctx.drawImage(S.c, -S.s / 2, -S.s / 2, S.s, S.s); ctx.restore();
-      } else {
-        ctx.beginPath(); ctx.arc(x, y, f.r + 0.8, 0, 6.2832); ctx.fillStyle = 'rgba(120,146,184,0.35)'; ctx.fill();
-        ctx.beginPath(); ctx.arc(x, y, f.r, 0, 6.2832); ctx.fillStyle = '#ffffff'; ctx.fill();
-      }
+      ctx.save(); ctx.translate(x, y); ctx.rotate(f.spin);
+      ctx.beginPath(); ctx.ellipse(0, 0, f.r * f.long, f.r, 0, 0, 6.2832);
+      ctx.fillStyle = f.c; ctx.fill(); ctx.restore();
     }
     for (var q = 0; q < geo.length; q++) if (geo[q] && geo[q].on) { grow(ledges[q], dt); drawLedge(ledges[q], geo[q]); }
   }
