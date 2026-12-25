@@ -87,11 +87,12 @@
       sway: rnd(8, 22), phase: rnd(0, 6.3), sp: rnd(0.4, 1), star: Math.random() < 0.18,
       spin: rnd(0, 3.1), spinV: rnd(-0.3, 0.3)
     };
-    /* Rain: thin streaks of different lengths and small round droplets */
-    var kind = Math.random() < 0.7 ? 'streak' : 'dot';
+    /* Rain works like the snow: mostly soft round drops in different sizes,
+       with some thin streaks of different lengths among them */
+    var kind = Math.random() < 0.4 ? 'streak' : 'dot';
     return {
       x: rnd(-40, w + 40), y: top ? rnd(-60, -10) : rnd(0, h), kind: kind,
-      len: rnd(7, 17), lw: rnd(0.9, 1.6), a: rnd(0.35, 0.6), r: rnd(1, 3),
+      len: rnd(7, 17), lw: rnd(0.9, 1.6), a: rnd(0.35, 0.6), r: rnd(1.5, 4),
       vy: kind === 'streak' ? rnd(48, 75) : rnd(40, 60)
     };
   }
@@ -171,15 +172,12 @@
         ctx.strokeStyle = 'rgba(96,128,172,' + f.a + ')'; ctx.lineWidth = f.lw;
         ctx.beginPath(); ctx.moveTo(f.x, f.y); ctx.lineTo(f.x + f.len * 0.12, f.y - f.len); ctx.stroke();
       } else {
-        /* A small round droplet with a light spot */
-        var r = f.r;
-        ctx.save(); ctx.translate(f.x, f.y);
-        ctx.beginPath(); ctx.arc(0, 0, r, 0, 6.2832);
-        ctx.fillStyle = 'rgba(150,182,220,' + (f.a + 0.15) + ')'; ctx.fill();
-        ctx.strokeStyle = 'rgba(96,128,172,' + (f.a + 0.1) + ')'; ctx.lineWidth = 1; ctx.stroke();
-        ctx.beginPath(); ctx.arc(-r * 0.35, -r * 0.3, r * 0.3, 0, 6.2832);
-        ctx.fillStyle = 'rgba(255,255,255,0.85)'; ctx.fill();
-        ctx.restore();
+        /* Soft round drops, shaded like the snowflakes but in soft blue */
+        var g = ctx.createRadialGradient(f.x, f.y, 0, f.x, f.y, f.r * 1.5);
+        g.addColorStop(0, 'rgba(176,200,232,1)');
+        g.addColorStop(0.55, 'rgba(140,172,214,0.9)');
+        g.addColorStop(1, 'rgba(140,172,214,0)');
+        ctx.beginPath(); ctx.arc(f.x, f.y, f.r * 1.5, 0, 6.2832); ctx.fillStyle = g; ctx.fill();
       }
     }
   }
