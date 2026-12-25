@@ -92,7 +92,7 @@
     var kind = Math.random() < 0.4 ? 'streak' : 'dot';
     return {
       x: rnd(-40, w + 40), y: top ? rnd(-60, -10) : rnd(0, h), kind: kind,
-      len: rnd(7, 17), lw: rnd(0.9, 1.6), a: rnd(0.35, 0.6), r: rnd(1.5, 4),
+      len: rnd(5, 24), lw: rnd(0.9, 1.6), a: rnd(0.35, 0.6), r: rnd(1.5, 4),
       vy: kind === 'streak' ? rnd(48, 75) : rnd(40, 60)
     };
   }
