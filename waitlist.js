@@ -95,11 +95,12 @@
           referrer: referrerName(),
           language: navigator.language || '',
           region: (Intl.DateTimeFormat().resolvedOptions().timeZone) || '',
-          consent: 'privacy-26.9'
+          page: location.pathname,
+          consent: 'privacy-26.10'
         });
 
-        // POST to Google Apps Script. With 'no-cors' the answer cannot be read, so only a network
-        // failure or no answer within 15 seconds counts as a failed send
+        // POST to Google Apps Script. Only an answer saying the email was saved counts as success;
+        // a network failure, any other answer or no answer within 15 seconds counts as a failed send
         const controller = window.AbortController ? new AbortController() : null;
         let timer;
         const timeout = new Promise(function(resolve, reject) {
@@ -110,10 +111,11 @@
         });
         const send = fetch('https://script.google.com/macros/s/AKfycbxpdgMwzmGheJ5_FYKvUatwxpVBFXUQw73wv3AthCnG-nVErawYSsOxXh8_ges5jt53fw/exec', {
           method: 'POST',
-          mode: 'no-cors',
           headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
           body: details.toString(),
           signal: controller ? controller.signal : undefined
+        }).then(function(res) { return res.json(); }).then(function(reply) {
+          if (!reply || !(reply.ok === true || reply.result === 'success')) throw new Error('not saved');
         });
         // Show the result after about one second at the earliest, so 'Sending…' does not flash
         const atLeastOneSecond = new Promise(function(resolve) { setTimeout(resolve, 1000); });

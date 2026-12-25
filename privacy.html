@@ -3,10 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy notice | Yaglot</title>
+  <title>Privacy Notice | Yaglot</title>
   <meta name="description" content="How Yaglot Ltd collects and uses your information when you visit our website, join our waitlist or contact us.">
   <link rel="canonical" href="https://yaglot.com/privacy">
-  <meta property="og:title" content="Privacy notice | Yaglot">
+  <meta property="og:title" content="Privacy Notice | Yaglot">
   <meta property="og:description" content="How Yaglot Ltd collects and uses your information when you visit our website, join our waitlist or contact us.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yaglot.com/privacy">
@@ -15,7 +15,7 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Privacy notice | Yaglot">
+  <meta name="twitter:title" content="Privacy Notice | Yaglot">
   <meta name="twitter:description" content="How Yaglot Ltd collects and uses your information when you visit our website, join our waitlist or contact us.">
   <meta name="twitter:image" content="https://yaglot.com/images/social-preview-v5.jpg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -124,7 +124,7 @@
         }
       }
 
-      /* Privacy notice */
+      /* Privacy Notice */
       .legal { background: var(--sky); padding: 64px 24px 88px; }
       .legal-inner { max-width: 720px; margin: 0 auto; }
       .legal h1 { font-size: 60px; line-height: 1.15; margin-bottom: 8px; }
@@ -139,6 +139,12 @@
       .legal a { font-weight: 700; text-decoration: none; }
       @media (hover: hover) { .legal a:hover { text-decoration: underline; } }
       .legal .uc-back { margin-top: 40px; }
+      /* 'Don't count my visits' switch */
+      .btn-olive { background: #5f7146; }
+      .btn-olive:active { background: #45532f; }
+      .count-switch { margin: 8px 0 28px; }
+      .count-switch .btn[hidden] { display: none; }
+      .legal .count-note { font-size: 16px; margin: 10px 0 0; min-height: 1.65em; }
       @media (max-width: 768px) {
         .legal { padding: 44px 16px 64px; }
         .legal h1 { font-size: 40px; }
@@ -342,12 +348,12 @@
   <main id="main" tabindex="-1">
     <section class="legal">
       <div class="legal-inner">
-        <h1>Privacy notice</h1>
+        <h1>Privacy Notice</h1>
         <svg class="squiggle left" viewBox="0 0 120 14" fill="none" aria-hidden="true"><path d="M2 9 q 9 -8 18 0 t 18 0 t 18 0 t 18 0 t 18 0 t 18 0" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path></svg>
-        <p class="updated">Last updated 25 December 2026</p>
+        <p class="updated">Version 26.10, last updated 25 December 2026</p>
 
         <h2>Who we are</h2>
-        <p>Yaglot Ltd, a company registered in England and Wales, runs yaglot.com. We decide how the information described here is used, which makes us its 'data controller'. If you have any questions, email us at <a href="mailto:hello@yaglot.com">hello@yaglot.com</a>.</p>
+        <p>Yaglot Ltd runs yaglot.com. We're a company registered in England and Wales (company number 17220926), and our registered office is 13 Freeland Park, Wareham Road, Poole, BH16 6FA, United Kingdom. We decide how the information described here is used, which makes us its 'data controller'. If you have any questions, email us at <a href="mailto:hello@yaglot.com">hello@yaglot.com</a>.</p>
 
         <h2>What we collect</h2>
         <p>When you visit our website, we count the visit. We record:</p>
@@ -364,58 +370,80 @@
           <li>where on the page you clicked or tapped, as a position only, not what you clicked or typed</li>
           <li>the date and time</li>
         </ul>
-        <p>This doesn't use cookies, and we can't tell who you are from it. If your browser asks websites not to track you, we don't count your visit. You can also stop us counting your visits in your browser by opening <a href="/?notrack">yaglot.com/?notrack</a>, and start again with <a href="/?track">yaglot.com/?track</a>.</p>
+        <p>This doesn't use cookies, and we can't tell who you are from it. If your browser asks websites not to track you, we don't count your visit.</p>
+        <div class="count-switch">
+          <button type="button" class="btn btn-primary btn-olive" id="count-switch">Don't count my visits</button>
+          <p class="count-note" id="count-note" role="status"></p>
+        </div>
+
         <p>When you join our waitlist:</p>
         <ul>
           <li>your email address</li>
+          <li>the page you joined from</li>
           <li>the type of device you used (computer, tablet or phone)</li>
           <li>where you came from, for example LinkedIn, Google or 'direct'</li>
           <li>your browser language, for example en-GB</li>
           <li>your time zone, for example Europe/London</li>
           <li>the date and time you joined, and which version of this notice you saw</li>
         </ul>
+        <p>If you join again with the same email address, we update your details rather than keep a second copy.</p>
         <p>When you contact us using our form:</p>
         <ul>
           <li>your name and email address</li>
           <li>the topic you choose and your message</li>
           <li>the date and time you sent it, and which version of this notice you saw</li>
         </ul>
-        <p>We only ask for your name when you contact us, and we don't record your exact location.</p>
+        <p>We only ask for your name when you contact us, and we never record your exact location.</p>
 
-        <h2>Why we use it</h2>
+        <h2>Why we use it, and our lawful basis</h2>
         <ul>
-          <li>to email you about Yaglot's launch and early access</li>
-          <li>to reply to your message</li>
-          <li>to understand, in general terms, where our visitors come from and which devices and languages they use, so we can improve our website and plan our courses</li>
+          <li>To email you about Yaglot's launch and early access. We rely on your consent, which you give when you join. You can withdraw it at any time.</li>
+          <li>To reply to your message. We rely on our legitimate interest in answering the people who contact us, because you've asked us to.</li>
+          <li>To count visits, so we understand in general terms where our visitors come from and which devices and languages they use, and can improve our website and plan our courses. We rely on our legitimate interest in improving our website, and the records don't identify you.</li>
+          <li>To show the website, its fonts and the weather at the top of our pages. We rely on our legitimate interest in running a website that works and looks as it should.</li>
         </ul>
-        <p>We count visits because we have a legitimate interest in improving our website, and the records don't identify you. For the waitlist, we rely on your consent, which you give when you join. You can withdraw it at any time. When you contact us, we use your details to reply to you, because you've asked us to.</p>
 
         <h2>Who we share it with</h2>
-        <p>We never sell your information. We keep visit counts, the waitlist and your messages in Google Sheets, a service run by Google, which stores them for us. Google may store them on servers outside the UK.</p>
-        <p>Our website is hosted by GitHub and uses Google Fonts, which receive basic technical information such as your IP address when the page loads.</p>
-        <p>To show snow or rain at the top of our pages when it's snowing or raining near you, your browser asks MET Norway, the Norwegian weather service, for the weather in the main city of your time zone, for example London for Europe/London. MET Norway receives that city's position and basic technical information such as your IP address. We don't receive or keep the answer, and we never ask for your exact location. Weather data from <a href="https://www.met.no/en" target="_blank" rel="noopener">MET Norway<span class="visually-hidden"> (opens in a new tab)</span></a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
+        <p>We never sell your information. These services help us run our website:</p>
+        <ul>
+          <li>Google Sheets, run by Google, stores our visit counts, the waitlist and your messages for us.</li>
+          <li>GitHub hosts our website.</li>
+          <li>Google Fonts provides the lettering on our pages.</li>
+          <li>MET Norway, the Norwegian weather service, tells your browser whether it's snowing or raining, so we can show snow or rain at the top of our pages.</li>
+        </ul>
+        <p>When a page loads, GitHub, Google and MET Norway receive basic technical information from your browser, including your IP address, because that's how a browser asks for a page, a font or the weather. For the weather, your browser asks for the weather in the main city of your time zone, for example London for Europe/London. We don't receive or keep the answer, and we never ask for your exact location. There's no weather lookup if your browser asks websites not to track you, or if you've asked us not to count your visits. Weather data from <a href="https://www.met.no/en" target="_blank" rel="noopener">MET Norway<span class="visually-hidden"> (opens in a new tab)</span></a>, licensed under <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
+
+        <h2>Sending information outside the UK</h2>
+        <p>Google and GitHub may store or handle information in the United States. Both take part in the UK Extension to the EU-US Data Privacy Framework (the 'UK-US data bridge'), which the UK government recognises as protecting your information to UK standards. MET Norway is in Norway, which UK law also recognises as giving the same protection.</p>
 
         <h2>Cookies</h2>
         <p>We don't use cookies. We don't store anything on your device, unless you ask us not to count your visits. Then we save a single note in your browser saying so, and nothing else.</p>
 
         <h2>How long we keep it</h2>
-        <p>We keep your waitlist details until you unsubscribe or ask us to delete them, or until we no longer need them. We keep messages for as long as we need to answer them and deal with any follow-up, then delete them. We keep visit records for up to two years.</p>
+        <ul>
+          <li>Waitlist details: until you unsubscribe or ask us to delete them, and no longer than 12 months after Yaglot launches.</li>
+          <li>Messages: up to 12 months after our last reply, then we delete them.</li>
+          <li>Visit records: up to two years.</li>
+        </ul>
 
         <h2>Your rights</h2>
-        <p>You can ask us to:</p>
+        <p>You have the right to:</p>
         <ul>
-          <li>tell you what information we hold about you</li>
-          <li>correct it</li>
-          <li>delete it</li>
-          <li>stop emailing you</li>
+          <li>ask what information we hold about you and get a copy</li>
+          <li>have it corrected</li>
+          <li>have it deleted</li>
+          <li>ask us to limit how we use it</li>
+          <li>object to how we use it</li>
+          <li>get the information you gave us in a format you can move elsewhere</li>
+          <li>withdraw your consent and stop our emails at any time</li>
         </ul>
-        <p>To ask, just email us. Every email we send also lets you unsubscribe.</p>
+        <p>To ask, just email us. We'll reply within one month. Every email we send also lets you unsubscribe.</p>
 
         <h2>Complaints</h2>
         <p>If you're unhappy with how we've handled your information, please tell us first so we can put it right. You also have the right to complain to the Information Commissioner's Office, the UK's data protection regulator, at <a href="https://ico.org.uk" target="_blank" rel="noopener">ico.org.uk<span class="visually-hidden"> (opens in a new tab)</span></a>.</p>
 
         <h2>Changes to this notice</h2>
-        <p>If we change this notice, we'll update the date at the top.</p>
+        <p>If we change this notice, we'll update the version and date at the top and keep a dated copy of each earlier version, which we'll send you if you ask. If a change matters to people on our waitlist, we'll email them about it.</p>
 
         <p class="uc-back"><a href="./"><span aria-hidden="true">←</span> Back to the home page</a></p>
       </div>
@@ -447,7 +475,7 @@
           <ul>
             <li><a href="contact">Contact us</a></li>
             <li><a href="faqs">FAQs</a></li>
-            <li><a href="privacy">Privacy notice</a></li>
+            <li><a href="privacy">Privacy Notice</a></li>
             <li><a href="terms">Terms and conditions</a></li>
           </ul>
         </div>
@@ -481,6 +509,27 @@
   <script>
     // Keep the copyright year current
     document.querySelectorAll('.copyright-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });
+  </script>
+  <script>
+    // 'Don't count my visits': saves or removes the single 'yaglot-notrack' note that visit.js and weather.js read
+    (function () {
+      var btn = document.getElementById('count-switch'), note = document.getElementById('count-note');
+      if (!btn) return;
+      var store; try { store = window.localStorage; store.getItem('x'); } catch (e) { store = null; }
+      var gpc = navigator.doNotTrack === '1' || navigator.globalPrivacyControl === true;
+      function show(said) {
+        var off = store && store.getItem('yaglot-notrack') === '1';
+        btn.textContent = off ? 'Count my visits again' : "Don't count my visits";
+        note.textContent = !said ? '' : off ? "Done. We won't count your visits in this browser." : 'Done. We count your visits again.';
+      }
+      if (!store) { btn.hidden = true; return; }
+      if (gpc) { btn.hidden = true; note.textContent = "Your browser asks websites not to track you, so we don't count your visits."; return; }
+      btn.addEventListener('click', function () {
+        if (store.getItem('yaglot-notrack') === '1') store.removeItem('yaglot-notrack'); else store.setItem('yaglot-notrack', '1');
+        show(true);
+      });
+      show(false);
+    })();
   </script>
   <script src="visit.js" defer></script>
   <script src="/weather.js" defer></script>
