@@ -87,12 +87,12 @@
       sway: rnd(8, 22), phase: rnd(0, 6.3), sp: rnd(0.4, 1), star: Math.random() < 0.18,
       spin: rnd(0, 3.1), spinV: rnd(-0.3, 0.3)
     };
-    /* Rain works like the snow: mostly soft round drops in different sizes,
-       with some thin streaks of different lengths among them */
-    var kind = Math.random() < 0.18 ? 'streak' : 'dot';
+    /* Rain: mostly thin slanted streaks, short and long, with a few small
+       soft round droplets among them */
+    var kind = Math.random() < 0.75 ? 'streak' : 'dot';
     return {
       x: rnd(-40, w + 40), y: top ? rnd(-60, -10) : rnd(0, h), kind: kind,
-      len: rnd(5, 24), lw: rnd(0.9, 1.6), a: rnd(0.35, 0.6), r: rnd(2, 5),
+      len: rnd(6, 26), lw: rnd(0.8, 1.8), a: rnd(0.35, 0.6), r: rnd(1, 2.5),
       vy: kind === 'streak' ? rnd(48, 75) : rnd(40, 60)
     };
   }
