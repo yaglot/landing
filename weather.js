@@ -91,7 +91,7 @@
     var k = Math.random(), kind = k < 0.55 ? 'streak' : k < 0.85 ? 'tear' : 'dot';
     return {
       x: rnd(-40, w + 40), y: top ? rnd(-60, -10) : rnd(0, h), kind: kind,
-      len: rnd(7, 17), lw: rnd(0.9, 1.6), a: rnd(0.35, 0.6), r: kind === 'tear' ? rnd(3, 5) : rnd(1.6, 2.6),
+      len: rnd(7, 17), lw: rnd(0.9, 1.6), a: rnd(0.35, 0.6), r: kind === 'tear' ? rnd(2, 3.2) : rnd(1.2, 2),
       vy: kind === 'streak' ? rnd(48, 75) : rnd(40, 60)
     };
   }
