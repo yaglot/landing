@@ -34,6 +34,8 @@
     '.weather-btn:active::before{background:rgba(87,83,78,.22)}' +
     '.weather-btn:focus-visible{outline:3px solid #833f26;outline-offset:-3px;border-radius:8px}' +
     '.weather-btn svg{width:20px;height:20px;display:block}' +
+    /* The snowflake has more small parts, so it is drawn a little bigger with a thinner line to stay sharp */
+    '.weather-btn[data-mode="snow"] svg{width:24px;height:24px}' +
     '.stealth-banner.has-weather{padding-left:52px;padding-right:52px}' +
     '@media (max-width:760px),(max-height:600px){.stealth-banner.has-weather{position:relative}}' +
     '@media (max-width:520px){.stealth-banner.has-weather{padding-left:40px;padding-right:40px}.weather-btn{width:40px}}' +
@@ -164,6 +166,18 @@
     /* Below 360px the button sits under the logo, so the icon goes to the banner's right edge instead */
     var right = window.innerWidth < 360 ? 2 : br - cta.getBoundingClientRect().right;
     btn.style.right = Math.max(2, Math.ceil(right)) + 'px';
+    snap();
+  }
+
+  /* Move the icon onto whole screen pixels so its thin lines stay sharp
+     (the banner is 41px tall, which would centre it on a half pixel) */
+  function snap() {
+    var svg = btn && btn.querySelector('svg');
+    if (!svg) return;
+    svg.style.transform = '';
+    var r = svg.getBoundingClientRect(), d = window.devicePixelRatio || 1;
+    var fy = (r.top * d - Math.round(r.top * d)) / d, fx = (r.left * d - Math.round(r.left * d)) / d;
+    if (fx || fy) svg.style.transform = 'translate(' + (-fx) + 'px,' + (-fy) + 'px)';
   }
 
   function snowFrame(dt) {
@@ -238,7 +252,8 @@
     btn.setAttribute('aria-label', 'Weather: ' + NAMES[mode] + '. Change to ' + NAMES[next].toLowerCase());
     btn.title = 'Weather: ' + NAMES[mode];
     btn.setAttribute('data-mode', mode);
-    btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICONS[mode] + '</svg>';
+    btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="' + (mode === 'snow' ? '1.5' : '1.75') + '" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + ICONS[mode] + '</svg>';
+    snap();
   }
 
   function setMode(m) {
