@@ -219,7 +219,7 @@ Hand-drawn doodles sit behind the page, and flat outlined elements sit on top.
 - The illustration palette is sky #ddeefa (the Light sketchbook level 2 sky), sea #a9d2e6, leaf #8cc084, deep green #5a9a5f, yellow #f6c453, persimmon #d9573b, orange #ef9a4a and sand #eadcbc. Night scenes use a deep blue sky with warm lantern light.
 - Big pictures are saved as WebP with a JPEG fallback inside `<picture>` (PNG when the picture needs a see-through background, like the map), sized at twice the largest width they are shown at. Their file names end in `-sketch`. `picture` is set to `display: contents` and its `source` to `display: none`, so the picture sits in grids exactly as a plain image would.
 - The home hero picture shows in full on computer and tablet (7:2 on tablet upright). On phones (768px and below) it shows 1.5 times closer at 2.6:1, from the train to the scooter, so the hikers are big enough to see; the temple and lanterns are cut off there (founder decision, 10 December 2026). Its top edge fades into the sky over 20px on phones (short, so the sun keeps its colour) and 96px elsewhere.
-- Icons come from the Yaglot icon set, shared with the Yaglot app (Yaglot visual, Icons page; founder decision, 20 December 2026). Each one is redrawn with the matching Lucide icon as the reference: a little fuller, softer corners, fewer small details, round ends, line 1.75 on a 24 grid, never emoji. An icon is never taken straight from Lucide or drawn from nothing: a new one is redrawn, added to the set board first, then used here and in the app. The six feature icons are target, search, person-standing, tree-palm, globe and lightbulb (person-standing, tree-palm and globe drawn for the set on 20 December 2026). The For organisations page uses briefcase (Companies), users (Clubs and communities, two people side by side, kept from the earlier hand-drawn icon; founder decision, 20 December 2026) and graduation-cap (Schools and universities), drawn for the set the same day. Lucide's ISC notice, and Feather's MIT notice for target and search where they are used, sit in a hidden comment before the first icon on each page.
+- Icons come from the Yaglot icon set, shared with the Yaglot app (Yaglot visual, Icons page; founder decision, 20 December 2026). Each one is redrawn with the matching Lucide icon as the reference: a little fuller, softer corners, fewer small details, round ends, line 1.75 on a 24 grid, never emoji. An icon is never taken straight from Lucide or drawn from nothing: a new one is redrawn, added to the set board first, then used here and in the app. The six feature icons are target, search, person-standing, tree-palm, globe and lightbulb (person-standing, tree-palm and globe drawn for the set on 20 December 2026). The For organisations page uses briefcase (Companies), users (Clubs and communities, two people side by side, kept from the earlier hand-drawn icon; founder decision, 20 December 2026) and graduation-cap (Schools and universities), drawn for the set the same day. Lucide's ISC notice, and Feather's MIT notice for target and search where they are used, sit in a hidden comment before the first icon on each page. The weather switch uses snowflake, sun and cloud-rain (drawn for the set on 25 December 2026) and the set's pause icon for Off; its Lucide notice sits in weather.js.
 
 | Token | Phone | Tablet upright | Tablet sideways | Computer | Rule |
 |---|---|---|---|---|---|
@@ -247,6 +247,8 @@ Durations match on every device. Phrase cards float 14px on computer and 8px on 
 | motion-float | 5 to 6s | 5 to 6s | 5 to 6s | 5 to 6s | Phrase cards, staggered |
 
 Loops use ease-in-out and single moves use ease. No loop runs faster than 1.4s. Loops keep running (founder decision, 26 November 2026: no stop after three rounds and no pause button; accepted exception to WCAG 2.2.2, see section 9), and with reduced motion nothing loops, floats or slides in (section 9). The feature icon bounce runs only while a mouse hovers.
+
+**Weather (founder decision, 25 December 2026).** Every page has snow, sunshine or rain falling gently over it, picked at random when the page opens. Snow is soft white flakes with a few small drawn snowflakes in soft blue; sunshine is faint warm rays from the top-right corner with golden sparkles drifting up; rain is light, slanted soft-blue drops. The weather sits over the page but under the header, never catches a click or tap, is hidden from screen readers and uses fewer flakes on phones. A weather switch (section 7) changes it. Nothing is saved, so each new page picks again, 'Off' included. With reduced motion there is no weather and no switch. One script, weather.js, does it all on every page.
 
 ## 7. Components
 
@@ -318,6 +320,10 @@ Used on the FAQs page. Each question card opens and closes with a click, a tap, 
 ### Waitlist postcard
 
 The one place to join. The 'Email address' label (text-body bold) sits above the box. The box and button sit side by side on computer and tablet sideways and stack on tablet upright and phone, each full width, with the consent line underneath unchanged.
+
+### Weather switch
+
+A round 44px button fixed 16px from the bottom-left corner (24px on a computer), on every page. Olive (#5f7146) with a 2px ink border and a 3px ink shadow, like the other buttons, and a 24px accent-on icon showing the current weather: snowflake, sun, cloud-rain or pause (Off). Hover and press turn it olive-pressed and press moves it down 2px. Each press moves to the next choice: snow, sunshine, rain, off, then round again. Its label says the current weather and the next one ('Weather: Snow. Change to sunshine'). Focus shows the usual accent-active outline with an accent-on ring outside it, so it shows over the dark footer too. It sits above the weather and under the header.
 
 ### Footer, back link and 404
 
@@ -457,6 +463,7 @@ Borders, icons and focus outlines need 3 to 1 against what is next to them (WCAG
 Nothing may flash more than three times a second (2.3.1). Looping animations keep running (founder decision, 26 November 2026; accepted exception to WCAG 2.2.2, pause stop hide). With reduced motion (`prefers-reduced-motion`) they stop completely on every page, the home page and the banner dots included (founder decision). There is no 5-second stop. WCAG 2.2.2 (approximate) asks for a way to pause loops that last over 5 seconds, and the reduced-motion setting is the way we offer.
 
 - With reduced motion, stop the phrase-card float, star, bell, banner dots, 'Reach out' dots, monkeys, heading slide-in, progress bar and smooth scrolling. Each stops at rest, never mid-move. Phrase cards sit at their starting place and dots and the star stay fully visible.
+- The weather and its switch don't appear at all with reduced motion. For everyone else the switch's Off choice stops the weather on that page.
 - The button press may stay. It is short and only happens when people press.
 - Put the reduced-motion block last in each page's styles so it wins.
 
