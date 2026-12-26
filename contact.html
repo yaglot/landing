@@ -428,6 +428,7 @@
             <select id="cf-topic" name="topic">
               <option>General question</option>
               <option>Feedback or a problem</option>
+              <option>Account</option>
               <option>Suggest a language</option>
               <option>Organisations</option>
               <option>Working with us</option>
@@ -555,6 +556,13 @@
       if (wanted) {
         // Capital letters do not matter, so working%20with%20us also picks 'Working with us'
         Array.prototype.forEach.call(form.elements['topic'].options, function (o) { if (o.text.toLowerCase() === wanted.trim().toLowerCase()) form.elements['topic'].value = o.text; });
+      }
+      // The app links here with a ready message, for example contact?topic=account&message=I'd%20like%20to...
+      // Only topic and message are read. The text goes in as plain text (never HTML), cut to 1,000 characters
+      var given = new URLSearchParams(location.search).get('message');
+      if (given && given.trim()) {
+        form.elements['message'].value = given.trim().slice(0, 1000);
+        form.elements['message'].dispatchEvent(new Event('input'));
       }
       // Clear a box's warning as soon as the visitor starts typing in it
       // (the message box handles its own warning above, so the word limit warning stays while it's over 250)

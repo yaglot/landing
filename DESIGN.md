@@ -400,6 +400,11 @@ Founder decision. On computers and sideways tablets (1024px and wider), the list
 - Sitemap: each lastmod is the page's last real change. Update it, and the article's dateModified, whenever a page's words or layout change.
 - Blog cards: the link's name is just the post title (aria-labelledby on its h2).
 
+## Contact form filled in from a link (26 December 2026)
+
+- Topics: General question, Feedback or a problem, Account, Suggest a language, Organisations, Working with us, Something else. 'Account' is for app account requests (founder decision).
+- contact?topic=...&message=... picks the topic (any capitals) and fills the message box. Only these two are read; the message goes in as plain text, never HTML, cut to 1,000 characters, and the word counter updates. The app opens contact?topic=account&message=... for a date of birth change.
+
 ## Never say 'for English speakers' (founder decision, 26 December 2026)
 
 Say 'Our first course teaches Mandarin' or 'starting with Mandarin', never 'for English speakers' or 'to English speakers', which sounds exclusive. Explaining how Mandarin differs from English is still fine.
