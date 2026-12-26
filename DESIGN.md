@@ -404,7 +404,7 @@ Our mission and For organisations keep their pictures and lists of points with i
 
 你好 nǐ hǎo 'You alright?', 吃飽了沒 chī bǎo le méi 'Are you full now?', 下雨了 xià yǔ le 'It's raining now!' (were 'Hello', 'Have you eaten yet?' and 'It's raining!'). Each fits on one line at every width.
 
-Home 'Understanding first' card: 'We show you how the language differs from yours, so things click.' (founder decision, 26 December 2026; was 'differs from English, so things click, make sense and are easier to remember').
+Home 'Understanding first' card: 'We show you how the language differs from yours, so things click, make sense and are easier to remember.' (founder decision, 26 December 2026; was 'differs from English'; a shorter version was tried and the founder kept the full sentence).
 
 ## Whole-site review 3 (26 December 2026)
 
