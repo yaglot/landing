@@ -373,9 +373,11 @@ From an Apple-style design review (founder request), keeping every brand decisio
 - Profile fun facts: 40px from the section heading to the first fact, 28px between facts, so the heading stands apart.
 - Not changed, as they were founder decisions: the three-column 'Who it's for' on For organisations and the 1040px Blog column.
 
-## Home-width pictures and cards on inner pages (26 December 2026)
+## Home-width cards on inner pages (26 December 2026)
 
-Founder decision. On computers and sideways tablets (1024px and wider), the article picture and the lists of points with icons (Our mission 'What we believe', For organisations 'Who it's for', the article's 'What makes Yaglot different') run to the home width: 1152px, or the screen less 24px each side, so they line up with the header, postcard and footer (corrected from 1100px after the whole-site review). The points become home-style cards in three columns (surface, 2px ink border, wobbly corners, chunky shadow, slight tilt, 76px icon blob). The heading above the cards starts at the cards' left edge. Paragraphs stay in the 720px column, so lines stay at about 78 characters. Phones and upright tablets keep the stacked list.
+Blog articles keep the 720px reading width for the picture and the points: the wide picture and cards were tried on the article and the founder rejected them the same day.
+
+Founder decision. On computers and sideways tablets (1024px and wider), the lists of points with icons on Our mission ('What we believe') and For organisations ('Who it's for') run to the home width: 1152px, or the screen less 24px each side, so they line up with the header, postcard and footer (corrected from 1100px after the whole-site review). The points become home-style cards in three columns (surface, 2px ink border, wobbly corners, chunky shadow, slight tilt, 76px icon blob). The heading above the cards starts at the cards' left edge. Paragraphs stay in the 720px column, so lines stay at about 78 characters. Phones and upright tablets keep the stacked list.
 
 ## Whole-site review fixes (26 December 2026)
 
