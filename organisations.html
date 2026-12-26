@@ -347,7 +347,10 @@
         /* Apple-style polish (26 December 2026): back-link arrows sized to their words, dates never split */
       .uc-back a span[aria-hidden], .top-back a span[aria-hidden], .article-top a span[aria-hidden] { display: inline-block; font-size: 1.25em; line-height: 1; vertical-align: -0.08em; margin-right: 4px; }
       .legal .byline time, .post-date, .post-date time { white-space: nowrap; }
-    </style>
+          /* Labels, errors and the word counter line up with the box edges, as on most forms (founder decision, 26 December 2026) */
+      .contact-form label, .contact-form .field-error, .waitlist-label, .waitlist-inline #waitlist-error { padding-left: 0; }
+      .contact-form .word-count { padding-right: 0; }
+</style>
 </head>
 <body ontouchstart="">
   <a class="skip-link" href="#main">Skip to main content</a>
