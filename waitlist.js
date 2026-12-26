@@ -62,6 +62,9 @@
         function referrerName() {
           var params = new URLSearchParams(location.search);
           if (params.get('utm_source')) return params.get('utm_source').toLowerCase();
+          // The source carried in the 'Join the waitlist' link from another of our pages (see visit.js)
+          var carried = (params.get('src') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 30);
+          if (carried) return carried;
           var ua = navigator.userAgent || '';
           var apps = [
             [/LinkedInApp/i, 'linkedin'], [/Instagram/i, 'instagram'], [/Barcelona/i, 'threads'],
@@ -74,7 +77,7 @@
           if (!document.referrer) return 'direct';
           var host;
           try { host = new URL(document.referrer).hostname.replace(/^(www|m|l|lm|mobile)\./, ''); } catch (e) { return 'other'; }
-          if (host === location.hostname.replace(/^www\./, '')) return 'direct';
+          if (host === location.hostname.replace(/^www\./, '')) return 'internal';
           var sites = [
             [/(^|\.)linkedin\.com$|^lnkd\.in$/, 'linkedin'], [/(^|\.)instagram\.com$/, 'instagram'],
             [/(^|\.)threads\.(net|com)$/, 'threads'], [/(^|\.)facebook\.com$|^fb\.me$/, 'facebook'],
@@ -109,7 +112,7 @@
           language: navigator.language || '',
           region: (Intl.DateTimeFormat().resolvedOptions().timeZone) || '',
           page: location.pathname + fromPage(),
-          consent: 'privacy-26.14'
+          consent: 'privacy-26.15'
         });
 
         // POST to Google Apps Script. Only an answer saying the email was saved counts as success;

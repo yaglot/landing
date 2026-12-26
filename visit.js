@@ -41,7 +41,7 @@
           if (!document.referrer) return 'direct';
           var host;
           try { host = new URL(document.referrer).hostname.replace(/^(www|m|l|lm|mobile)\./, ''); } catch (e) { return 'other'; }
-          if (host === location.hostname.replace(/^www\./, '')) return 'direct';
+          if (host === location.hostname.replace(/^www\./, '')) return 'internal';
           var sites = [
             [/(^|\.)linkedin\.com$|^lnkd\.in$/, 'linkedin'], [/(^|\.)instagram\.com$/, 'instagram'],
             [/(^|\.)threads\.(net|com)$/, 'threads'], [/(^|\.)facebook\.com$|^fb\.me$/, 'facebook'],
@@ -89,6 +89,22 @@
     language: (navigator.language || '').slice(0, 20),
     id: id
   }));
+
+  // Carry where the visitor came from in this page's 'Join the waitlist' links, for example
+  // /?src=google#waitlist, so a sign-up after reading another page still shows its source.
+  // It travels in the link only: nothing is stored on the device
+  var carried = (new URLSearchParams(location.search).get('src') || '').toLowerCase().replace(/[^a-z0-9-]/g, '').slice(0, 30);
+  var source = carried || referrerName();
+  if (source !== 'direct' && source !== 'internal') {
+    Array.prototype.forEach.call(document.querySelectorAll('a[href$="#waitlist"]'), function (a) {
+      try {
+        var to = new URL(a.getAttribute('href'), location.href);
+        if (to.hostname !== location.hostname || to.pathname === location.pathname) return;
+        to.searchParams.set('src', source);
+        a.setAttribute('href', to.pathname + to.search + to.hash);
+      } catch (e) {}
+    });
+  }
 
   // Time on the page: only while it is visible
   var visibleMs = 0;

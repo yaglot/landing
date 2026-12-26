@@ -167,6 +167,11 @@
       .btn-notify:active { background: var(--accent-active); transform: translateY(5px); box-shadow: none; }
       .privacy { font-size: 16px; color: var(--muted); margin-top: 22px; }
       .privacy a { font-weight: 700; text-decoration: none; }
+      /* Plain text links to Our mission and the FAQs, so the one main button stays the only button */
+      .more-link { margin-top: 24px; font-size: 18px; line-height: 1.6; color: var(--muted); }
+      .more-link a { font-weight: 700; text-decoration: none; }
+      @media (hover: hover) { .more-link a:hover { text-decoration: underline; } }
+      .faq-link { text-align: center; margin-top: 32px; }
       @media (hover: hover) { .privacy a:hover { text-decoration: underline; } }
       .waitlist-inline input { padding-top: 0; padding-bottom: 0; } /* fixed height: no vertical padding, so text is never cut off */
   
@@ -498,6 +503,7 @@
         <h2>Starting with Mandarin</h2>
         <svg class="squiggle left" viewBox="0 0 120 14" fill="none" aria-hidden="true"><path d="M2 9 q 9 -8 18 0 t 18 0 t 18 0 t 18 0 t 18 0 t 18 0" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path></svg>
         <p class="lead">Our first course teaches Mandarin, in both Traditional and Simplified Chinese, and it's coming soon. More languages are on the way.</p>
+        <p class="more-link"><a href="mission">Read our mission</a></p>
       </div>
     </div>
   </section>
@@ -527,7 +533,7 @@
         <div class="feature-card">
           <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12.8 8.2c0-2.8-2.4-5-5.4-5s-5.4 2.2-5.4 5z"></path><path d="M12.8 7.3a5.7 5.7 0 0 1 3.6-1.2c3 0 5.4 2.2 5.4 5h-9"></path><path d="M6 9.8c-2.1 2.1-2.3 5.4-.4 7.3l7.4-7.4C11.1 7.8 8 8 6 9.8z"></path><path d="M11.2 15.4c.4 2.5-.2 4.4-1 6.3h4c1.8-5.2-.3-11.2-.9-13.2"></path></svg></div>
           <h3>Encouraging approach</h3>
-          <p>A supportive, step-by-step approach keeps you motivated as you explore the language and its culture, with science and fun.</p>
+          <p>A supportive, step-by-step way of learning keeps you motivated as you explore the language and its culture, with science and fun.</p>
         </div>
         <div class="feature-card">
           <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9.5"></circle><path d="M12 2.5c-3.2 3-4.4 6.2-4.4 9.5s1.2 6.5 4.4 9.5c3.2-3 4.4-6.2 4.4-9.5S15.2 5.5 12 2.5z"></path><path d="M2.5 12h19"></path></svg></div>
@@ -571,6 +577,7 @@
           <p class="privacy">By joining, you agree to receive emails from Yaglot about our launch and early access. You can unsubscribe at any time. Read our <a href="privacy">privacy notice</a>.</p>
         </div>
       </div>
+      <p class="more-link faq-link">Questions? <a href="faqs">Read our FAQs</a>.</p>
     </div>
   </section>
   </main>
@@ -655,8 +662,8 @@
     // Keep the copyright year current
     document.querySelectorAll('.copyright-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });
   </script>
-  <script src="/waitlist.js?v=2026-12-26" defer></script>
-  <script src="/visit.js?v=2026-12-26" defer></script>
+  <script src="/waitlist.js?v=2026-12-26b" defer></script>
+  <script src="/visit.js?v=2026-12-26b" defer></script>
   <script src="/weather.js?v=2026-12-26" defer></script>
 </body>
 </html>
