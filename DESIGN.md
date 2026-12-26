@@ -361,7 +361,19 @@ Every page follows one of two shapes, asks for one thing and speaks plainly.
 | Action | Waitlist postcard | At most one olive button, if the page needs one |
 | End | Footer | Back link, then footer |
 
-### Home and FAQ wording (founder decisions, 25 December 2026)
+### Apple-style polish (26 December 2026)
+
+From an Apple-style design review (founder request), keeping every brand decision:
+- Home feature cards in the same row are the same height.
+- The '←' on back links ('Back to…', top of the article and profile pages) is 1.25 times the text size, so it balances the words.
+- Footer social icons on touch screens each get their own 44 by 44px tap area, 20px apart, with no overlap.
+- Below 375px the Contact form box has 12px side padding, so the text boxes are wider.
+- Dates in the article byline and on blog cards never split across lines.
+- On tablet upright, 'Starting with Mandarin' lines up with the feature cards below it.
+- Profile fun facts: 40px from the section heading to the first fact, 28px between facts, so the heading stands apart.
+- Not changed, as they were founder decisions: the three-column 'Who it's for' on For organisations and the 1040px Blog column.
+
+## Home and FAQ wording (founder decisions, 25 December 2026)
 
 - Hero subtitle: 'A new way to learn Mandarin. Coming soon!' with the star doodle.
 - Feature cards keep to about 20 words each, so they read quickly on a phone.

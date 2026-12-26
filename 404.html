@@ -209,7 +209,7 @@
         footer ul li { margin-bottom: 0; }
         footer ul li a { display: inline-block; padding: 9px 0; min-height: 44px; }
         footer h4 { margin-bottom: 7px; }
-        footer .footer-social a { padding: 10px; margin: -10px; }
+        footer .footer-social a { padding: 10px; margin: 0; } footer .social-row { gap: 0; } footer .footer-social { gap: 0; margin-left: -10px; }
         .contact-form input, .contact-form select { height: 48px; }
         .postcard h2 { padding-right: 40px; }
         .legal-inner { max-width: 736px; }
@@ -271,7 +271,7 @@
         footer ul li { margin-bottom: 0; }
         footer ul li a { display: inline-block; padding: 9px 0; min-height: 44px; }
         footer h2 { margin-bottom: 7px; }
-        footer .footer-social a { padding: 10px; margin: -10px; }
+        footer .footer-social a { padding: 10px; margin: 0; } footer .social-row { gap: 0; } footer .footer-social { gap: 0; margin-left: -10px; }
       }
       footer a:focus-visible { outline-color: var(--accent-on); }
 
@@ -309,6 +309,9 @@
       @media (max-width: 768px) {
         main :is(p, li, summary, label):not(.char-mean, .updated, .post-theme, .word-count, .form-note, .profile-role, .uc-pct, .privacy, .nf-more) { font-size: 17px; }
       }
+        /* Apple-style polish (26 December 2026): back-link arrows sized to their words, dates never split */
+      .uc-back a span[aria-hidden], .top-back a span[aria-hidden], .article-top a span[aria-hidden] { display: inline-block; font-size: 1.25em; line-height: 1; vertical-align: -0.08em; margin-right: 4px; }
+      .legal .byline time, .post-date, .post-date time { white-space: nowrap; }
     </style>
 </head>
 <body ontouchstart="">
