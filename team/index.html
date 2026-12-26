@@ -333,6 +333,9 @@
           /* Labels, errors and the word counter line up with the box edges, as on most forms (founder decision, 26 December 2026) */
       .contact-form label, .contact-form .field-error, .waitlist-label, .waitlist-inline #waitlist-error { padding-left: 0; }
       .contact-form .word-count { padding-right: 0; }
+      /* Whole-site review (26 December 2026): no single words left alone on a last line */
+      main p, main li { text-wrap: pretty; }
+      .uc-desc { text-wrap: balance; }
 </style>
 </head>
 <body ontouchstart="">

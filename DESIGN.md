@@ -375,7 +375,17 @@ From an Apple-style design review (founder request), keeping every brand decisio
 
 ## Home-width pictures and cards on inner pages (26 December 2026)
 
-Founder decision. On computers and sideways tablets (1024px and wider), the article picture and the lists of points with icons (Our mission 'What we believe', For organisations 'Who it's for', the article's 'What makes Yaglot different') run to the home width: 1100px, or the screen less 24px each side. The points become home-style cards in three columns (surface, 2px ink border, wobbly corners, chunky shadow, slight tilt, 76px icon blob). The heading above the cards starts at the cards' left edge. Paragraphs stay in the 720px column, so lines stay at about 78 characters. Phones and upright tablets keep the stacked list.
+Founder decision. On computers and sideways tablets (1024px and wider), the article picture and the lists of points with icons (Our mission 'What we believe', For organisations 'Who it's for', the article's 'What makes Yaglot different') run to the home width: 1152px, or the screen less 24px each side, so they line up with the header, postcard and footer (corrected from 1100px after the whole-site review). The points become home-style cards in three columns (surface, 2px ink border, wobbly corners, chunky shadow, slight tilt, 76px icon blob). The heading above the cards starts at the cards' left edge. Paragraphs stay in the 720px column, so lines stay at about 78 characters. Phones and upright tablets keep the stacked list.
+
+## Whole-site review fixes (26 December 2026)
+
+- Paragraphs and list items use `text-wrap: pretty` so no single word sits alone on a last line; the 404 intro is balanced.
+- Home hero subtitle: each sentence keeps together ('A new way to learn Mandarin. / Coming soon!').
+- Every inner page ends with a back link, including the profile ('← Back to our team', 48px below 'Find him on'). The profile's top back link is 17px with a 48px tap area on phone, like the others.
+- Under construction: the picture comes before the back link, so the back link is last.
+- Terms show 'Version 26.11, last updated 18 November 2026', the same pattern as the Privacy notice.
+- Profile 'Find him on' icons are grey (grayscale), like the footer icons, so no bright brand colours stand out.
+- Blog: with fewer than three posts on a computer, the cards keep their one-third width and sit in the centre.
 
 ## Home and FAQ wording (founder decisions, 25 December 2026)
 

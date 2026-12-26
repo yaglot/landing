@@ -422,6 +422,9 @@
           /* Labels, errors and the word counter line up with the box edges, as on most forms (founder decision, 26 December 2026) */
       .contact-form label, .contact-form .field-error, .waitlist-label, .waitlist-inline #waitlist-error { padding-left: 0; }
       .contact-form .word-count { padding-right: 0; }
+      /* Whole-site review (26 December 2026): no single words left alone on a last line */
+      main p, main li { text-wrap: pretty; }
+      .uc-desc { text-wrap: balance; }
 </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Yaglot","url":"https://yaglot.com/"}</script>
 </head>
@@ -449,7 +452,7 @@
   <section class="hero">
     <div class="hero-text">
       <h1>The future of language learning starts here with Yaglot!</h1>
-      <div class="lead">A new way to learn Mandarin. Coming soon! <picture><img src="images/illustrations/star.svg" alt="" width="32" height="32"></picture></div>
+      <div class="lead"><span style="display:inline-block;text-wrap:balance">A new way to learn Mandarin.</span> <span style="display:inline-block">Coming soon! <picture><img src="images/illustrations/star.svg" alt="" width="32" height="32"></picture></span></div>
     </div>
     <div class="scene">
       <picture><source srcset="images/illustrations/hero-sketch-900.webp 900w, images/illustrations/hero-sketch.webp 1774w" sizes="(max-width: 768px) 150vw, 100vw" type="image/webp"><img class="scene-art" src="images/illustrations/hero-sketch.jpg" width="1774" height="887" alt="" aria-hidden="true"></picture>
