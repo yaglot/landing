@@ -433,11 +433,10 @@
       main p, main li { text-wrap: pretty; }
       .uc-desc { text-wrap: balance; }
 
-/* Whole-site review 2 (26 December 2026): back link at the end of each article; byline date on its own line on the narrowest phones */
+/* Whole-site review 2 (26 December 2026): back link at the end of each article */
 .waitlist-sec .article-end { padding: 0 24px; }
 @media (min-width: 1024px) { .waitlist-sec .article-end { max-width: 768px; } } /* 720px column plus its 24px edges, so it lines up with the top back link */
 .waitlist-sec .article-end .uc-back { margin: 48px 0 0; }
 .waitlist-sec:has(.article-end) { padding-bottom: 64px; }
 @media (max-width: 768px) { .waitlist-sec .article-end { padding: 0 16px; } }
-@media (max-width: 359px) { .legal .byline-sep { display: none; } .legal .byline time { display: block; } }
 .waitlist-form .trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; } /* spam trap, hidden from people (26 December 2026) */
