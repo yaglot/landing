@@ -406,6 +406,10 @@ Our mission and For organisations keep their pictures and lists of points with i
 
 Home 'Understanding first' card: 'We show you how the language differs from yours, so things click, make sense and are easier to remember.' (founder decision, 26 December 2026; was 'differs from English'; a shorter version was tried and the founder kept the full sentence).
 
+## Name and email length (founder decision, 26 December 2026)
+
+The contact form's name and email boxes and every waitlist email box take at most 50 characters (maxlength="50"), counting spaces. The box simply stops taking letters, with no error message. The contact message stays at 1,000 characters. The Sheet script's own cut at 200 is a back-up and needs no change.
+
 ## Whole-site review 3 (26 December 2026)
 
 - Home: no extra text links to Our mission or the FAQs below sections or the sign-up card (founder decision, 26 December 2026: tried and rejected). They stay in the footer.

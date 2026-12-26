@@ -560,7 +560,7 @@
           <form id="waitlist-form-main" class="waitlist-form" novalidate>
             <label class="waitlist-label" for="waitlist-email">Email address</label>
             <div class="waitlist-inline">
-              <input id="waitlist-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required aria-describedby="waitlist-error">
+              <input id="waitlist-email" maxlength="50" type="email" name="email" placeholder="you@example.com" autocomplete="email" required aria-describedby="waitlist-error">
               <p class="form-error" id="waitlist-error" hidden></p>
               <button type="submit" class="btn-notify">Join the waitlist</button>
             </div>
