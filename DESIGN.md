@@ -400,6 +400,10 @@ Our mission and For organisations keep their pictures and lists of points with i
 - Sitemap: each lastmod is the page's last real change. Update it, and the article's dateModified, whenever a page's words or layout change.
 - Blog cards: the link's name is just the post title (aria-labelledby on its h2).
 
+## Home phrase card meanings (founder decision, 26 December 2026)
+
+你好 nǐ hǎo 'You alright?', 吃飽了沒 chī bǎo le méi 'Are you full now?', 下雨了 xià yǔ le 'It's raining now!' (were 'Hello', 'Have you eaten yet?' and 'It's raining!'). Each fits on one line at every width.
+
 ## Whole-site review 3 (26 December 2026)
 
 - Home: no extra text links to Our mission or the FAQs below sections or the sign-up card (founder decision, 26 December 2026: tried and rejected). They stay in the footer.
