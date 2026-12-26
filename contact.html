@@ -164,8 +164,8 @@
       .contact-thanks h2 { margin: 0 0 8px; color: var(--fg); }
       .legal .or-email { font-size: 18px; line-height: 1.6; margin-top: 40px; }
       @media (max-width: 768px) {
-        .legal .lead-in { font-size: 16px; }
-        .legal .or-email { font-size: 16px; }
+        .legal .lead-in { font-size: 17px; }
+        .legal .or-email { font-size: 17px; }
         .contact-form { padding: 24px 18px 22px; }
         .contact-form .two-up { grid-template-columns: 1fr; }
         .contact-form .btn { justify-self: stretch; text-align: center; }
@@ -225,7 +225,7 @@
         .monkey { width: 112px; height: 112px; padding: 8px; }
         .uc-heading { font-size: 40px; }
         .uc-desc { font-size: 18px; }
-        .uc-back a { font-size: 16px; }
+        .uc-back a { font-size: 17px; }
         .footer-wave { height: 40px; }
         .squiggle { width: 96px; height: 12px; }
       }
@@ -365,7 +365,11 @@
       .logo-link:active .logo-doodle { opacity: 1; clip-path: inset(-50% 0 -50% 0); transition-duration: 0.15s; }
       .legal a.profile-social { transition: transform 0.15s, opacity 0.15s; }
       .legal a.profile-social:active { transform: translateY(2px); opacity: 0.8; }
-  </style>
+        /* Phone reading text at 17px, Apple's reading size (founder decision, 26 December 2026). Notes and phrase-card pinyin and English stay 16px */
+      @media (max-width: 768px) {
+        main :is(p, li, summary, label):not(.char-mean, .updated, .post-theme, .word-count, .form-note, .profile-role, .uc-pct, .privacy, .nf-more) { font-size: 17px; }
+      }
+    </style>
 </head>
 <body ontouchstart="">
   <a class="skip-link" href="#main">Skip to main content</a>
