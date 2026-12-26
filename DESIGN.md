@@ -400,6 +400,12 @@ Our mission and For organisations keep their pictures and lists of points with i
 - Sitemap: each lastmod is the page's last real change. Update it, and the article's dateModified, whenever a page's words or layout change.
 - Blog cards: the link's name is just the post title (aria-labelledby on its h2).
 
+## Home phrase card meanings (founder decision, 26 December 2026)
+
+你好 nǐ hǎo 'You alright?', 吃飽了沒 chī bǎo le méi 'Are you full now?', 下雨了 xià yǔ le 'It's raining now!' (were 'Hello', 'Have you eaten yet?' and 'It's raining!'). Each fits on one line at every width.
+
+Home 'Understanding first' card: 'We show you how the language differs from yours, so things click.' (founder decision, 26 December 2026; was 'differs from English, so things click, make sense and are easier to remember').
+
 ## Whole-site review 3 (26 December 2026)
 
 - Home: no extra text links to Our mission or the FAQs below sections or the sign-up card (founder decision, 26 December 2026: tried and rejected). They stay in the footer.
@@ -419,7 +425,7 @@ Our mission and For organisations keep their pictures and lists of points with i
 
 ## Never say 'for English speakers' (founder decision, 26 December 2026)
 
-Say 'Our first course teaches Mandarin' or 'starting with Mandarin', never 'for English speakers' or 'to English speakers', which sounds exclusive. Explaining how Mandarin differs from English is still fine.
+Say 'Our first course teaches Mandarin' or 'starting with Mandarin', never 'for English speakers' or 'to English speakers', which sounds exclusive. Say how a language 'differs from yours' (or 'from their own'), never 'differs from English' (founder decision, 26 December 2026).
 
 ## Sign-up source and fresh scripts (26 December 2026)
 
