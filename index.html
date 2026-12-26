@@ -414,7 +414,11 @@
       .logo-link:active .logo-doodle { opacity: 1; clip-path: inset(-50% 0 -50% 0); transition-duration: 0.15s; }
       .legal a.profile-social { transition: transform 0.15s, opacity 0.15s; }
       .legal a.profile-social:active { transform: translateY(2px); opacity: 0.8; }
-  </style>
+        /* Phone reading text at 17px, Apple's reading size (founder decision, 26 December 2026). Notes and phrase-card pinyin and English stay 16px */
+      @media (max-width: 768px) {
+        main :is(p, li, summary, label):not(.char-mean, .updated, .post-theme, .word-count, .form-note, .profile-role, .uc-pct, .privacy, .nf-more) { font-size: 17px; }
+      }
+    </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Yaglot","url":"https://yaglot.com/"}</script>
 </head>
 <body ontouchstart="">
