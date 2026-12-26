@@ -381,7 +381,8 @@
       /* Whole-site review (26 December 2026): no single words left alone on a last line */
       main p, main li { text-wrap: pretty; }
       .uc-desc { text-wrap: balance; }
-</style>
+      .field-hint { margin-top: 8px; font-size: 16px; line-height: 1.5; color: var(--muted); }
+    </style>
 </head>
 <body ontouchstart="">
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -419,7 +420,8 @@
             </div>
             <div>
               <label for="cf-email">Email</label>
-              <input id="cf-email" placeholder="you@example.com" name="email" type="email" autocomplete="email" required aria-describedby="cf-email-error">
+              <input id="cf-email" placeholder="you@example.com" name="email" type="email" autocomplete="email" required aria-describedby="cf-email-hint cf-email-error">
+              <p class="field-hint" id="cf-email-hint" hidden>Use the email address on your Yaglot account.</p>
               <p class="field-error" id="cf-email-error" hidden></p>
             </div>
           </div>
@@ -561,9 +563,17 @@
       // Only topic and message are read. The text goes in as plain text (never HTML), cut to 1,000 characters
       var given = new URLSearchParams(location.search).get('message');
       if (given && given.trim()) {
-        form.elements['message'].value = given.trim().slice(0, 1000);
+        form.elements['message'].value = given.replace(/^\s+/, '').slice(0, 1000);
         form.elements['message'].dispatchEvent(new Event('input'));
       }
+      // Once read, take the topic and message out of the address, so they don't stay in the browser's
+      // history and a reload doesn't bring back a filled form
+      if (location.search && history.replaceState) history.replaceState(null, '', location.pathname + location.hash);
+      // For account requests, ask for the email on the account so we can match it
+      var emailHint = document.getElementById('cf-email-hint');
+      function showEmailHint() { emailHint.hidden = form.elements['topic'].value !== 'Account'; }
+      form.elements['topic'].addEventListener('change', showEmailHint);
+      showEmailHint();
       // Clear a box's warning as soon as the visitor starts typing in it
       // (the message box handles its own warning above, so the word limit warning stays while it's over 250)
       ['name', 'email'].forEach(function (k) {
@@ -618,7 +628,7 @@
           email: email,
           topic: f['topic'].value,
           message: message,
-          consent: 'privacy-26.14'
+          consent: 'privacy-26.15'
         });
         // The sheet's script answers, and only an answer saying the message was saved counts as sent.
         // A network failure, any other answer or no answer within 15 seconds counts as a failed send
@@ -674,7 +684,7 @@
     // Keep the copyright year current
     document.querySelectorAll('.copyright-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });
   </script>
-  <script src="/visit.js?v=2026-12-26" defer></script>
+  <script src="/visit.js?v=2026-12-26b" defer></script>
   <script src="/weather.js?v=2026-12-26" defer></script>
 </body>
 </html>
