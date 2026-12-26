@@ -415,12 +415,12 @@
           <div class="two-up">
             <div>
               <label for="cf-name">Name</label>
-              <input id="cf-name" maxlength="50" placeholder="Alex Smith" name="name" type="text" autocomplete="name" required aria-describedby="cf-name-error">
+              <input id="cf-name" placeholder="Alex Smith" name="name" type="text" autocomplete="name" required aria-describedby="cf-name-error">
               <p class="field-error" id="cf-name-error" hidden></p>
             </div>
             <div>
               <label for="cf-email">Email</label>
-              <input id="cf-email" maxlength="50" placeholder="you@example.com" name="email" type="email" autocomplete="email" required aria-describedby="cf-email-hint cf-email-error">
+              <input id="cf-email" placeholder="you@example.com" name="email" type="email" autocomplete="email" required aria-describedby="cf-email-hint cf-email-error">
               <p class="field-hint" id="cf-email-hint" hidden>Use the email address on your Yaglot account.</p>
               <p class="field-error" id="cf-email-error" hidden></p>
             </div>
@@ -591,8 +591,10 @@
         var name = f['name'].value.trim(), email = f['email'].value.trim(), message = f['message'].value.trim();
         // Show a warning under each box that's missing or wrong, and don't send
         var problems = {
-          name: !name ? 'Enter your name.' : '',
+          // Over 50 characters, spaces included, is almost always a slip (founder decision, 26 December 2026)
+          name: !name ? 'Enter your name.' : name.length > 50 ? 'This name looks too long. Check it\'s correct.' : '',
           email: !email ? 'Enter your email address.'
+            : email.length > 50 ? 'This email address looks too long. Check it\'s correct.'
             : !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ? 'Enter a valid email address.' : '',
           message: !message ? 'Write your message.' : countWords(message) > MAX_WORDS ? LIMIT_WARNING : ''
         };

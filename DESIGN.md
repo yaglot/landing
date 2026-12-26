@@ -408,7 +408,7 @@ Home 'Understanding first' card: 'We show you how the language differs from your
 
 ## Name and email length (founder decision, 26 December 2026)
 
-The contact form's name and email boxes and every waitlist email box take at most 50 characters (maxlength="50"), counting spaces. The box simply stops taking letters, with no error message. The contact message stays at 1,000 characters. The Sheet script's own cut at 200 is a back-up and needs no change.
+A name or email address over 50 characters, spaces included, is almost always a slip, so the form doesn't send and shows a warning under the box: 'This name looks too long. Check it's correct.' or 'This email address looks too long. Check it's correct.' This applies to the contact form's name and email and every waitlist email box. The boxes don't stop typing at 50, so people see the warning rather than a silently cut address. The contact message limit is 250 words (words, not characters, so spaces don't count). The Sheet script's own cut at 200 characters is a back-up and needs no change.
 
 ## Whole-site review 3 (26 December 2026)
 

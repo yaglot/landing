@@ -21,7 +21,9 @@
         // Check the email before sending and show a warning if it's missing or wrong
         const emailInput = waitlistForm.querySelector('input[type="email"]');
         const email = (emailInput.value || '').trim();
+        // Over 50 characters, spaces included, is almost always a slip (founder decision, 26 December 2026)
         const problem = !email ? 'Enter your email address.'
+          : email.length > 50 ? 'This email address looks too long. Check it\'s correct.'
           : !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ? 'Enter a valid email address.' : '';
         const errorBox = document.getElementById('waitlist-error');
         if (problem) {
