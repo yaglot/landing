@@ -402,7 +402,8 @@ Founder decision. On computers and sideways tablets (1024px and wider), the list
 
 ## Whole-site review 3 (26 December 2026)
 
-- Home: plain bold text links 'Read our mission' (end of Starting with Mandarin) and 'Questions? Read our FAQs.' (under the sign-up postcard), so phone visitors reach them without the footer. The terracotta button stays the only button.
+- Home: no extra text links to Our mission or the FAQs below sections or the sign-up card (founder decision, 26 December 2026: tried and rejected). They stay in the footer.
+- The app's account message keeps the date in the link, for example 'I'd like to change my date of birth to 12 May 2024.' (founder decision).
 - Sign-up source: a page-to-page click is 'internal', not 'direct', in visits and waitlist. visit.js adds ?src=<source> to that page's 'Join the waitlist' links to another page (for example /?src=google#waitlist), and waitlist.js reads src after utm_source. It travels in the link only; nothing is stored on the device.
 - Privacy notice 26.15 adds why we keep sign-up details with the email address (legitimate interest in improving the website).
 - Under construction: tab title 'Under construction | Yaglot', matching the heading; 'Or email us at hello@yaglot.com.'
