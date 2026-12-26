@@ -429,13 +429,21 @@
       /* Labels, errors and the word counter line up with the box edges, as on most forms (founder decision, 26 December 2026) */
       .contact-form label, .contact-form .field-error, .waitlist-label, .waitlist-inline #waitlist-error { padding-left: 0; }
       .contact-form .word-count { padding-right: 0; }
-      /* Computer and tablet sideways: pictures and point cards run to the home width (1100px); paragraphs stay at 720px (founder decision, 26 December 2026) */
+      /* Computer and tablet sideways: pictures and point cards run to the home width (1152px); paragraphs stay at 720px (founder decision, 26 December 2026) */
       @media (min-width: 1024px) {
-        .legal .article-art, .legal h2:has(+ .beliefs), .legal .beliefs { width: min(1100px, calc(100vw - 48px)); max-width: none; position: relative; left: 50%; translate: -50% 0; }
+        .legal .article-art, .legal h2:has(+ .beliefs), .legal .beliefs { width: min(1152px, calc(100vw - 48px)); max-width: none; position: relative; left: 50%; translate: -50% 0; }
         .legal .beliefs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 36px; margin-top: 32px; align-items: stretch; }
         .legal .belief { display: block; background: var(--surface); border: 2px solid var(--ink); border-radius: var(--wobble-lg); padding: 32px 28px; box-shadow: var(--chunky); }
         .legal .belief:nth-child(3n+1) { rotate: -0.5deg; } .legal .belief:nth-child(3n+2) { rotate: 0.4deg; } .legal .belief:nth-child(3n) { rotate: -0.2deg; }
         .legal .belief-icon { width: 76px; height: 76px; margin-bottom: 22px; }
         .legal .belief-icon svg { width: 40px; height: 40px; }
         .legal .belief h3 { margin: 0 0 14px; }
+      }
+      /* Whole-site review (26 December 2026): no single words left alone on a last line */
+      main p, main li { text-wrap: pretty; }
+      .uc-desc { text-wrap: balance; }
+      /* Fewer than three posts: centre the cards (26 December 2026) */
+      @media (min-width: 1024px) {
+        .post-grid:has(> li:only-child) { grid-template-columns: minmax(0, calc((100% - 64px) / 3)); justify-content: center; }
+        .post-grid:has(> li:nth-child(2):last-child) { grid-template-columns: repeat(2, minmax(0, calc((100% - 64px) / 3))); justify-content: center; }
       }

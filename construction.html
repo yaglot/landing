@@ -308,6 +308,9 @@
           /* Labels, errors and the word counter line up with the box edges, as on most forms (founder decision, 26 December 2026) */
       .contact-form label, .contact-form .field-error, .waitlist-label, .waitlist-inline #waitlist-error { padding-left: 0; }
       .contact-form .word-count { padding-right: 0; }
+      /* Whole-site review (26 December 2026): no single words left alone on a last line */
+      main p, main li { text-wrap: pretty; }
+      .uc-desc { text-wrap: balance; }
 </style>
 </head>
 <body ontouchstart="">
@@ -371,10 +374,10 @@
         </div>
         <span>Reach out to us at <a href="mailto:hello@yaglot.com">hello@yaglot.com</a></span>
       </div>
+      <picture><source srcset="images/illustrations/kenting-beach-sketch.webp" type="image/webp"><img class="uc-art" src="images/illustrations/kenting-beach-sketch.jpg" width="1600" height="600" alt="" aria-hidden="true"></picture>
+
 
       <p class="uc-back"><a href="./"><span aria-hidden="true">←</span> Back to the home page</a></p>
-
-      <picture><source srcset="images/illustrations/kenting-beach-sketch.webp" type="image/webp"><img class="uc-art" src="images/illustrations/kenting-beach-sketch.jpg" width="1600" height="600" alt="" aria-hidden="true"></picture>
     </div>
   </main>
   <svg class="footer-wave" style="background: #fffaf0;" viewBox="0 0 1440 72" preserveAspectRatio="none" aria-hidden="true"><path d="M0 40 C 180 10 380 66 600 36 S 1000 8 1200 38 S 1380 56 1440 30 V72 H0 Z" fill="#141413"></path></svg>
