@@ -404,7 +404,11 @@ Our mission and For organisations keep their pictures and lists of points with i
 
 你好 nǐ hǎo 'You alright?', 吃飽了沒 chī bǎo le méi 'Are you full now?', 下雨了 xià yǔ le 'It's raining now!' (were 'Hello', 'Have you eaten yet?' and 'It's raining!'). Each fits on one line at every width.
 
-Home 'Understanding first' card: 'We show you how the language differs from yours, so things click.' (founder decision, 26 December 2026; was 'differs from English, so things click, make sense and are easier to remember').
+Home 'Understanding first' card: 'We show you how the language differs from yours, so things click, make sense and are easier to remember.' (founder decision, 26 December 2026; was 'differs from English'; a shorter version was tried and the founder kept the full sentence).
+
+## Name and email length (founder decision, 26 December 2026)
+
+A name or email address over 50 characters, spaces included, is almost always a slip, so the form doesn't send and shows a warning under the box: 'This name looks too long. Check it's correct.' or 'This email address looks too long. Check it's correct.' This applies to the contact form's name and email and every waitlist email box. The boxes don't stop typing at 50, so people see the warning rather than a silently cut address. The contact message limit is 250 words (words, not characters, so spaces don't count). The Sheet script's own cut at 200 characters is a back-up and needs no change.
 
 ## Whole-site review 3 (26 December 2026)
 
