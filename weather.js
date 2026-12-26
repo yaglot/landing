@@ -123,7 +123,7 @@
   }
 
   function density() {
-    return Math.round(w * h / ((w < 600 ? 18300 : 30900)));
+    return Math.round(w * h / ((w < 600 ? 27400 : 46300)));
   }
 
   function size() {
