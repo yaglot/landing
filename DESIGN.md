@@ -375,9 +375,9 @@ From an Apple-style design review (founder request), keeping every brand decisio
 
 ## Home-width cards on inner pages (26 December 2026)
 
-Blog articles keep the 720px reading width for the picture and the points: the wide picture and cards were tried on the article and the founder rejected them the same day.
+For organisations keeps 'Who it's for' as a plain list in the 720px column, like before (founder decision, 26 December 2026: the wide cards were tried there and rejected). Blog articles keep the 720px reading width for the picture and the points: the wide picture and cards were tried on the article and the founder rejected them the same day.
 
-Founder decision. On computers and sideways tablets (1024px and wider), the lists of points with icons on Our mission ('What we believe') and For organisations ('Who it's for') run to the home width: 1152px, or the screen less 24px each side, so they line up with the header, postcard and footer (corrected from 1100px after the whole-site review). The points become home-style cards in three columns (surface, 2px ink border, wobbly corners, chunky shadow, slight tilt, 76px icon blob). The heading above the cards starts at the cards' left edge. Paragraphs stay in the 720px column, so lines stay at about 78 characters. Phones and upright tablets keep the stacked list.
+Our mission and For organisations keep their pictures and lists of points with icons in the 720px column on every screen, as before (founder decision, 26 December 2026: wide pictures and boxed cards were tried on both and rejected).
 
 ## Whole-site review fixes (26 December 2026)
 
