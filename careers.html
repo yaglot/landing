@@ -223,7 +223,6 @@
       .uc-back a { display: inline-block; padding: 10px 0; }
       .legal .uc-back { margin-top: 30px; }
       .contact-form input, .contact-form select { height: 52px; }
-      .legal p, .legal li { max-width: 66ch; }
       .legal .faq p, .legal .values li, .contact-form p { max-width: none; }
       .legal .updated, .legal .lead-in { margin: 20px 0 40px; }
       .legal .lead-in:has(+ p) { margin-bottom: 12px; }
@@ -289,8 +288,7 @@
       .legal { padding: 48px 16px 64px; }
       @media (min-width: 769px) { .legal { padding: 64px 24px 96px; } }
       .legal .updated { font-size: 16px; }
-      .legal p, .legal li { max-width: 40em; }
-      .legal .faq p, .legal .values li, .contact-form p { max-width: none; }
+      .legal p, .legal li { max-width: none; } /* text fills the column on every screen (26 December 2026) */
       .legal .belief h3 { font-size: 24px; line-height: 1.25; text-wrap: balance; }
       .uc-pct { color: var(--accent-active); }
       /* Thank-you messages: the same layout on both forms */
