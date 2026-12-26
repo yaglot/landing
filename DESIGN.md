@@ -118,6 +118,8 @@ No sharp corners on anything with a border. Shadows fall straight down, with no 
 
 Headings use Noto Serif and everything else uses Noto Sans. Every size comes from one scale.
 
+Phone reading text is 17px, Apple's reading size (founder decision, 26 December 2026, from Apple's design guidelines): paragraphs, list items, FAQ questions, form labels, intro lines, blog summaries and the back link. Notes stay 16px so they read as notes: 'Last updated', blog dates and themes, the form note and word count, the Privacy Notice line under the waitlist, the profile role, and the phrase cards' pinyin and English (founder decision, 10 December 2026). One rule at the end of each page's styles (and blog.css) does it. No dark version: the site stays light whatever the device's setting (founder decision, 26 December 2026). Apple ideas not taken: Apple blue, SF Pro (licensed for Apple platforms only), one font and see-through 'Liquid Glass' panels, as they would replace Yaglot's brand or hurt contrast.
+
 | Token | Phone | Tablet upright | Tablet sideways | Computer | Rule |
 |---|---|---|---|---|---|
 | text-display | 40px / 1.15 (36px below 360px) | 48px / 1.15 | 60px / 1.15 | 60px / 1.15 | One per page (h1). Exception (founder decisions, 28 and 30 November 2026): on phone the profile name 'Chiawei Wang PhD' scales with the screen (28.8px at 320, 32.4px at 360, 35.1px at 390, at most 40px) so it stays on one line, and 'PhD' is always 0.76 of the name |
@@ -127,9 +129,9 @@ Headings use Noto Serif and everything else uses Noto Sans. Every size comes fro
 | text-subtitle | 20px / 1.6 | 26px / 1.6 | 26px / 1.6 | 26px / 1.6 | Hero subtitle only |
 | text-standfirst | 22px / 1.4 serif | 24px / 1.4 serif | 24px / 1.4 serif | 24px / 1.4 serif | The opening line of a blog article only (founder decision, 30 November 2026) |
 | text-lead | 18px / 1.6 | 20px / 1.6 | 20px / 1.6 | 20px / 1.6 | Map section, construction page |
-| text-body-lg | 16px / 1.65 | 18px / 1.65 | 18px / 1.65 | 18px / 1.65 | Home feature card text from tablet upright up (team check, 26 November 2026), inner page text, the back link (founder decision) and the Contact form's labels, boxes, word counter and privacy note |
+| text-body-lg | 17px / 1.65 | 18px / 1.65 | 18px / 1.65 | 18px / 1.65 | Home feature card text from tablet upright up (team check, 26 November 2026), inner page text, the back link (founder decision) and the Contact form's labels, boxes, word counter and privacy note |
 | text-button | 19px bold / 1.2 | 19px bold / 1.2 | 19px bold / 1.2 | 19px bold / 1.2 | Every button, terracotta and olive (founder decision) |
-| text-body | 16px / 1.6 | 16px / 1.6 | 16px / 1.6 | 16px / 1.6 | Home text, the waitlist 'Email address' label, warnings, failure messages, 'Last updated', footer |
+| text-body | 17px / 1.6 on phone reading text, 16px for notes | 16px / 1.6 | 16px / 1.6 | 16px / 1.6 | Home text, the waitlist 'Email address' label, warnings, failure messages, 'Last updated', footer |
 | text-small | 16px | 16px | 16px | 16px | Pinyin on the Home phrase cards, copyright, 'ALMOST THERE', 'Last updated', the blog byline and post dates (kept below the 18px body so they read as notes, founder check, 4 December 2026). The smallest size on the site (founder decision, 28 November 2026) |
 | text-chinese | 32px | 36px | 40px | 40px | Phrase cards. Inside sentences, match the sentence |
 

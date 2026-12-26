@@ -201,7 +201,7 @@
         .monkey { width: 112px; height: 112px; padding: 8px; }
         .uc-heading { font-size: 40px; }
         .uc-desc { font-size: 18px; }
-        .uc-back a { font-size: 16px; }
+        .uc-back a { font-size: 17px; }
         .footer-wave { height: 40px; }
         .squiggle { width: 96px; height: 12px; }
       }
@@ -332,6 +332,10 @@
       .logo-link:active .logo-doodle { opacity: 1; clip-path: inset(-50% 0 -50% 0); transition-duration: 0.15s; }
       .legal a.profile-social { transition: transform 0.15s, opacity 0.15s; }
       .legal a.profile-social:active { transform: translateY(2px); opacity: 0.8; }
+        /* Phone reading text at 17px, Apple's reading size (founder decision, 26 December 2026). Notes and phrase-card pinyin and English stay 16px */
+      @media (max-width: 768px) {
+        main :is(p, li, summary, label):not(.char-mean, .updated, .post-theme, .word-count, .form-note, .profile-role, .uc-pct, .privacy, .nf-more) { font-size: 17px; }
+      }
         /* Apple-style polish (26 December 2026): back-link arrows sized to their words, dates never split */
       .uc-back a span[aria-hidden], .top-back a span[aria-hidden], .article-top a span[aria-hidden] { display: inline-block; font-size: 1.25em; line-height: 1; vertical-align: -0.08em; margin-right: 4px; }
       .legal .byline time, .post-date, .post-date time { white-space: nowrap; }
