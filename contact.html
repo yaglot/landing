@@ -592,9 +592,9 @@
         // Show a warning under each box that's missing or wrong, and don't send
         var problems = {
           // Over 50 characters, spaces included, is almost always a slip (founder decision, 26 December 2026)
-          name: !name ? 'Enter your name.' : name.length > 50 ? 'This name looks too long. Check it\'s correct.' : '',
+          name: !name ? 'Enter your name.' : name.length > 50 ? 'This name looks too long. Check if it\'s correct.' : '',
           email: !email ? 'Enter your email address.'
-            : email.length > 50 ? 'This email address looks too long. Check it\'s correct.'
+            : email.length > 50 ? 'This email address looks too long. Check if it\'s correct.'
             : !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ? 'Enter a valid email address.' : '',
           message: !message ? 'Write your message.' : countWords(message) > MAX_WORDS ? LIMIT_WARNING : ''
         };
