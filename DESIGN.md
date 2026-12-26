@@ -387,7 +387,7 @@ Founder decision. On computers and sideways tablets (1024px and wider), the list
 - Under construction: the picture comes before the back link, so the back link is last.
 - Terms show 'Version 26.11, last updated 18 November 2026', the same pattern as the Privacy notice.
 - Profile 'Find him on' icons are grey (grayscale), like the footer icons, so no bright brand colours stand out.
-- Blog: with fewer than three posts on a computer, the cards keep their one-third width and sit in the centre.
+- Blog: cards start on the left even with fewer than three posts; the row fills as posts are added (founder decision, 26 December 2026, replacing centring tried the same day).
 
 ## Home and FAQ wording (founder decisions, 25 December 2026)
 
