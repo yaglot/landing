@@ -408,7 +408,7 @@ Home 'Understanding first' card: 'We show you how the language differs from your
 
 ## Name and email length (founder decision, 26 December 2026)
 
-A name or email address over 50 characters, spaces included, is almost always a slip, so the form doesn't send and shows a warning under the box: 'This name looks too long. Check it's correct.' or 'This email address looks too long. Check it's correct.' This applies to the contact form's name and email and every waitlist email box. The boxes don't stop typing at 50, so people see the warning rather than a silently cut address. The contact message limit is 250 words (words, not characters, so spaces don't count). The Sheet script's own cut at 200 characters is a back-up and needs no change.
+A name or email address over 50 characters, spaces included, is almost always a slip, so the form doesn't send and shows a warning under the box: 'This name looks too long. Check if it's correct.' or 'This email address looks too long. Check if it's correct.' This applies to the contact form's name and email and every waitlist email box. The boxes don't stop typing at 50, so people see the warning rather than a silently cut address. The contact message limit is 250 words (words, not characters, so spaces don't count). The Sheet script's own cut at 200 characters is a back-up and needs no change. (Wording changed from 'Check it's correct.' on 26 December 2026, founder decision.)
 
 ## Whole-site review 3 (26 December 2026)
 
