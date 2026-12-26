@@ -125,7 +125,7 @@ Phone reading text is 17px, Apple's reading size (founder decision, 26 December 
 | text-display | 40px / 1.15 (36px below 360px) | 48px / 1.15 | 60px / 1.15 | 60px / 1.15 | One per page (h1). Exception (founder decisions, 28 and 30 November 2026): on phone the profile name 'Chiawei Wang PhD' scales with the screen (28.8px at 320, 32.4px at 360, 35.1px at 390, at most 40px) so it stays on one line, and 'PhD' is always 0.76 of the name |
 | text-headline | 32px / 1.15 | 40px / 1.15 | 48px / 1.15 | 48px / 1.15 | Home section headings |
 | text-postcard | 32px / 1.2 | 40px / 1.2 | 40px / 1.2 | 40px / 1.2 | Waitlist heading |
-| text-title | 24px / 1.25 | 24px / 1.25 | 24px / 1.25 | 24px / 1.25 | Inner page headings, card titles, Mission beliefs (balanced so no short last line). On pages with cards (Mission, For organisations), section headings above cards are 32px / 1.15 with 48px above, so they stand out from the 24px card titles (founder decision, 28 November 2026) |
+| text-title | 24px / 1.25 | 24px / 1.25 | 24px / 1.25 | 24px / 1.25 | Inner page headings, card titles, Mission beliefs (balanced so no short last line). On pages with cards (Mission), section headings above cards are 32px / 1.15 with 48px above, so they stand out from the 24px card titles (founder decision, 28 November 2026) |
 | text-subtitle | 20px / 1.6 | 26px / 1.6 | 26px / 1.6 | 26px / 1.6 | Hero subtitle only |
 | text-standfirst | 22px / 1.4 serif | 24px / 1.4 serif | 24px / 1.4 serif | 24px / 1.4 serif | The opening line of a blog article only (founder decision, 30 November 2026) |
 | text-lead | 18px / 1.6 | 20px / 1.6 | 20px / 1.6 | 20px / 1.6 | Map section, construction page |
@@ -375,9 +375,9 @@ From an Apple-style design review (founder request), keeping every brand decisio
 
 ## Home-width cards on inner pages (26 December 2026)
 
-Blog articles keep the 720px reading width for the picture and the points: the wide picture and cards were tried on the article and the founder rejected them the same day.
+For organisations keeps 'Who it's for' as a plain list in the 720px column, like before (founder decision, 26 December 2026: the wide cards were tried there and rejected). Blog articles keep the 720px reading width for the picture and the points: the wide picture and cards were tried on the article and the founder rejected them the same day.
 
-Founder decision. On computers and sideways tablets (1024px and wider), the lists of points with icons on Our mission ('What we believe') and For organisations ('Who it's for') run to the home width: 1152px, or the screen less 24px each side, so they line up with the header, postcard and footer (corrected from 1100px after the whole-site review). The points become home-style cards in three columns (surface, 2px ink border, wobbly corners, chunky shadow, slight tilt, 76px icon blob). The heading above the cards starts at the cards' left edge. Paragraphs stay in the 720px column, so lines stay at about 78 characters. Phones and upright tablets keep the stacked list.
+Founder decision. On computers and sideways tablets (1024px and wider), the list of points with icons on Our mission ('What we believe') runs to the home width: 1152px, or the screen less 24px each side, so they line up with the header, postcard and footer (corrected from 1100px after the whole-site review). The points become home-style cards in three columns (surface, 2px ink border, wobbly corners, chunky shadow, slight tilt, 76px icon blob). The heading above the cards starts at the cards' left edge. Paragraphs stay in the 720px column, so lines stay at about 78 characters. Phones and upright tablets keep the stacked list.
 
 ## Whole-site review fixes (26 December 2026)
 
