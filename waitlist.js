@@ -96,7 +96,7 @@
           language: navigator.language || '',
           region: (Intl.DateTimeFormat().resolvedOptions().timeZone) || '',
           page: location.pathname,
-          consent: 'privacy-26.11'
+          consent: 'privacy-26.12'
         });
 
         // POST to Google Apps Script. Only an answer saying the email was saved counts as success;
