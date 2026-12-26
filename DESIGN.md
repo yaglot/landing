@@ -71,7 +71,7 @@ Every page uses four layouts (phone, tablet upright, tablet sideways and compute
 | Smallest width | 320px | | | | No sideways scrolling |
 | width-page | Full width | Full width | 1200px | 1200px | Centred, includes side margins |
 | width-reading | Full width | Full width | 720px | 720px | Inner page column. One centred column: text, headings and cards share both edges (founder decision after a team check, 28 November 2026; a 960px column was tried the same day and looked shifted left) |
-| width-paragraph | Full width (40em cap) | 40em (720px) | 40em (720px), fills the column | 40em (720px), fills the column | Paragraphs fill the column, about 78 characters a line (founder decision, 28 November 2026). The home page consent line keeps 34em |
+| width-paragraph | Full width | Full width, fills the column | Fills the column (720px) | Fills the column (720px) | Paragraphs and lists always fill the column, so text, headings and cards share both edges on every screen: about 78 characters a line on computers and about 80 on tablets, within the WCAG 80-character limit (founder decisions, 28 November and 26 December 2026). The home page consent line keeps 34em |
 | margin-side | 16px | 24px | 24px | 24px | Every page, every section |
 
 An iPad held upright (820px) is tablet upright. A touch screen 1024px and wider, such as an iPad held sideways, is tablet sideways: the computer layout with tablet tap sizes and two-column feature cards. An iPad mini held upright (744px) gets the phone layout.

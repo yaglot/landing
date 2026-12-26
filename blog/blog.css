@@ -194,7 +194,6 @@
       .uc-back a { display: inline-block; padding: 10px 0; }
       .legal .uc-back { margin-top: 30px; }
       .contact-form input, .contact-form select { height: 52px; }
-      .legal p, .legal li { max-width: 66ch; }
       .legal .faq p, .legal .values li, .contact-form p { max-width: none; }
       .legal .updated, .legal .lead-in { margin: 20px 0 40px; }
       .legal .lead-in:has(+ p) { margin-bottom: 12px; }
@@ -373,10 +372,9 @@
       .legal .more-posts .btn { color: var(--accent-on); }
       @media (hover: hover) { .legal .more-posts .btn:hover { text-decoration: none; } }
       /* An article's opening line: a short serif stand-first, larger than the body */
-      .legal .article-lead { font-family: var(--font-display); font-weight: 500; font-size: 22px; line-height: 1.4; color: var(--fg); margin: 0 0 20px; text-wrap: pretty; max-width: 720px; }
+      .legal .article-lead { font-family: var(--font-display); font-weight: 500; font-size: 22px; line-height: 1.4; color: var(--fg); margin: 0 0 20px; text-wrap: pretty; }
       @media (min-width: 769px) { .legal .article-lead { font-size: 24px; } }
-      /* Paragraphs fill the 720px reading column (40em), the same rule as every other page, so right edges line up */
-      .legal p, .legal li { max-width: 40em; }
+      .legal p, .legal li { max-width: none; } /* text fills the column on every screen, so right edges line up (26 December 2026) */
       /* Section headings above a list of points are bigger than the point titles, as on Our mission (founder decision, 28 November 2026) */
       article.legal .legal-inner > h2 { font-size: 32px; line-height: 1.15; margin: 48px 0 12px; }
       /* A list of points in an article: the mission page's icon and words, as on 'What makes Yaglot different' */
