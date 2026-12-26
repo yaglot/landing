@@ -124,7 +124,7 @@
         }
       }
 
-      /* Privacy notice */
+      /* Privacy Notice */
       .legal { background: var(--sky); padding: 64px 24px 88px; }
       .legal-inner { max-width: 720px; margin: 0 auto; }
       .legal h1 { font-size: 60px; line-height: 1.15; margin-bottom: 8px; }
@@ -431,7 +431,7 @@
             <label for="cf-website">Leave this empty</label>
             <input id="cf-website" name="website" type="text" tabindex="-1" autocomplete="off">
           </div>
-          <p class="form-note">We'll only use your details to reply to you. Read our <a href="privacy">privacy notice</a>.</p>
+          <p class="form-note">We'll only use your details to reply to you. Read our <a href="privacy">Privacy Notice</a>.</p>
           <button class="btn btn-primary btn-olive" type="submit">Send message</button>
           <p class="visually-hidden" id="cf-status" role="status"></p>
           <p class="form-fail" id="cf-fail" role="alert" hidden></p>
@@ -469,7 +469,7 @@
           <ul>
             <li><a href="contact">Contact us</a></li>
             <li><a href="faqs">FAQs</a></li>
-            <li><a href="privacy">Privacy notice</a></li>
+            <li><a href="privacy">Privacy Notice</a></li>
             <li><a href="terms">Terms and conditions</a></li>
           </ul>
         </div>
@@ -594,10 +594,10 @@
           email: email,
           topic: f['topic'].value,
           message: message,
-          consent: 'privacy-26.9'
+          consent: 'privacy-26.10'
         });
-        // With 'no-cors' the answer cannot be read, so only a network failure
-        // or no answer within 15 seconds of sending counts as a failed send
+        // The sheet's script answers, and only an answer saying the message was saved counts as sent.
+        // A network failure, any other answer or no answer within 15 seconds counts as a failed send
         var controller = window.AbortController ? new AbortController() : null;
         var timer;
         var send = new Promise(function (resolve) { setTimeout(resolve, wait); }).then(function () {
@@ -605,10 +605,11 @@
           return Promise.race([
             fetch('https://script.google.com/macros/s/AKfycbxpdgMwzmGheJ5_FYKvUatwxpVBFXUQw73wv3AthCnG-nVErawYSsOxXh8_ges5jt53fw/exec', {
               method: 'POST',
-              mode: 'no-cors',
               headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
               body: details.toString(),
               signal: controller ? controller.signal : undefined
+            }).then(function (res) { return res.json(); }).then(function (reply) {
+              if (!reply || !(reply.ok === true || reply.result === 'success')) throw new Error('not saved');
             }),
             new Promise(function (resolve, reject) {
               timer = setTimeout(function () {
