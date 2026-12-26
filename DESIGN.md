@@ -425,7 +425,7 @@ Home 'Understanding first' card: 'We show you how the language differs from your
 
 ## Never say 'for English speakers' (founder decision, 26 December 2026)
 
-Say 'Our first course teaches Mandarin' or 'starting with Mandarin', never 'for English speakers' or 'to English speakers', which sounds exclusive. Explaining how Mandarin differs from English is still fine.
+Say 'Our first course teaches Mandarin' or 'starting with Mandarin', never 'for English speakers' or 'to English speakers', which sounds exclusive. Say how a language 'differs from yours' (or 'from their own'), never 'differs from English' (founder decision, 26 December 2026).
 
 ## Sign-up source and fresh scripts (26 December 2026)
 
