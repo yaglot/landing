@@ -91,15 +91,25 @@
           return parts.length > 1 ? parts[parts.length - 2] : host;
         }
 
-                // Details sent with each sign-up (no personal data beyond the email)
+        // The page the visitor was reading on this site just before (for example /mission), so the
+        // sheet shows which page led to the sign-up: '/ from /mission'. Nothing is stored on the device
+        function fromPage() {
+          try {
+            if (!document.referrer) return '';
+            var r = new URL(document.referrer);
+            return (r.hostname === location.hostname && r.pathname !== location.pathname) ? ' from ' + r.pathname : '';
+          } catch (e) { return ''; }
+        }
+
+        // Details sent with each sign-up (no personal data beyond the email)
         var details = new URLSearchParams({
           email: email,
           device: deviceType(),
           referrer: referrerName(),
           language: navigator.language || '',
           region: (Intl.DateTimeFormat().resolvedOptions().timeZone) || '',
-          page: location.pathname,
-          consent: 'privacy-26.13'
+          page: location.pathname + fromPage(),
+          consent: 'privacy-26.14'
         });
 
         // POST to Google Apps Script. Only an answer saying the email was saved counts as success;
