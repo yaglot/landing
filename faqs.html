@@ -11,6 +11,9 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yaglot.com/faqs">
   <meta property="og:image" content="https://yaglot.com/images/social-preview-v5.jpg">
+  <meta property="og:image:alt" content="Yaglot, language learning that makes sense. Two young travellers walk past a temple, mountains, a fast train and a tall tower.">
+  <meta property="og:site_name" content="Yaglot">
+  <meta property="og:locale" content="en_GB">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -18,6 +21,7 @@
   <meta name="twitter:title" content="FAQs | Yaglot">
   <meta name="twitter:description" content="Answers to common questions about Yaglot, our waitlist and our first Mandarin course.">
   <meta name="twitter:image" content="https://yaglot.com/images/social-preview-v5.jpg">
+  <meta name="twitter:image:alt" content="Yaglot, language learning that makes sense. Two young travellers walk past a temple, mountains, a fast train and a tall tower.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="icon" type="image/png" href="/favicon-96x96.png?v=2" sizes="96x96">
@@ -343,6 +347,11 @@
       /* Whole-site review (26 December 2026): no single words left alone on a last line */
       main p, main li { text-wrap: pretty; }
       .uc-desc { text-wrap: balance; }
+      /* Whole-site review 2 (26 December 2026): short lists inside an answer */
+      .legal .faq p:has(+ ul) { padding-bottom: 8px; }
+      .legal .faq ul { margin: 0; padding: 0 22px 12px 46px; max-width: none; }
+      .legal .faq ul li { margin: 0 0 6px; }
+      @media (max-width: 768px) { .legal .faq ul { padding: 0 18px 10px 40px; } }
 </style>
 </head>
 <body ontouchstart="">
@@ -376,7 +385,7 @@
           <h2>About Yaglot</h2>
           <details class="faq">
             <summary>What does Yaglot mean?</summary>
-            <p><strong class="word-part">Ya</strong> means you and <strong class="word-part">glot</strong> comes from the Greek word for tongue, which also means language. Put together, it's about you speaking many languages.</p>
+            <p><strong class="word-part">Ya</strong> means you, and <strong class="word-part">glot</strong> comes from the Greek word for tongue, which also means language. Put together, it's about you speaking many languages.</p>
           </details>
           <details class="faq">
             <summary>What is Yaglot?</summary>
@@ -388,11 +397,17 @@
           </details>
           <details class="faq">
             <summary>How is Yaglot different from Duolingo and others?</summary>
-            <p>Duolingo and others turn daily practice into a fun game. Yaglot puts understanding first. You'll see how the language works and how it differs from English, so things click and are easier to remember. With Mandarin, you'll discover how native speakers really use it and why words go where they do. You'll learn what you'll actually say, at your own pace, and enjoy every step. It's backed by science, and it's fun.</p>
+            <p>Duolingo and others turn daily practice into a fun game. Yaglot puts understanding first. With Yaglot:</p>
+            <ul>
+              <li>You see how the language works and how it differs from English, so things click and are easier to remember.</li>
+              <li>With Mandarin, you discover how native speakers really use it and why words go where they do.</li>
+              <li>You learn what you'll actually say, at your own pace.</li>
+            </ul>
+            <p>It's backed by science, and it's fun.</p>
           </details>
           <details class="faq">
             <summary>Who is behind Yaglot?</summary>
-            <p>Yaglot is made by Yaglot Ltd, a company registered in England and Wales. It was founded by <a href="/team/chiawei-wang">Dr Chiawei Wang</a>, a Language and Behavioural Scientist with a PhD in Linguistics, and is built by a team of experts in cognitive science, design and technology whose research on how we learn and use language shapes every step of the way.</p>
+            <p>Yaglot is made by Yaglot Ltd, a company registered in England and Wales. It was founded by <a href="/team/chiawei-wang">Dr Chiawei Wang</a>, a Language and Behavioural Scientist with a PhD in Linguistics. A team of experts in cognitive science, design and technology builds it, and their research on how we learn and use language shapes every step.</p>
           </details>
         </section>
         <section class="faq-group">
@@ -406,12 +421,20 @@
             <p>No. Yaglot is designed to be open to everyone. Complex ideas are broken down into simple, clear explanations, so you can start with confidence.</p>
           </details>
           <details class="faq">
+            <summary>I already know some Mandarin. Is Yaglot for me?</summary>
+            <p>Our first course starts from the beginning, so it suits new learners best. If you already know some Mandarin, it can still help you see why things work the way they do.</p>
+          </details>
+          <details class="faq">
             <summary>Should I choose Traditional or Simplified?</summary>
-            <p>Choose the characters used where you'll read Mandarin. Traditional characters are used in Taiwan, Hong Kong and Macau, and Simplified characters in mainland China, Singapore and Malaysia. Your choice doesn't change the Mandarin you speak, and our course comes in both.</p>
+            <p>Choose the characters used where you'll read Mandarin. Traditional characters are used in Taiwan, Hong Kong and Macau, and Simplified characters in mainland China, Singapore and Malaysia. Your choice changes how Mandarin is written, not how it sounds, and our course comes in both.</p>
           </details>
           <details class="faq">
             <summary>Will I learn to speak and understand?</summary>
             <p>Yes. Our course focuses on the Mandarin you need in daily life, so you learn to speak and understand everyday conversations, as well as read characters.</p>
+          </details>
+          <details class="faq">
+            <summary>Is Yaglot an app?</summary>
+            <p>Yaglot will work on your phone, tablet and computer.</p>
           </details>
           <details class="faq">
             <summary>What will Yaglot be like to use?</summary>

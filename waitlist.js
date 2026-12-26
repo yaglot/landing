@@ -2,6 +2,8 @@
 // The Apps Script address and consent version also live in contact.html and visit.js:
 // change all three together (see DESIGN.md).
 (function () {
+    // When the page opened: robots send within 3 seconds, people almost never do
+    const startedAt = Date.now();
     // Handle waitlist form submission
     const waitlistForm = document.getElementById('waitlist-form-main') || document.getElementById('waitlist-form-article');
     if (waitlistForm) {
@@ -70,7 +72,8 @@
           ];
           for (var i = 0; i < apps.length; i++) if (apps[i][0].test(ua)) return apps[i][1];
           if (!document.referrer) return 'direct';
-          var host = new URL(document.referrer).hostname.replace(/^(www|m|l|lm|mobile)\./, '');
+          var host;
+          try { host = new URL(document.referrer).hostname.replace(/^(www|m|l|lm|mobile)\./, ''); } catch (e) { return 'other'; }
           if (host === location.hostname.replace(/^www\./, '')) return 'direct';
           var sites = [
             [/(^|\.)linkedin\.com$|^lnkd\.in$/, 'linkedin'], [/(^|\.)instagram\.com$/, 'instagram'],
@@ -96,7 +99,7 @@
           language: navigator.language || '',
           region: (Intl.DateTimeFormat().resolvedOptions().timeZone) || '',
           page: location.pathname,
-          consent: 'privacy-26.12'
+          consent: 'privacy-26.13'
         });
 
         // POST to Google Apps Script. Only an answer saying the email was saved counts as success;
@@ -109,13 +112,21 @@
             reject(new Error('timeout'));
           }, 15000);
         });
-        const send = fetch('https://script.google.com/macros/s/AKfycbxpdgMwzmGheJ5_FYKvUatwxpVBFXUQw73wv3AthCnG-nVErawYSsOxXh8_ges5jt53fw/exec', {
+        // Robots fill the hidden box: send nothing and quietly show 'You're in!'
+        const trap = waitlistForm.querySelector('input[name="website"]');
+        const trapFilled = !!(trap && trap.value !== '');
+        // A person who is that quick (autofill) keeps seeing 'Sending…' until 3 seconds have passed, then it sends as normal
+        const wait = Math.max(0, 3000 - (Date.now() - startedAt));
+        const send = new Promise(function(resolve) { setTimeout(resolve, wait); }).then(function() {
+          if (trapFilled) return;
+          return fetch('https://script.google.com/macros/s/AKfycbxpdgMwzmGheJ5_FYKvUatwxpVBFXUQw73wv3AthCnG-nVErawYSsOxXh8_ges5jt53fw/exec', {
           method: 'POST',
           headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
           body: details.toString(),
           signal: controller ? controller.signal : undefined
-        }).then(function(res) { return res.json(); }).then(function(reply) {
-          if (!reply || !(reply.ok === true || reply.result === 'success')) throw new Error('not saved');
+          }).then(function(res) { return res.json(); }).then(function(reply) {
+            if (!reply || !(reply.ok === true || reply.result === 'success')) throw new Error('not saved');
+          });
         });
         // Show the result after about one second at the earliest, so 'Sending…' does not flash
         const atLeastOneSecond = new Promise(function(resolve) { setTimeout(resolve, 1000); });
@@ -141,7 +152,7 @@
           btn.removeAttribute('aria-disabled');
           btn.textContent = 'Join the waitlist';
           btn.style.minWidth = '';
-          failBox.innerHTML = 'Something went wrong. Try again or email us at&nbsp;<a href="mailto:hello@yaglot.com">hello@yaglot.com</a>.';
+          failBox.innerHTML = (navigator.onLine === false ? 'You seem to be offline. Check your connection and try again.' : 'Something went wrong. Try again or email us at&nbsp;<a href="mailto:hello@yaglot.com">hello@yaglot.com</a>.');
           failBox.hidden = false;
           // Bring the message into view if it is below the screen, without sliding under reduced motion
           const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
