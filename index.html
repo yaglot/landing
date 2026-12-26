@@ -4,21 +4,24 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Learn Mandarin | Yaglot</title>
-  <meta name="description" content="We show you what's different, starting with Mandarin. Join the waitlist.">
+  <meta name="description" content="Yaglot is a new way to learn Mandarin. We show you what's different, so tones and characters make sense. Join the waitlist.">
   <link rel="canonical" href="https://yaglot.com/">
   <meta property="og:site_name" content="Yaglot">
   <meta property="og:title" content="Yaglot: language learning that makes sense">
-  <meta property="og:description" content="We show you what's different, starting with Mandarin. Join the waitlist.">
+  <meta property="og:description" content="Yaglot is a new way to learn Mandarin. We show you what's different, so tones and characters make sense. Join the waitlist.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yaglot.com/">
   <meta property="og:image" content="https://yaglot.com/images/social-preview-v5.jpg">
+  <meta property="og:image:alt" content="Yaglot, language learning that makes sense. Two young travellers walk past a temple, mountains, a fast train and a tall tower.">
+  <meta property="og:locale" content="en_GB">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Yaglot: language learning that makes sense">
-  <meta name="twitter:description" content="We show you what's different, starting with Mandarin. Join the waitlist.">
+  <meta name="twitter:description" content="Yaglot is a new way to learn Mandarin. We show you what's different, so tones and characters make sense. Join the waitlist.">
   <meta name="twitter:image" content="https://yaglot.com/images/social-preview-v5.jpg">
+  <meta name="twitter:image:alt" content="Yaglot, language learning that makes sense. Two young travellers walk past a temple, mountains, a fast train and a tall tower.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="icon" type="image/png" href="/favicon-96x96.png?v=2" sizes="96x96">
@@ -383,7 +386,7 @@
       .waitlist-inline #waitlist-error { margin: 0; padding-left: 18px; }
       .btn-notify { width: 100%; height: 48px; }
       @media (min-width: 769px) { .waitlist-inline input, .btn-notify { height: 52px; } }
-      @media (min-width: 1024px) {
+      @media (min-width: 1180px) { /* box above the button up to 1179px, so long addresses fit (26 December 2026) */
         .waitlist-inline { flex-direction: row; flex-wrap: wrap; }
         .waitlist-inline #waitlist-error { order: 3; flex-basis: 100%; }
         .waitlist-inline input { flex: 1; width: auto; }
@@ -425,8 +428,9 @@
       /* Whole-site review (26 December 2026): no single words left alone on a last line */
       main p, main li { text-wrap: pretty; }
       .uc-desc { text-wrap: balance; }
+      .waitlist-form .trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; } /* spam trap, hidden from people (26 December 2026) */
 </style>
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Yaglot","url":"https://yaglot.com/"}</script>
+  <script type="application/ld+json">[{"@context":"https://schema.org","@type":"WebSite","name":"Yaglot","url":"https://yaglot.com/"},{"@context":"https://schema.org","@type":"Organization","name":"Yaglot","legalName":"Yaglot Ltd","url":"https://yaglot.com/","logo":"https://yaglot.com/images/brand/yaglot_name_with_symbol.png","sameAs":["https://www.instagram.com/yaglotlabs","https://www.linkedin.com/company/yaglot","https://www.facebook.com/yaglotlabs","https://www.threads.com/@yaglotlabs","https://www.tiktok.com/@yaglot","https://www.youtube.com/@yaglot","https://x.com/yaglotlabs"]}]</script>
 </head>
 <body ontouchstart="">
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -560,6 +564,7 @@
               <p class="form-error" id="waitlist-error" hidden></p>
               <button type="submit" class="btn-notify">Join the waitlist</button>
             </div>
+            <div class="trap" aria-hidden="true"><label for="waitlist-website">Leave this empty</label><input id="waitlist-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
           </form>
           <p class="visually-hidden" id="waitlist-status" role="status"></p>
           <p class="form-error" id="waitlist-fail" role="alert" hidden></p>

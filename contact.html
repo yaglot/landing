@@ -4,20 +4,24 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Contact us | Yaglot</title>
-  <meta name="description" content="Questions, feedback or ideas? Send us a message and we'll reply within 3 working days.">
+  <meta name="description" content="Questions, feedback or ideas? Send us a message and we aim to reply within 3 working days.">
   <link rel="canonical" href="https://yaglot.com/contact">
   <meta property="og:title" content="Contact us | Yaglot">
-  <meta property="og:description" content="Questions, feedback or ideas? Send us a message and we'll reply within 3 working days.">
+  <meta property="og:description" content="Questions, feedback or ideas? Send us a message and we aim to reply within 3 working days.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yaglot.com/contact">
   <meta property="og:image" content="https://yaglot.com/images/social-preview-v5.jpg">
+  <meta property="og:image:alt" content="Yaglot, language learning that makes sense. Two young travellers walk past a temple, mountains, a fast train and a tall tower.">
+  <meta property="og:site_name" content="Yaglot">
+  <meta property="og:locale" content="en_GB">
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Contact us | Yaglot">
-  <meta name="twitter:description" content="Questions, feedback or ideas? Send us a message and we'll reply within 3 working days.">
+  <meta name="twitter:description" content="Questions, feedback or ideas? Send us a message and we aim to reply within 3 working days.">
   <meta name="twitter:image" content="https://yaglot.com/images/social-preview-v5.jpg">
+  <meta name="twitter:image:alt" content="Yaglot, language learning that makes sense. Two young travellers walk past a temple, mountains, a fast train and a tall tower.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="icon" type="image/png" href="/favicon-96x96.png?v=2" sizes="96x96">
@@ -606,7 +610,7 @@
           email: email,
           topic: f['topic'].value,
           message: message,
-          consent: 'privacy-26.12'
+          consent: 'privacy-26.13'
         });
         // The sheet's script answers, and only an answer saying the message was saved counts as sent.
         // A network failure, any other answer or no answer within 15 seconds counts as a failed send
@@ -647,7 +651,7 @@
             btn.removeAttribute('aria-disabled');
             btn.textContent = 'Send message';
             btn.style.minWidth = '';
-            failBox.innerHTML = 'Something went wrong. Try again or email us at&nbsp;<a href="mailto:hello@yaglot.com">hello@yaglot.com</a>.';
+            failBox.innerHTML = (navigator.onLine === false ? 'You seem to be offline. Check your connection and try again.' : 'Something went wrong. Try again or email us at&nbsp;<a href="mailto:hello@yaglot.com">hello@yaglot.com</a>.');
             failBox.hidden = false;
             // On phones the message can sit below the screen: bring it into view, without sliding under reduced motion
             var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

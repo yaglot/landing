@@ -7,9 +7,12 @@
   <meta name="robots" content="noindex">
   <script>
     // Near-miss addresses go straight to the right page: /privacy/ and /privacy-notice to /privacy, /organisation to /organisations, and so on.
-    // Anything else stays here and shows 'Page not found'. /blog is left alone until the blog is live.
+    // An address with a slash at the end, such as /mission/ or /blog/meet-yaglot/, goes to the same address without it.
+    // Anything else stays here and shows 'Page not found'.
     (function () {
-      var p = location.pathname.toLowerCase(), map = [['/construction', '/construction'], ['/privacy', '/privacy'], ['/terms', '/terms'], ['/contact', '/contact'], ['/faq', '/faqs'], ['/mission', '/mission'], ['/team', '/team/'], ['/careers', '/careers'], ['/organisation', '/organisations']];
+      var path = location.pathname;
+      if (path.length > 1 && /\/$/.test(path) && path !== '/team/' && path !== '/blog/') { location.replace(path.replace(/\/+$/, '') + location.search + location.hash); return; }
+      var p = path.toLowerCase(), map = [['/construction', '/construction'], ['/privacy', '/privacy'], ['/terms', '/terms'], ['/contact', '/contact'], ['/faq', '/faqs'], ['/mission', '/mission'], ['/team', '/team/'], ['/careers', '/careers'], ['/organisation', '/organisations']];
       for (var i = 0; i < map.length; i++) {
         if (p.indexOf(map[i][0]) === 0 && location.pathname !== map[i][1]) { location.replace(map[i][1]); return; }
       }

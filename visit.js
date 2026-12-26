@@ -39,7 +39,8 @@
           ];
           for (var i = 0; i < apps.length; i++) if (apps[i][0].test(ua)) return apps[i][1];
           if (!document.referrer) return 'direct';
-          var host = new URL(document.referrer).hostname.replace(/^(www|m|l|lm|mobile)\./, '');
+          var host;
+          try { host = new URL(document.referrer).hostname.replace(/^(www|m|l|lm|mobile)\./, ''); } catch (e) { return 'other'; }
           if (host === location.hostname.replace(/^www\./, '')) return 'direct';
           var sites = [
             [/(^|\.)linkedin\.com$|^lnkd\.in$/, 'linkedin'], [/(^|\.)instagram\.com$/, 'instagram'],
