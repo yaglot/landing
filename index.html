@@ -126,7 +126,7 @@
       /* Features */
       .features-sec { background: var(--sand); padding: 24px 0 64px; }
       .features-sec h2 { text-align: center; }
-      .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px 36px; margin-top: 64px; align-items: start; }
+      .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px 36px; margin-top: 64px; align-items: stretch; }
       .feature-card { background: var(--surface); border: 2px solid var(--ink); border-radius: var(--wobble-lg); padding: 32px 28px; box-shadow: var(--chunky), 0 0 0 0 transparent; transition: transform 0.25s, box-shadow 0.25s; }
       .feature-card:nth-child(3n+1) { rotate: -0.5deg; }
       .feature-card:nth-child(3n+2) { rotate: 0.4deg; }
@@ -273,7 +273,7 @@
         footer ul li { margin-bottom: 0; }
         footer ul li a { display: inline-block; padding: 9px 0; min-height: 44px; }
         footer h4 { margin-bottom: 7px; }
-        footer .footer-social a { padding: 10px; margin: -10px; }
+        footer .footer-social a { padding: 10px; margin: 0; } footer .social-row { gap: 0; } footer .footer-social { gap: 0; margin-left: -10px; }
         .contact-form input, .contact-form select { height: 48px; }
         .postcard h2 { padding-right: 40px; }
         .legal-inner { max-width: 736px; }
@@ -346,14 +346,14 @@
         footer ul li { margin-bottom: 0; }
         footer ul li a { display: inline-block; padding: 9px 0; min-height: 44px; }
         footer h2 { margin-bottom: 7px; }
-        footer .footer-social a { padding: 10px; margin: -10px; }
+        footer .footer-social a { padding: 10px; margin: 0; } footer .social-row { gap: 0; } footer .footer-social { gap: 0; margin-left: -10px; }
       }
       footer a:focus-visible { outline-color: var(--accent-on); }
 
       /* Home */
       .focus .lead { max-width: 34em; }
       @media (max-width: 1023px) {
-        .focus-text { width: 100%; max-width: 680px; margin: 0 auto; text-align: left; }
+        .focus-text { width: 100%; max-width: none; margin: 0 auto; text-align: left; }
         .focus h2 { text-align: left; }
         .focus .squiggle { margin-left: 0; margin-right: auto; }
         .focus .lead { text-align: left; }
@@ -414,7 +414,10 @@
       .logo-link:active .logo-doodle { opacity: 1; clip-path: inset(-50% 0 -50% 0); transition-duration: 0.15s; }
       .legal a.profile-social { transition: transform 0.15s, opacity 0.15s; }
       .legal a.profile-social:active { transform: translateY(2px); opacity: 0.8; }
-  </style>
+        /* Apple-style polish (26 December 2026): back-link arrows sized to their words, dates never split */
+      .uc-back a span[aria-hidden], .top-back a span[aria-hidden], .article-top a span[aria-hidden] { display: inline-block; font-size: 1.25em; line-height: 1; vertical-align: -0.08em; margin-right: 4px; }
+      .legal .byline time, .post-date, .post-date time { white-space: nowrap; }
+    </style>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Yaglot","url":"https://yaglot.com/"}</script>
 </head>
 <body ontouchstart="">

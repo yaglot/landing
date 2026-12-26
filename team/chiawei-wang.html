@@ -241,7 +241,7 @@
         footer ul li { margin-bottom: 0; }
         footer ul li a { display: inline-block; padding: 9px 0; min-height: 44px; }
         footer h4 { margin-bottom: 7px; }
-        footer .footer-social a { padding: 10px; margin: -10px; }
+        footer .footer-social a { padding: 10px; margin: 0; } footer .social-row { gap: 0; } footer .footer-social { gap: 0; margin-left: -10px; }
         .contact-form input, .contact-form select { height: 48px; }
         .postcard h2 { padding-right: 40px; }
         .legal-inner { max-width: 736px; }
@@ -303,7 +303,7 @@
         footer ul li { margin-bottom: 0; }
         footer ul li a { display: inline-block; padding: 9px 0; min-height: 44px; }
         footer h2 { margin-bottom: 7px; }
-        footer .footer-social a { padding: 10px; margin: -10px; }
+        footer .footer-social a { padding: 10px; margin: 0; } footer .social-row { gap: 0; } footer .footer-social { gap: 0; margin-left: -10px; }
       }
       footer a:focus-visible { outline-color: var(--accent-on); }
 
@@ -331,7 +331,7 @@
       @media (max-width: 768px) { .legal .profile-head h1 { font-size: clamp(28px, 9vw, 40px); } }
       .legal .profile-role { font-size: 18px; color: var(--muted); margin: 12px 0 0; } @media (max-width: 768px) { .legal .profile-role { font-size: 16px; } }
       .legal .profile-sec-h { font-size: 32px; line-height: 1.15; margin: 48px 0 16px; }
-      .legal .profile-facts { display: flex; flex-direction: column; gap: 24px; margin: 0 0 12px; }
+      .legal .profile-facts { display: flex; flex-direction: column; gap: 28px; margin: 40px 0 12px; }
       .legal .profile-fact p { margin: 0; }
       .legal .profile-fact h3.profile-fact-title { font-family: var(--font-display); font-weight: 500; font-size: 24px; line-height: 1.25; color: var(--fg); text-wrap: balance; margin: 0 0 6px; }
       .legal .profile-socials { display: flex; align-items: center; gap: 16px; margin: 0; }
@@ -350,7 +350,10 @@
       .logo-link:active .logo-doodle { opacity: 1; clip-path: inset(-50% 0 -50% 0); transition-duration: 0.15s; }
       .legal a.profile-social { transition: transform 0.15s, opacity 0.15s; }
       .legal a.profile-social:active { transform: translateY(2px); opacity: 0.8; }
-  </style>
+        /* Apple-style polish (26 December 2026): back-link arrows sized to their words, dates never split */
+      .uc-back a span[aria-hidden], .top-back a span[aria-hidden], .article-top a span[aria-hidden] { display: inline-block; font-size: 1.25em; line-height: 1; vertical-align: -0.08em; margin-right: 4px; }
+      .legal .byline time, .post-date, .post-date time { white-space: nowrap; }
+    </style>
 </head>
 <body ontouchstart="">
   <a class="skip-link" href="#main">Skip to main content</a>
