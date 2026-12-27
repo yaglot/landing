@@ -598,6 +598,10 @@
             : !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ? 'Enter a valid email address.' : '',
           message: !message ? 'Write your message.' : countWords(message) > MAX_WORDS ? LIMIT_WARNING : ''
         };
+        // Hide any earlier failure message first, so it never shows beside a new warning
+        var failBox = document.getElementById('cf-fail');
+        failBox.hidden = true;
+        failBox.textContent = '';
         var first = null;
         ['name', 'email', 'message'].forEach(function (k) {
           var box = document.getElementById('cf-' + k + '-error');
@@ -609,11 +613,8 @@
         // Moving focus to the first box with a problem reads its warning once (through aria-describedby).
         // The warnings have no role="alert", so nothing is read twice. If the cursor is already there, leave and come back
         if (first) { if (document.activeElement === first) first.blur(); first.focus(); return; }
-        // Show 'Sending…' on the button and tell screen readers, and hide any earlier failure message
+        // Show 'Sending…' on the button and tell screen readers
         var statusBox = document.getElementById('cf-status');
-        var failBox = document.getElementById('cf-fail');
-        failBox.hidden = true;
-        failBox.textContent = '';
         // Keep the button's width so it does not shrink while 'Sending…' shows
         btn.style.minWidth = btn.offsetWidth + 'px';
         btn.setAttribute('aria-disabled', 'true');
@@ -630,7 +631,7 @@
           email: email,
           topic: f['topic'].value,
           message: message,
-          consent: 'privacy-26.15'
+          consent: 'privacy-26.16'
         });
         // The sheet's script answers, and only an answer saying the message was saved counts as sent.
         // A network failure, any other answer or no answer within 15 seconds counts as a failed send

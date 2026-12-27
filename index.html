@@ -568,7 +568,19 @@
           </form>
           <p class="visually-hidden" id="waitlist-status" role="status"></p>
           <p class="form-error" id="waitlist-fail" role="alert" hidden></p>
-          <p class="privacy">By joining, you agree to receive emails from Yaglot about our launch and early access. You can unsubscribe at any time. Read our <a href="privacy">privacy notice</a>.</p>
+          <!-- If waitlist.js hasn't loaded (weak signal), keep the email, say so and fetch the script again -->
+          <script>
+            document.getElementById('waitlist-form-main').addEventListener('submit', function (e) {
+              if (this.dataset.ready) return;
+              e.preventDefault();
+              var box = document.getElementById('waitlist-fail');
+              box.innerHTML = navigator.onLine === false ? 'You seem to be offline. Check your connection and try again.' : 'Something went wrong. Try again or email us at&nbsp;<a href="mailto:hello@yaglot.com">hello@yaglot.com</a>.';
+              box.hidden = false;
+              var tag = document.querySelector('script[src*="waitlist.js"]');
+              if (tag) { var again = document.createElement('script'); again.src = tag.src; document.body.appendChild(again); }
+            });
+          </script>
+          <p class="privacy">By joining, you agree to receive emails from Yaglot about our launch, early access and launch offers. You can unsubscribe at any time. Read our <a href="privacy">privacy notice</a>.</p>
         </div>
       </div>
     </div>
@@ -655,7 +667,7 @@
     // Keep the copyright year current
     document.querySelectorAll('.copyright-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });
   </script>
-  <script src="/waitlist.js?v=2026-12-26d" defer></script>
+  <script src="/waitlist.js?v=2026-12-27" defer></script>
   <script src="/visit.js?v=2026-12-26b" defer></script>
   <script src="/weather.js?v=2026-12-26" defer></script>
 </body>
