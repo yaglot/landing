@@ -442,7 +442,7 @@ A name or email address over 50 characters, spaces included, is almost always a 
 ## Contact form filled in from a link (26 December 2026)
 
 - Topics: General question, Feedback or a problem, Account, Suggest a language, Organisations, Working with us, Something else. 'Account' is for app account requests (founder decision).
-- When the topic is Account, a hint under Email says 'Use the email address on your Yaglot account.' It never fills in the email.
+- When the topic is Account, a hint under Email says 'Use the email address on your Yaglot account.' in the same red bold style as the warning messages (founder decision, 27 December 2026); it steps aside while an email warning shows. It never fills in the email.
 - After reading them, the page removes topic and message from the address (history.replaceState), so they don't stay in browser history and a reload doesn't refill the form. Leading spaces are trimmed, trailing ones kept.
 - contact?topic=...&message=... picks the topic (any capitals) and fills the message box. Only these two are read; the message goes in as plain text, never HTML, cut to 1,000 characters, and the word counter updates. The app opens contact?topic=account&message=... for a date of birth change.
 
