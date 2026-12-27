@@ -6,7 +6,9 @@
     const startedAt = Date.now();
     // Handle waitlist form submission
     const waitlistForm = document.getElementById('waitlist-form-main') || document.getElementById('waitlist-form-article');
-    if (waitlistForm) {
+    // 'ready' tells the small script beside the form that this one has loaded, and stops it running twice
+    if (waitlistForm && !waitlistForm.dataset.ready) {
+      waitlistForm.dataset.ready = 'true';
       waitlistForm.querySelector('input[type="email"]').addEventListener('input', function () {
         this.removeAttribute('aria-invalid');
         document.getElementById('waitlist-error').hidden = true;
@@ -26,6 +28,10 @@
           : email.length > 50 ? 'This email address looks too long. Check if it\'s correct.'
           : !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email) ? 'Enter a valid email address.' : '';
         const errorBox = document.getElementById('waitlist-error');
+        // Hide any earlier failure message first, so it never shows beside a new warning
+        const failBox = document.getElementById('waitlist-fail');
+        failBox.hidden = true;
+        failBox.textContent = '';
         if (problem) {
           errorBox.textContent = problem;
           errorBox.hidden = false;
@@ -39,11 +45,8 @@
         errorBox.hidden = true;
         emailInput.removeAttribute('aria-invalid');
 
-        // Show 'Sending…' on the button and tell screen readers, and hide any earlier failure message
+        // Show 'Sending…' on the button and tell screen readers
         const statusBox = document.getElementById('waitlist-status');
-        const failBox = document.getElementById('waitlist-fail');
-        failBox.hidden = true;
-        failBox.textContent = '';
         // Keep the button's width so the email box does not jump while 'Sending…' shows
         btn.style.minWidth = btn.offsetWidth + 'px';
         btn.setAttribute('aria-disabled', 'true');
@@ -114,7 +117,7 @@
           language: navigator.language || '',
           region: (Intl.DateTimeFormat().resolvedOptions().timeZone) || '',
           page: location.pathname + fromPage(),
-          consent: 'privacy-26.15'
+          consent: 'privacy-26.16'
         });
 
         // POST to Google Apps Script. Only an answer saying the email was saved counts as success;
