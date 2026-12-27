@@ -458,7 +458,7 @@ Say 'Our first course teaches Mandarin' or 'starting with Mandarin', never 'for 
 
 ## Home and FAQ wording (founder decisions, 25 December 2026)
 
-- 'Can I get a refund?' sits last in Plans and prices (founder decision, 27 December 2026): full refund within 14 days of paying, then cancel at any time and keep learning until the plan ends; App Store and Google Play purchases are refunded by them. It must match the app's refund wording. Before launch, add refunds to the terms and have a lawyer check both.
+- 'Can I get a refund?' sits last in Plans and prices (founder decision, 27 December 2026): full refund within 14 days of paying, then cancel at any time and keep learning until the plan ends; App Store and Google Play purchases are refunded by them. 'contact us' opens the contact form with the topic Account chosen, which asks for the email address on their Yaglot account. It must match the app's refund wording. Before launch, add refunds to the terms and have a lawyer check both.
 - An answer with two paragraphs has 12px between them.
 - Hero subtitle: 'A new way to learn Mandarin. Coming soon!' with the star doodle.
 - Feature cards keep to about 20 words each, so they read quickly on a phone.
