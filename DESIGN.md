@@ -410,6 +410,11 @@ Home 'Understanding first' card: 'We show you how the language differs from your
 
 A name or email address over 50 characters, spaces included, is almost always a slip, so the form doesn't send and shows a warning under the box: 'This name looks too long. Check if it's correct.' or 'This email address looks too long. Check if it's correct.' This applies to the contact form's name and email and every waitlist email box. The boxes don't stop typing at 50, so people see the warning rather than a silently cut address. The contact message limit is 250 words (words, not characters, so spaces don't count). The Sheet script's own cut at 200 characters is a back-up and needs no change. (Wording changed from 'Check it's correct.' on 26 December 2026, founder decision.)
 
+## Highlighted words and 'characters' (27 December 2026)
+
+- In the Meet Yaglot article, 'lack of information' and 'things start to click' are bold soft navy (#34497a, class `word-part`, now in `blog.css` too), the same as the word parts on the FAQs page (founder decision).
+- Everywhere we name both scripts, we say 'in both Traditional and Simplified characters', not 'Chinese' (founder decision): Home, Our mission, the article and twice in the FAQs.
+
 ## Button sizes (27 December 2026)
 
 - Buttons on the page match the app: 52px tall, at least 220px wide, 32px beside the words, 19px bold (founder decision). One rule at the end of each page's styles sets it (blog pages: `blog.css`), and boxes in forms are 52px tall on phone too.
