@@ -319,6 +319,9 @@
       /* Whole-site review (26 December 2026): no single words left alone on a last line */
       main p, main li { text-wrap: pretty; }
       .uc-desc { text-wrap: balance; }
+      /* Page buttons are the same size as the app's: 52px tall, at least 220px wide, 32px beside the words. The header button keeps its own size */
+      main .btn, main .btn-notify, main .contact-form .btn { height: 52px; min-width: 220px; padding: 0 32px; }
+      main .waitlist-inline input, main .contact-form input, main .contact-form select { height: 52px; }
 </style>
 </head>
 <body ontouchstart="">
@@ -371,8 +374,8 @@
       <svg class="squiggle" viewBox="0 0 120 14" fill="none" aria-hidden="true"><path d="M2 9 q 9 -8 18 0 t 18 0 t 18 0 t 18 0 t 18 0 t 18 0" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path></svg>
       <p class="uc-desc">This page has moved or doesn't exist. Let's get you back on track.</p>
 
-      <p class="nf-cta"><a class="btn btn-primary btn-olive" href="/">Go to the home page</a></p>
-      <p class="nf-more">Or try our <a href="/faqs">FAQs</a> or <a href="/contact">contact us</a>.</p>
+      <p class="nf-cta"><a class="btn btn-primary btn-olive" href="/contact">Contact us</a></p>
+      <p class="nf-more">Or go to the <a href="/">home page</a> or read our <a href="/faqs">FAQs</a>.</p>
 
       <picture><source srcset="/images/illustrations/kenting-beach-sketch.webp" type="image/webp"><img class="uc-art" src="/images/illustrations/kenting-beach-sketch.jpg" width="1600" height="600" alt="" aria-hidden="true"></picture>
     </div>

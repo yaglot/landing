@@ -382,6 +382,9 @@
       main p, main li { text-wrap: pretty; }
       .uc-desc { text-wrap: balance; }
       .field-hint { margin-top: 8px; font-size: 16px; line-height: 1.5; color: var(--muted); }
+      /* Page buttons are the same size as the app's: 52px tall, at least 220px wide, 32px beside the words. The header button keeps its own size */
+      main .btn, main .btn-notify, main .contact-form .btn { height: 52px; min-width: 220px; padding: 0 32px; }
+      main .waitlist-inline input, main .contact-form input, main .contact-form select { height: 52px; }
     </style>
 </head>
 <body ontouchstart="">
