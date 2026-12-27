@@ -71,8 +71,8 @@
       .stealth-dots .stealth-dot { width: 9px; height: 9px; margin: 0; background: #f6c453; animation: stealth-pulse 1.4s ease-in-out infinite; }
       .stealth-dots .sd2 { background: #ef9a4a; animation-delay: 0.2s; }
       .stealth-dots .sd3 { background: var(--accent); animation-delay: 0.4s; }
-      @media (max-width: 760px) { .stealth-banner { position: static; text-wrap: balance; } header { top: 0 !important; } }
-      @media (max-width: 520px) { .stealth-banner { position: static; font-size: 16px; padding: 8px 12px; line-height: 22px; text-wrap: balance; } header { top: 0 !important; } }
+      @media (max-width: 760px) { .stealth-banner { position: static; } header { top: 0 !important; } }
+      @media (max-width: 520px) { .stealth-banner { position: static; font-size: 16px; padding: 8px 12px; line-height: 22px; } header { top: 0 !important; } }
       header { position: sticky; top: 41px; z-index: 100; background: rgba(255, 250, 240, 0.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 2px dashed #e2d3b8; padding: 6px 0 7px; }
       nav { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
       nav .btn { margin-bottom: 5px; } /* room for the button shadow, so the space above and below looks equal */
@@ -96,8 +96,8 @@
       .hero { background: #ddeefa url(images/illustrations/hero-sky.jpg) center top / 100% auto repeat-y; padding: 80px 0 0; text-align: center; position: relative; }
       .hero { background-image: image-set(url(images/illustrations/hero-sky.webp) type("image/webp"), url(images/illustrations/hero-sky.jpg) type("image/jpeg")); }
       .hero-text { max-width: 1100px; margin: 0 auto; padding: 0 24px; }
-      .hero h1 { color: var(--fg); max-width: 1040px; margin: 0 auto 28px; font-size: 60px; text-wrap: balance; }
-      .hero .lead { font-size: 26px; max-width: 48ch; margin: 0 auto; text-wrap: balance; }
+      .hero h1 { color: var(--fg); max-width: 1040px; margin: 0 auto 28px; font-size: 60px; }
+      .hero .lead { font-size: 26px; max-width: 48ch; margin: 0 auto; }
       .hero .lead picture img { width: 42px; height: 42px; vertical-align: -8px; margin-left: 4px; animation: hero-pop 2s ease-in-out infinite; }
       @keyframes hero-pop { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.15); } }
       .hero-cta { margin-top: 36px; }
@@ -140,7 +140,7 @@
       .feature-card:nth-child(3n+2) .feature-icon { background: var(--tint-sage); }
       .feature-card:nth-child(3n) .feature-icon { background: var(--tint-gold); }
       .feature-icon svg { width: 40px; height: 40px; }
-      .feature-card h3 { margin-bottom: 14px; font-size: 24px; line-height: 1.25; text-wrap: balance; }
+      .feature-card h3 { margin-bottom: 14px; font-size: 24px; line-height: 1.25; }
       .feature-card p { font-size: 16px; line-height: 1.65; color: #5a5048; }
       .feature-icon svg[viewBox="0 0 24 24"] { stroke-width: 2; }
   
@@ -152,7 +152,7 @@
       .postcard-art { width: 100%; height: 100%; min-height: 360px; object-fit: cover; object-position: 50% 60%; background: #546b9b; display: block; border-right: 2px dashed #d8c9ad; }
       .postcard-body { padding: 56px 48px; display: flex; flex-direction: column; justify-content: center; position: relative; }
       .stamp { position: absolute; top: 22px; right: 22px; width: 64px; height: 76px; border: 2px dashed var(--accent); border-radius: 6px; display: flex; align-items: center; justify-content: center; rotate: 6deg; color: var(--accent); }
-      .postcard h2 { font-size: 40px; line-height: 1.2; margin: 0 0 8px; padding-right: 80px; text-wrap: balance; }
+      .postcard h2 { font-size: 40px; line-height: 1.2; margin: 0 0 8px; padding-right: 80px; }
       .postcard h2 .bell-animate { width: 50px; height: 50px; vertical-align: -10px; margin-left: 8px; }
       .bell-animate { animation: bell-ring 2s ease-in-out infinite; flex-shrink: 0; }
       @keyframes bell-ring { 0%, 100% { transform: rotate(0deg); } 10%, 30% { transform: rotate(12deg); } 20% { transform: rotate(-8deg); } }
@@ -265,7 +265,6 @@
       .legal .lead-in:has(+ p) { margin-bottom: 12px; }
       .legal .lead-in, .legal .or-email { line-height: 1.65; }
       .postcard h2 { padding-right: 48px; }
-      .faq summary { text-wrap: balance; }
       .faq { transition: background 0.2s; }
       @media (hover: hover) { .faq:hover { background: #f3efe6; } }
       .values { margin: 16px 0 0 !important; gap: 16px; }
@@ -287,8 +286,8 @@
       /* aria-disabled, not disabled, so the button keeps focus while sending */
       .btn-notify[aria-disabled="true"], .btn-notify[aria-disabled="true"]:hover, .btn-notify[aria-disabled="true"]:active { cursor: default; transform: none; background: var(--accent); box-shadow: 0 5px 0 0 var(--ink); }
       /* Failure message: the same 18px gap under the button as on Contact. The email address never wraps on its own */
-      #waitlist-fail { margin-top: 18px; text-wrap: pretty; scroll-margin-bottom: 16px; }
-      .form-error a { color: #9b4d2f; font-weight: 700; text-decoration: none; white-space: nowrap; }
+      #waitlist-fail { margin-top: 18px; scroll-margin-bottom: 16px; }
+      .form-error a { color: #9b4d2f; font-weight: 700; text-decoration: none; }
       @media (hover: hover) { .form-error a:hover { text-decoration: underline; } }
       /* Read by screen readers only */
       .visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
@@ -334,7 +333,7 @@
       @media (min-width: 769px) { .legal { padding: 64px 24px 96px; } }
       .legal .updated { font-size: 16px; }
       .legal p, .legal li { max-width: none; } /* text fills the column on every screen (26 December 2026) */
-      .legal .belief h3 { font-size: 24px; line-height: 1.25; text-wrap: balance; }
+      .legal .belief h3 { font-size: 24px; line-height: 1.25; }
       .uc-pct { color: var(--accent-active); }
       /* Thank-you messages: the same layout on both forms */
       .waitlist-thanks, .contact-thanks { width: 100%; text-align: center; padding: 24px 8px; }
@@ -366,7 +365,6 @@
       @media (min-width: 1024px) and (hover: none) and (pointer: coarse) { .features { grid-template-columns: repeat(2, 1fr); } } /* tablet sideways: two columns */
       .feature-card, .feature-card:hover { transform: none; box-shadow: var(--chunky); transition: none; }
       .feature-card p { color: var(--muted); }
-      .privacy { max-width: 34em; } /* consent line, 45 to 75 characters a line */
       .feature-icon svg[viewBox="0 0 24 24"] { stroke-width: 1.2; } /* 2px lines at 40px */
       /* Founder's choice: cards stay still; the icon bounces and wiggles while the card is hovered (computer only, off with reduced motion) */
       @keyframes icon-bounce {
@@ -425,9 +423,6 @@
           /* Labels, errors and the word counter line up with the box edges, as on most forms (founder decision, 26 December 2026) */
       .contact-form label, .contact-form .field-error, .waitlist-label, .waitlist-inline #waitlist-error { padding-left: 0; }
       .contact-form .word-count { padding-right: 0; }
-      /* Whole-site review (26 December 2026): no single words left alone on a last line */
-      main p, main li { text-wrap: pretty; }
-      .uc-desc { text-wrap: balance; }
       .waitlist-form .trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; } /* spam trap, hidden from people (26 December 2026) */
       /* Page buttons are the same size as the app's: 52px tall, at least 220px wide, 32px beside the words. The header button keeps its own size */
       main .btn, main .btn-notify, main .contact-form .btn { height: 52px; min-width: 220px; padding: 0 32px; }
@@ -459,7 +454,7 @@
   <section class="hero">
     <div class="hero-text">
       <h1>The future of language learning starts here with Yaglot!</h1>
-      <div class="lead"><span style="display:inline-block;text-wrap:balance">A new way to learn Mandarin.</span> <span style="display:inline-block">Coming soon! <picture><img src="images/illustrations/star.svg" alt="" width="32" height="32"></picture></span></div>
+      <div class="lead">A new way to learn Mandarin. Coming soon! <picture><img src="images/illustrations/star.svg" alt="" width="32" height="32"></picture></div>
     </div>
     <div class="scene">
       <picture><source srcset="images/illustrations/hero-sketch-900.webp 900w, images/illustrations/hero-sketch.webp 1774w" sizes="(max-width: 768px) 150vw, 100vw" type="image/webp"><img class="scene-art" src="images/illustrations/hero-sketch.jpg" width="1774" height="887" alt="" aria-hidden="true"></picture>
@@ -577,7 +572,7 @@
               if (this.dataset.ready) return;
               e.preventDefault();
               var box = document.getElementById('waitlist-fail');
-              box.innerHTML = navigator.onLine === false ? 'You seem to be offline. Check your connection and try again.' : 'Something went wrong. Try again or email us at&nbsp;<a href="mailto:hello@yaglot.com">hello@yaglot.com</a>.';
+              box.innerHTML = navigator.onLine === false ? 'You seem to be offline. Check your connection and try again.' : 'Something went wrong. Try again or email us at <a href="mailto:hello@yaglot.com">hello@yaglot.com</a>.';
               box.hidden = false;
               var tag = document.querySelector('script[src*="waitlist.js"]');
               if (tag) { var again = document.createElement('script'); again.src = tag.src; document.body.appendChild(again); }
@@ -670,7 +665,7 @@
     // Keep the copyright year current
     document.querySelectorAll('.copyright-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });
   </script>
-  <script src="/waitlist.js?v=2026-12-27b" defer></script>
+  <script src="/waitlist.js?v=2026-12-27c" defer></script>
   <script src="/visit.js?v=2026-12-26b" defer></script>
   <script src="/weather.js?v=2026-12-26" defer></script>
 </body>

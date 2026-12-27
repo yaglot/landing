@@ -34,7 +34,7 @@
   <meta name="apple-mobile-web-app-title" content="Yaglot">
   <link rel="manifest" href="/site.webmanifest?v=2">
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;700&family=Noto+Serif:wght@500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/blog/blog.css?v=2026-12-27d">
+  <link rel="stylesheet" href="/blog/blog.css?v=2026-12-27e">
 
 </head>
 <body ontouchstart="">
@@ -149,7 +149,7 @@
               if (this.dataset.ready) return;
               e.preventDefault();
               var box = document.getElementById('waitlist-fail');
-              box.innerHTML = navigator.onLine === false ? 'You seem to be offline. Check your connection and try again.' : 'Something went wrong. Try again or email us at&nbsp;<a href="mailto:hello@yaglot.com">hello@yaglot.com</a>.';
+              box.innerHTML = navigator.onLine === false ? 'You seem to be offline. Check your connection and try again.' : 'Something went wrong. Try again or email us at <a href="mailto:hello@yaglot.com">hello@yaglot.com</a>.';
               box.hidden = false;
               var tag = document.querySelector('script[src*="waitlist.js"]');
               if (tag) { var again = document.createElement('script'); again.src = tag.src; document.body.appendChild(again); }
@@ -234,7 +234,7 @@
     // Keep the copyright year current
     document.querySelectorAll('.copyright-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });
   </script>
-  <script src="/waitlist.js?v=2026-12-27b" defer></script>
+  <script src="/waitlist.js?v=2026-12-27c" defer></script>
   <script src="/visit.js?v=2026-12-26b" defer></script>
   <script src="/weather.js?v=2026-12-26" defer></script>
 </body>
