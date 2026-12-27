@@ -125,7 +125,7 @@ Phone reading text is 17px, Apple's reading size (founder decision, 26 December 
 | text-display | 40px / 1.15 (36px below 360px) | 48px / 1.15 | 60px / 1.15 | 60px / 1.15 | One per page (h1). Exception (founder decisions, 28 and 30 November 2026): on phone the profile name 'Chiawei Wang PhD' scales with the screen (28.8px at 320, 32.4px at 360, 35.1px at 390, at most 40px) so it stays on one line, and 'PhD' is always 0.76 of the name |
 | text-headline | 32px / 1.15 | 40px / 1.15 | 48px / 1.15 | 48px / 1.15 | Home section headings |
 | text-postcard | 32px / 1.2 | 40px / 1.2 | 40px / 1.2 | 40px / 1.2 | Waitlist heading |
-| text-title | 24px / 1.25 | 24px / 1.25 | 24px / 1.25 | 24px / 1.25 | Inner page headings, card titles, Mission beliefs (balanced so no short last line). On pages with cards (Mission, For organisations), section headings above cards are 32px / 1.15 with 48px above, so they stand out from the 24px card titles (founder decision, 28 November 2026) |
+| text-title | 24px / 1.25 | 24px / 1.25 | 24px / 1.25 | 24px / 1.25 | Inner page headings, card titles, Mission beliefs. On pages with cards (Mission, For organisations), section headings above cards are 32px / 1.15 with 48px above, so they stand out from the 24px card titles (founder decision, 28 November 2026) |
 | text-subtitle | 20px / 1.6 | 26px / 1.6 | 26px / 1.6 | 26px / 1.6 | Hero subtitle only |
 | text-standfirst | 22px / 1.4 serif | 24px / 1.4 serif | 24px / 1.4 serif | 24px / 1.4 serif | The opening line of a blog article only (founder decision, 30 November 2026) |
 | text-lead | 18px / 1.6 | 20px / 1.6 | 20px / 1.6 | 20px / 1.6 | Map section, construction page |
@@ -381,7 +381,7 @@ Our mission and For organisations keep their pictures and lists of points with i
 
 ## Whole-site review fixes (26 December 2026)
 
-- Paragraphs and list items use `text-wrap: pretty` so no single word sits alone on a last line; the 404 intro is balanced.
+- **All text wraps naturally** (founder decision, 27 December 2026): a line fills its space and breaks only when it must, and one word alone on the last line is fine. Never use `text-wrap: balance` or `pretty`, non-breaking spaces or manual line breaks to even out lines. This replaces every earlier rule about short last lines.
 - Home hero subtitle: each sentence keeps together ('A new way to learn Mandarin. / Coming soon!').
 - Every inner page ends with a back link, including the profile ('← Back to our team', 48px below 'Find him on'). The profile's top back link is 17px with a 48px tap area on phone, like the others.
 - Under construction: the picture comes before the back link, so the back link is last.
@@ -780,7 +780,6 @@ Nine text sizes: 14, 16, 18, 20, 24, 32, 40, 48, 60 (plus the hero subtitle at 2
 
 - Headings at weight 500, tight line height (1.1 to 1.25)
 - Body line height 1.6 (feature cards 1.65)
-- Long headings use balanced wrapping so lines stay even
 
 ---
 
@@ -959,7 +958,7 @@ A visual designer checked every page at 1440, 1024, 768, 390 and 360. Rules that
 - **Reading width:** paragraphs and lists on inner pages stop at about 66 characters a line (superseded, see section 2)
 - **Intro spacing:** 20px from the squiggle to the intro line (or 'Last updated'), then 40px to the first content on every inner page (12px when a normal paragraph follows, as on Careers)
 - **Waitlist heading:** room for the stamp is 48px (40px on phone), so the heading wraps over fewer lines
-- **FAQ questions** balance their lines so no word sits alone; FAQ cards turn slightly darker on hover
+- FAQ cards turn slightly darker on hover
 - **FAQ cards** sit 16px under their heading with 16px between cards
 - **Page titles** use line spacing 1.15 everywhere; intro lines 1.65 like the paragraphs; the base h3 size is 24
 - **Tablet edges:** inner page text lines up with the logo at 768

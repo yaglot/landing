@@ -67,8 +67,8 @@
       .stealth-dots .stealth-dot { width: 9px; height: 9px; margin: 0; background: #f6c453; animation: stealth-pulse 1.4s ease-in-out infinite; }
       .stealth-dots .sd2 { background: #ef9a4a; animation-delay: 0.2s; }
       .stealth-dots .sd3 { background: var(--accent); animation-delay: 0.4s; }
-      @media (max-width: 760px) { .stealth-banner { position: static; text-wrap: balance; } header { top: 0 !important; } }
-      @media (max-width: 520px) { .stealth-banner { position: static; font-size: 16px; padding: 8px 12px; line-height: 22px; text-wrap: balance; } header { top: 0 !important; } }
+      @media (max-width: 760px) { .stealth-banner { position: static; } header { top: 0 !important; } }
+      @media (max-width: 520px) { .stealth-banner { position: static; font-size: 16px; padding: 8px 12px; line-height: 22px; } header { top: 0 !important; } }
       @media (prefers-reduced-motion: reduce) { .uc-heading, .uc-desc, .uc-bar { animation: none; } }
       header { position: sticky; top: 41px; z-index: 100; background: rgba(255, 250, 240, 0.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 2px dashed #e2d3b8; padding: 6px 0 7px; }
       nav { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
@@ -232,7 +232,6 @@
       .legal .lead-in:has(+ p) { margin-bottom: 12px; }
       .legal .lead-in, .legal .or-email { line-height: 1.65; }
       .postcard h2 { padding-right: 48px; }
-      .faq summary { text-wrap: balance; }
       .faq { transition: background 0.2s; }
       @media (hover: hover) { .faq:hover { background: #f3efe6; } }
       .values { margin: 16px 0 0 !important; gap: 16px; }
@@ -290,7 +289,7 @@
       @media (min-width: 769px) { .legal { padding: 64px 24px 96px; } }
       .legal .updated { font-size: 16px; }
       .legal p, .legal li { max-width: none; } /* text fills the column on every screen (26 December 2026) */
-      .legal .belief h3 { font-size: 24px; line-height: 1.25; text-wrap: balance; }
+      .legal .belief h3 { font-size: 24px; line-height: 1.25; }
       .uc-pct { color: var(--accent-active); }
       /* Thank-you messages: the same layout on both forms */
       .waitlist-thanks, .contact-thanks { width: 100%; text-align: center; padding: 24px 8px; }
@@ -337,9 +336,6 @@
           /* Labels, errors and the word counter line up with the box edges, as on most forms (founder decision, 26 December 2026) */
       .contact-form label, .contact-form .field-error, .waitlist-label, .waitlist-inline #waitlist-error { padding-left: 0; }
       .contact-form .word-count { padding-right: 0; }
-      /* Whole-site review (26 December 2026): no single words left alone on a last line */
-      main p, main li { text-wrap: pretty; }
-      .uc-desc { text-wrap: balance; }
 </style>
 </head>
 <body ontouchstart="">

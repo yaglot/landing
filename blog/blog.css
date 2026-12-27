@@ -34,8 +34,8 @@
       .stealth-dots .stealth-dot { width: 9px; height: 9px; margin: 0; background: #f6c453; animation: stealth-pulse 1.4s ease-in-out infinite; }
       .stealth-dots .sd2 { background: #ef9a4a; animation-delay: 0.2s; }
       .stealth-dots .sd3 { background: var(--accent); animation-delay: 0.4s; }
-      @media (max-width: 760px) { .stealth-banner { position: static; text-wrap: balance; } header { top: 0 !important; } }
-      @media (max-width: 520px) { .stealth-banner { position: static; font-size: 16px; padding: 8px 12px; line-height: 22px; text-wrap: balance; } header { top: 0 !important; } }
+      @media (max-width: 760px) { .stealth-banner { position: static; } header { top: 0 !important; } }
+      @media (max-width: 520px) { .stealth-banner { position: static; font-size: 16px; padding: 8px 12px; line-height: 22px; } header { top: 0 !important; } }
       @media (prefers-reduced-motion: reduce) { .uc-heading, .uc-desc, .uc-bar { animation: none; } }
       header { position: sticky; top: 41px; z-index: 100; background: rgba(255, 250, 240, 0.94); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-bottom: 2px dashed #e2d3b8; padding: 6px 0 7px; }
       nav { display: flex; justify-content: space-between; align-items: center; gap: 24px; }
@@ -199,7 +199,6 @@
       .legal .lead-in:has(+ p) { margin-bottom: 12px; }
       .legal .lead-in, .legal .or-email { line-height: 1.65; }
       .postcard h2 { padding-right: 48px; }
-      .faq summary { text-wrap: balance; }
       .faq { transition: background 0.2s; }
       @media (hover: hover) { .faq:hover { background: #f3efe6; } }
       .values { margin: 16px 0 0 !important; gap: 16px; }
@@ -257,7 +256,7 @@
       @media (min-width: 769px) { .legal { padding: 64px 24px 96px; } }
       .legal .updated { font-size: 16px; }
       .legal .faq p, .legal .values li, .contact-form p { max-width: none; }
-      .legal .belief h3 { font-size: 24px; line-height: 1.25; text-wrap: balance; }
+      .legal .belief h3 { font-size: 24px; line-height: 1.25; }
       .uc-pct { color: var(--accent-active); }
       /* Thank-you messages: the same layout on both forms */
       .waitlist-thanks, .contact-thanks { width: 100%; text-align: center; padding: 24px 8px; }
@@ -286,7 +285,7 @@
       .postcard-art { width: 100%; height: 100%; min-height: 360px; object-fit: cover; object-position: 50% 60%; background: #546b9b; display: block; border-right: 2px dashed #d8c9ad; }
       .postcard-body { padding: 56px 48px; display: flex; flex-direction: column; justify-content: center; position: relative; }
       .stamp { position: absolute; top: 22px; right: 22px; width: 64px; height: 76px; border: 2px dashed var(--accent); border-radius: 6px; display: flex; align-items: center; justify-content: center; rotate: 6deg; color: var(--accent); }
-      .postcard h2 { font-size: 40px; line-height: 1.2; margin: 0 0 8px; padding-right: 80px; text-wrap: balance; }
+      .postcard h2 { font-size: 40px; line-height: 1.2; margin: 0 0 8px; padding-right: 80px; }
       .postcard h2 .bell-animate { width: 50px; height: 50px; vertical-align: -10px; margin-left: 8px; }
       .bell-animate { animation: bell-ring 2s ease-in-out infinite; flex-shrink: 0; }
       @keyframes bell-ring { 0%, 100% { transform: rotate(0deg); } 10%, 30% { transform: rotate(12deg); } 20% { transform: rotate(-8deg); } }
@@ -316,11 +315,10 @@
       }
       .postcard h2 { padding-right: 48px; }
       .btn-notify[aria-disabled="true"], .btn-notify[aria-disabled="true"]:hover, .btn-notify[aria-disabled="true"]:active { cursor: default; transform: none; background: var(--accent); box-shadow: 0 5px 0 0 var(--ink); }
-      #waitlist-fail { margin-top: 18px; text-wrap: pretty; scroll-margin-bottom: 16px; }
-      .form-error a { color: #9b4d2f; font-weight: 700; text-decoration: none; white-space: nowrap; }
+      #waitlist-fail { margin-top: 18px; scroll-margin-bottom: 16px; }
+      .form-error a { color: #9b4d2f; font-weight: 700; text-decoration: none; }
       @media (hover: hover) { .form-error a:hover { text-decoration: underline; } }
       .waitlist-thanks h3:focus { outline: none; }
-      .privacy { max-width: 34em; } /* consent line, 45 to 75 characters a line */
       /* Waitlist: visible label, box above the button on phone and tablet, side by side on computer */
       .waitlist-label { display: block; font-size: 16px; font-weight: 700; color: var(--fg); margin: 24px 0 8px; padding-left: 18px; }
       .waitlist-inline { flex-direction: column; margin-top: 0; }
@@ -347,7 +345,7 @@
       .post-art { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-bottom: 2px solid var(--ink); }
       .post-body { padding: 24px 24px 28px; }
       .post-theme { display: inline-block; font-size: 16px; font-weight: 700; color: #4a5a36; background: #e8edda; border-radius: 999px; padding: 4px 12px; margin: 0 0 12px; }
-      .legal .post-card h2, .legal .post-card h3 { font-size: 24px; line-height: 1.25; margin: 0 0 8px; color: var(--fg); text-wrap: balance; }
+      .legal .post-card h2, .legal .post-card h3 { font-size: 24px; line-height: 1.25; margin: 0 0 8px; color: var(--fg); }
       .legal .post-date { font-size: 16px; color: #6f6e68; margin: 0 0 10px; }
       .legal .post-summary { font-size: 17px; color: var(--muted); margin: 0; }
       @media (min-width: 769px) { .legal .post-summary { font-size: 18px; } }
@@ -371,7 +369,7 @@
       .legal .more-posts .btn { color: var(--accent-on); }
       @media (hover: hover) { .legal .more-posts .btn:hover { text-decoration: none; } }
       /* An article's opening line: a short serif stand-first, larger than the body */
-      .legal .article-lead { font-family: var(--font-display); font-weight: 500; font-size: 22px; line-height: 1.4; color: var(--fg); margin: 0 0 20px; text-wrap: pretty; }
+      .legal .article-lead { font-family: var(--font-display); font-weight: 500; font-size: 22px; line-height: 1.4; color: var(--fg); margin: 0 0 20px; }
       @media (min-width: 769px) { .legal .article-lead { font-size: 24px; } }
       .legal p, .legal li { max-width: none; } /* text fills the column on every screen, so right edges line up (26 December 2026) */
       /* Section headings above a list of points are bigger than the point titles, as on Our mission (founder decision, 28 November 2026) */
@@ -384,7 +382,7 @@
       .belief:nth-child(3n+2) .belief-icon { background: var(--tint-sage); }
       .belief:nth-child(3n) .belief-icon { background: var(--tint-gold); }
       .belief-icon svg { width: 32px; height: 32px; }
-      .legal .belief h3 { font-family: var(--font-display); font-weight: 500; font-size: 24px; line-height: 1.25; color: var(--fg); margin: 4px 0 6px; text-wrap: balance; }
+      .legal .belief h3 { font-family: var(--font-display); font-weight: 500; font-size: 24px; line-height: 1.25; color: var(--fg); margin: 4px 0 6px; }
       .legal .belief p { margin: 0; }
       @media (max-width: 768px) { .belief { gap: 16px; } .belief-icon { width: 48px; height: 48px; } .belief-icon svg { width: 26px; height: 26px; } }
       .more-sec { background: var(--bg); padding: 8px 16px 88px; }
@@ -428,9 +426,6 @@
       /* Labels, errors and the word counter line up with the box edges, as on most forms (founder decision, 26 December 2026) */
       .contact-form label, .contact-form .field-error, .waitlist-label, .waitlist-inline #waitlist-error { padding-left: 0; }
       .contact-form .word-count { padding-right: 0; }
-      /* Whole-site review (26 December 2026): no single words left alone on a last line */
-      main p, main li { text-wrap: pretty; }
-      .uc-desc { text-wrap: balance; }
 
 /* Whole-site review 2 (26 December 2026): back link at the end of each article */
 .waitlist-sec .article-end { padding: 0 24px; }
