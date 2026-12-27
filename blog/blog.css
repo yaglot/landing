@@ -442,3 +442,4 @@
       /* Page buttons are the same size as the app's: 52px tall, at least 220px wide, 32px beside the words. The header button keeps its own size */
       main .btn, main .btn-notify, main .contact-form .btn { height: 52px; min-width: 220px; padding: 0 32px; }
       main .waitlist-inline input, main .contact-form input, main .contact-form select { height: 52px; }
+      .word-part { color: #34497a; font-weight: 700; } /* soft navy highlighted words, as on the FAQs page */
