@@ -418,6 +418,7 @@ A name or email address over 50 characters, spaces included, is almost always a 
 ## Button sizes (27 December 2026)
 
 - Buttons on the page match the app: 52px tall, at least 220px wide, 32px beside the words, 19px bold (founder decision). One rule at the end of each page's styles sets it (blog pages: `blog.css`), and boxes in forms are 52px tall on phone too.
+- A page's one main button ('Get in touch', 'See more stories', 'Go to the home page') is 360px wide and centred on tablets and computers, and fills the width on phones (up to 520px), the same rule as the app (founder decision, 27 December 2026). Form buttons fill the width on phones and stay lined up with their boxes on computers.
 - 'Join the waitlist' in the header keeps its own size.
 - A small choice inside a paragraph, such as 'turn counting off', is a `.text-link` button that looks like a link, never a big button.
 
