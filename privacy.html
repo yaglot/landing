@@ -143,12 +143,11 @@
       .legal a { font-weight: 700; text-decoration: none; }
       @media (hover: hover) { .legal a:hover { text-decoration: underline; } }
       .legal .uc-back { margin-top: 40px; }
-      /* 'Don't count my visits' switch */
       .btn-olive { background: #5f7146; }
       .btn-olive:active { background: #45532f; }
-      .count-switch { margin: 8px 0 28px; }
-      .count-switch .btn[hidden] { display: none; }
-      .legal .count-note { font-size: 16px; margin: 10px 0 0; min-height: 1.65em; }
+      .legal .count-note { margin: 0 0 12px; }
+      .legal .count-note:empty { margin: 0; }
+      #count-line[hidden] { display: none; }
       @media (max-width: 768px) {
         .legal { padding: 44px 16px 64px; }
         .legal h1 { font-size: 40px; }
@@ -338,6 +337,12 @@
       /* Whole-site review (26 December 2026): no single words left alone on a last line */
       main p, main li { text-wrap: pretty; }
       .uc-desc { text-wrap: balance; }
+      /* 'Turn counting off': a small action that looks like a link */
+      .legal .text-link { display: inline; padding: 0; border: 0; background: none; font: inherit; font-weight: 700; color: var(--link, #9b4d2f); cursor: pointer; }
+      @media (hover: hover) { .legal .text-link:hover { text-decoration: underline; text-decoration-color: #5f7146; text-decoration-thickness: 2px; text-underline-offset: 3px; } }
+      .legal .text-link:active { text-decoration: underline; text-decoration-color: #5f7146; text-decoration-thickness: 2px; text-underline-offset: 3px; }
+      .legal .text-link:focus-visible { outline: 3px solid var(--accent-active); outline-offset: 3px; }
+      @media (max-width: 1180px), (pointer: coarse) { .legal .text-link { padding: 10px 0; margin: -10px 0; } }
 </style>
 </head>
 <body ontouchstart="">
@@ -387,10 +392,8 @@
           <li>the date and time</li>
         </ul>
         <p>This doesn't use cookies. We don't use it to find out who you are, and we never match it to your waitlist or contact details. If your browser asks websites not to track you, we don't count your visit.</p>
-        <div class="count-switch">
-          <button type="button" class="btn btn-primary btn-olive" id="count-switch">Don't count my visits</button>
-          <p class="count-note" id="count-note" role="status"></p>
-        </div>
+        <p id="count-line"><span id="count-text">If you'd rather we didn't count your visits,</span> <button type="button" class="text-link" id="count-switch">turn counting off</button>.</p>
+        <p class="count-note" id="count-note" role="status"></p>
 
         <p>When you join our waitlist:</p>
         <ul>
@@ -541,19 +544,20 @@
     document.querySelectorAll('.copyright-year').forEach(function (el) { el.textContent = new Date().getFullYear(); });
   </script>
   <script>
-    // 'Don't count my visits': saves or removes the single 'yaglot-notrack' note that visit.js and weather.js read
+    // 'Turn counting off': saves or removes the single 'yaglot-notrack' note that visit.js and weather.js read
     (function () {
-      var btn = document.getElementById('count-switch'), note = document.getElementById('count-note');
+      var btn = document.getElementById('count-switch'), line = document.getElementById('count-line'), text = document.getElementById('count-text'), note = document.getElementById('count-note');
       if (!btn) return;
       var store; try { store = window.localStorage; store.getItem('x'); } catch (e) { store = null; }
       var gpc = navigator.doNotTrack === '1' || navigator.globalPrivacyControl === true;
       function show(said) {
         var off = store && store.getItem('yaglot-notrack') === '1';
-        btn.textContent = off ? 'Count my visits again' : "Don't count my visits";
-        note.textContent = !said ? '' : off ? "Done. We won't count your visits in this browser." : 'Done. We count your visits again.';
+        text.textContent = off ? "We're not counting your visits in this browser. If you change your mind," : "If you'd rather we didn't count your visits,";
+        btn.textContent = off ? 'turn counting back on' : 'turn counting off';
+        note.textContent = said ? 'Done.' : '';
       }
-      if (!store) { btn.hidden = true; return; }
-      if (gpc) { btn.hidden = true; note.textContent = "Your browser asks websites not to track you, so we don't count your visits."; return; }
+      if (!store) { line.hidden = true; return; }
+      if (gpc) { line.hidden = true; note.textContent = "Your browser asks websites not to track you, so we don't count your visits."; return; }
       btn.addEventListener('click', function () {
         if (store.getItem('yaglot-notrack') === '1') store.removeItem('yaglot-notrack'); else store.setItem('yaglot-notrack', '1');
         show(true);

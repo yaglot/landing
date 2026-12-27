@@ -357,6 +357,9 @@
       /* Whole-site review (26 December 2026): no single words left alone on a last line */
       main p, main li { text-wrap: pretty; }
       .uc-desc { text-wrap: balance; }
+      /* Page buttons are the same size as the app's: 52px tall, at least 220px wide, 32px beside the words. The header button keeps its own size */
+      main .btn, main .btn-notify, main .contact-form .btn { height: 52px; min-width: 220px; padding: 0 32px; }
+      main .waitlist-inline input, main .contact-form input, main .contact-form select { height: 52px; }
 </style>
 </head>
 <body ontouchstart="">
