@@ -146,15 +146,15 @@ Buttons use 19px bold because WCAG counts 19px bold as large text, which lets cr
 
 ## 4. Logo
 
-The logo is the oracle bone tree symbol beside 'Yaglot' in Noto Serif Bold, both accent #b85c38.
+The logo is the cream oracle bone tree symbol in a terracotta circle beside 'Yaglot' in Noto Serif Bold, circle and name both accent #b85c38 (founder decision, 30 December 2026: it stands out more. Before that, the terracotta symbol had no circle).
 
-The nine logo files live in images/brand and are listed in Part B (Logo). The header uses yaglot_name_with_symbol.png (648 by 220px, with 48px of transparent space on every side). On hover (and on keyboard focus) a hand-drawn olive (#5f7146) squiggle, the same shape as the heading squiggles, draws itself under the logo in 0.5s; with reduced motion it appears at once. A symbol twirl, a hop and a bigger wiggle were tried first.
+The nine logo files live in images/brand and are listed in Part B (Logo). The header uses yaglot_circle_with_name.png (716 by 226px, with 48px of transparent space on the left, right and top and 24px below). On hover (and on keyboard focus) a hand-drawn olive (#5f7146) squiggle, the same shape as the heading squiggles, draws itself under the logo in 0.5s; with reduced motion it appears at once. A symbol twirl, a hop and a bigger wiggle were tried first.
 
 | Token | Phone | Tablet upright | Tablet sideways | Computer | Rule |
 |---|---|---|---|---|---|
-| logo-height | 52px | 72px | 72px | 72px | 46px below 375px (founder decision) |
-| logo-width | 153px | 212px | 212px | 212px | 135px below 375px |
-| logo-visible | 35px | 48px | 48px | 48px | Height of the drawing itself (31px below 375px) |
+| logo-height | 48px | 72px | 72px | 72px | 43px below 375px, so 'Join the waitlist' keeps one line beside the wider logo |
+| logo-width | 152px | 228px | 228px | 228px | 136px below 375px |
+| logo-visible | 33px | 49px | 49px | 49px | Height of the drawing itself (29px below 375px) |
 | logo-clear | 9px | 12px | 12px | 12px | A quarter of the visible height, every side. The file's transparent edge covers it |
 | logo-min | 24px visible | 24px visible | 24px visible | 24px visible | About 36px image height. Smaller, use the circle |
 | icon-min | 16px | 16px | 16px | 16px | Circle icon, browser tab |
@@ -262,7 +262,7 @@ Each component has one job and behaves the same wherever it appears.
 | Component | Phone | Tablet upright | Tablet sideways | Computer | Rule |
 |---|---|---|---|---|---|
 | Sticky banner | 60px, scrolls away | 41px tall, sticks | 41px tall, sticks | 41px tall, sticks | Sticks only above 760px, where it fits on one line. On short screens (600px tall or less, such as 400% zoom or a phone or small tablet held sideways) it scrolls away |
-| Header | 79px tall, 152px below 360px | 87px tall | 87px tall | 87px tall | Logo (section 4) on the left links home, 'Join the waitlist' on the right, at least 16px apart on phone. Sticks under the banner. When space runs short the button's side padding shrinks evenly, never its words. If the words still do not fit, as with wider text spacing at 360 to 390px, they wrap and the button grows taller instead of spilling out. Normal view keeps one line, so the header stays 79px. Below 360px the button sits under the logo and the header scrolls away. The button lines up with the logo drawing, not the image box (the file has a 10px transparent edge at 46px tall), and there is 22px of clear space above the drawing, between the drawing and the button, and below the button's shadow. On short screens (600px tall or less) the header scrolls away at every width |
+| Header | 79px tall, 150px below 360px | 87px tall | 87px tall | 87px tall | Logo (section 4) on the left links home, 'Join the waitlist' on the right, at least 16px apart on phone. Sticks under the banner. When space runs short the button's side padding shrinks evenly, never its words. If the words still do not fit, as with wider text spacing at 360 to 390px, they wrap and the button grows taller instead of spilling out. Normal view keeps one line, so the header stays 79px. Below 360px the button sits under the logo and the header scrolls away. The button lines up with the logo drawing, not the image box (the file has a 9px transparent edge at 43px tall), and there is 22px of clear space above the drawing, between the drawing and the button, and below the button's shadow. On short screens (600px tall or less) the header scrolls away at every width |
 | Button | 52px tall, at least 220px wide, 32px side padding (space-6) | 52px tall, at least 220px wide, 32px side padding (space-6) | 52px tall, at least 220px wide, 32px side padding (space-6) | 52px tall, at least 220px wide, 32px side padding (space-6) | text-button, the same size as the app (founder decision, 27 December 2026). Form buttons fill the width on phone. The header button is the one exception, so it fits beside the logo: 48px tall with 16px side padding on phone, 52px with 24px elsewhere |
 | Text box and Topic | 52px tall | 52px tall | 52px tall | 52px tall | Match the button height. 16px inside on the left and right (space-4), no padding top or bottom. Contact boxes use text-body-lg on tablet and computer |
 | Message box | 220px tall | 220px tall | 220px tall | 220px tall | About 8 lines, so a short message can be reread without scrolling (founder decision, 11 December 2026). People can drag it taller |
@@ -344,7 +344,7 @@ The Blog lives at /blog/ (founder decision, 28 November 2026: called 'Blog', lin
 - **Article page:** '← Back to the blog', the theme label, the h1 title with the terracotta squiggle under it (like every page title), the byline 'By Dr Chiawei Wang' (links to his profile) · the date, one 16:9 picture with alt text, then the body at text-body-lg with h2 section headings at 32px (bigger than the point titles, as on Our mission), every paragraph capped at 40em (720px), the same rule as every other page (founder decision, 30 November 2026) so its right edge lines up with the picture, with short h2 subheads. Articles are 600 to 900 words in short paragraphs. The header button jumps to the waitlist on the same page. Inside an article there is no 'Join the waitlist' line or button: the header button and the postcard are enough. The closing section points readers to the waitlist form at the end of the page with a bold text link. An article opens with a short stand-first in serif (Noto Serif 500, 22px phone, 24px from 769px, near-black). A list of points uses the mission page's icon and words (tinted blob icons, serif heading, body below), never plain bullets (founder decisions, 30 November 2026).
 - **End of each article:** the home waitlist postcard with the same fields and consent line (no new data), then 'More from the blog' with two or three related article cards once there are others, then '← Back to the blog', lined up with the top back link, 48px below. The byline wraps naturally on the narrowest phones (founder decision, 26 December 2026).
 - **For Google and sharing:** each page has its own title, description, canonical link (matching its og:url), Open Graph and Twitter tags and preview picture (JPEG under 250KB, with og:image:type). A square picture, like the profile photo, uses the small 'summary' card. The Open Graph and Twitter tags are written in the page's HTML, never added by JavaScript, so X, Facebook and LinkedIn can read them, and the Twitter tags repeat the Open Graph values with the large picture card. Articles carry BlogPosting structured data (author, date, picture, publisher) and the Blog page carries Blog structured data. Every page is in sitemap.xml and every article is in the RSS feed at /blog/feed.xml.
-- **Article pictures:** each article has its own hand-drawn picture in the illustration palette, saved as WebP with a JPEG fallback at 1280 by 720 so the Chinese text looks the same on every device. A 1200 by 630 social version adds the title and logo on cream and is the article's link preview (Meet Yaglot: `meet-yaglot-social-v8.jpg`, rebuilt on 7 December 2026 after the pinyin was given more space below the characters, saved as JPEG on 25 December 2026, and given the founder's new picture on 27 December 2026, where the first piece says 'You alright?' instead of 'Hello', matching the home phrase card; the article and blog card use `meet-yaglot-sketch-v2`; older `v6.png` and `v7.jpg` kept for posts already shared). When a title has two parts ('Meet Yaglot, starting with Mandarin'), the page title, heading and feed keep the second part lower case after the comma. On social images, where the second part becomes its own subtitle line, it starts with a capital ('Meet Yaglot' above 'Starting with Mandarin') (founder decision, 1 December 2026). The founder also gets a 1080 by 1350 version for Instagram (not on the site).
+- **Article pictures:** each article has its own hand-drawn picture in the illustration palette, saved as WebP with a JPEG fallback at 1280 by 720 so the Chinese text looks the same on every device. A 1200 by 630 social version adds the title and logo on cream and is the article's link preview (Meet Yaglot: `meet-yaglot-social-v9.jpg` with the circle logo since 30 December 2026; the scene was rebuilt on 7 December 2026 after the pinyin was given more space below the characters, saved as JPEG on 25 December 2026, and given the founder's new picture on 27 December 2026, where the first piece says 'You alright?' instead of 'Hello', matching the home phrase card; the article and blog card use `meet-yaglot-sketch-v2`; older `v6.png` and `v7.jpg` kept for posts already shared). When a title has two parts ('Meet Yaglot, starting with Mandarin'), the page title, heading and feed keep the second part lower case after the comma. On social images, where the second part becomes its own subtitle line, it starts with a capital ('Meet Yaglot' above 'Starting with Mandarin') (founder decision, 1 December 2026). The founder also gets a 1080 by 1350 version for Instagram (not on the site).
 - **Adding an article:** computer and phone boards on the canvas's 'Blog' page, under a title with its date and name; the first page keeps only the Blog and Article templates (founder decision, 30 November 2026). Then one small pull request with the new page in /blog/, its card at the top of the Blog page (and in its structured data), its sitemap entry and its feed item. Before it goes live, the facts, Mandarin and pinyin are checked and nothing confidential appears.
 
 ## 8. Page patterns and content
@@ -454,7 +454,7 @@ Say 'Our first course teaches Mandarin' or 'starting with Mandarin', never 'for 
 
 - The waitlist's Page column shows the page someone was reading just before, for example '/ from /mission', worked out from the browser's referrer at sign-up. Nothing is stored on the device. Privacy notice 26.14 lists it.
 - visit.js, waitlist.js and blog.css load with ?v=date, like weather.js. Change the date whenever the file changes, so phones fetch the new copy at once.
-- The logo has width="212" height="72" so the header never jumps while it loads.
+- The logo has width="228" height="72" so the header never jumps while it loads.
 
 ## Home and FAQ wording (founder decisions, 25 December 2026)
 
@@ -648,16 +648,16 @@ The site uses a hand-drawn, felt-tip doodle style. This section is the summary; 
 - Footer copyright year fills in automatically
 
 **Logo**
-- Oracle bone tree symbol (甲骨文) beside the name 'Yaglot' in Noto Serif Bold (700), both terracotta `#b85c38`
+- Cream oracle bone tree symbol (甲骨文) in a terracotta circle beside the name 'Yaglot' in Noto Serif Bold (700), circle and name both `#b85c38`
 - The symbol's lines are 1.3 × thicker than the original drawing so it holds its own next to the bold name
 - Icon shape: a terracotta circle with the cream symbol, used for the browser tab icons (`favicon.ico`, `favicon.svg`, `favicon-96x96.png`) and `images/brand/yaglot_circle.png` (the circle on a transparent background)
 - Phone home-screen and app icons (`apple-touch-icon.png`, `web-app-manifest-*.png`) stay full squares, because phones cut them into their own rounded or circle shape
 - Icon links (in `index.html`, `construction.html` and `site.webmanifest`) end in a version tag, currently `?v=2`. Raise the number whenever an icon file changes, so browsers fetch the new icons instead of showing their saved copies
-- Social preview picture: `images/social-preview-v5.jpg` (1200 × 630, redrawn from the paler Light sketchbook level 2 hero on 5 December 2026, saved as a 119KB JPEG on 25 December 2026 because WhatsApp drops big previews; `social-preview-v4.png` kept for posts already shared, older copies removed): the logo and 'Language learning that makes sense' (no exclamation mark; was 'Language learning, reimagined!' until 4 December 2026) above the hero scene; not a logo file. To refresh a cached preview, give the picture a new file name, and keep a copy under the old name so posts already shared still show a picture
+- Social preview picture: `images/social-preview-v6.jpg` (1200 × 630, the circle logo since 30 December 2026; `social-preview-v5.jpg` kept for posts already shared; the scene was redrawn from the paler Light sketchbook level 2 hero on 5 December 2026, saved as a 119KB JPEG on 25 December 2026 because WhatsApp drops big previews; `social-preview-v4.png` kept for posts already shared, older copies removed): the logo and 'Language learning that makes sense' (no exclamation mark; was 'Language learning, reimagined!' until 4 December 2026) above the hero scene; not a logo file. To refresh a cached preview, give the picture a new file name, and keep a copy under the old name so posts already shared still show a picture
 - The nine logo files, all in `images/brand/` (names use underscores, `_`):
-  - `yaglot_name_with_symbol.png`: terracotta symbol and name, transparent (the header logo)
+  - `yaglot_name_with_symbol.png`: terracotta symbol and name, transparent (the header logo until 30 December 2026)
   - `yaglot_circle.png`: the circle on its own, transparent
-  - `yaglot_circle_with_name.png`: circle and terracotta name, transparent
+  - `yaglot_circle_with_name.png`: circle and terracotta name, transparent (the main logo and the header logo)
   - `yaglot_name_on_terracotta_with_symbol.png`: cream symbol and name on terracotta
   - `yaglot_name_on_terracotta.png`: cream name on terracotta
   - `yaglot_name.png`: terracotta name only, transparent
@@ -767,7 +767,7 @@ Nine text sizes: 14, 16, 18, 20, 24, 32, 40, 48, 60 (plus the hero subtitle at 2
 
 | Element | Computer | Phone |
 |---|---|---|
-| Logo height | 72 | 52 (46 under 375px wide) |
+| Logo height | 72 | 48 (43 under 375px wide) |
 | Doodle star beside the subtitle | 42 | 32 |
 | Bell beside the waitlist heading | 50 | 40 |
 | Monkey tiles (all three equal) | 140 | 112 (88 at 480px and below) |
@@ -821,7 +821,7 @@ Buttons press down on hover (`translateY(3px)`, shadow 2px) and fully on click (
 - 'Join the waitlist' buttons: terracotta `#b85c38` background, cream text, 2px ink border, `--wobble` corners, weight 700, 16px (superseded, see section 3)
 - Every other button ('Send message', 'Get in touch' and future ones): the same, but olive `#5f7146` (class `btn-olive`; pressed `#45532f`), so 'Join the waitlist' stays the one terracotta action
 - Button sizes: see 'Button sizes (27 December 2026)'. The waitlist email box matches the button height
-- Header: logo 72px tall on computer (52px on phone, 46px on screens narrower than 375px). Computer has 6px of padding above and 7px below (the logo image has a little transparent space of its own); phone has 12px above and below. The button keeps 5px of room underneath for its shadow. The visible space above and below is equal: 14px on computer, 12px on phone. The bar is 87px tall on computer and 79px on phone
+- Header: logo 72px tall on computer (48px on phone, 43px on screens narrower than 375px). Computer has 6px of padding above and 7px below (the logo image has a little transparent space of its own); phone has 12px above and below. The button keeps 5px of room underneath for its shadow. The visible space above and below is equal: 14px on computer, 12px on phone. The bar is 87px tall on computer and 79px on phone
 - Text: 'Join the waitlist'
 
 ##### Phrase cards (hero)
@@ -834,7 +834,7 @@ Buttons press down on hover (`translateY(3px)`, shadow 2px) and fully on click (
 
 ##### Header
 - Sticky under the banner, cream frosted background (`rgba(255,250,240,0.94)` + blur), dashed bottom border
-- Logo left (72px tall, 52px on phones, 46px under 375px wide), button right; a squiggle draws under the logo on hover, and the logo takes you back to the top
+- Logo left (72px tall, 48px on phones, 43px under 375px wide), button right; a squiggle draws under the logo on hover, and the logo takes you back to the top
 
 ##### Waitlist postcard
 - Two halves: night-market picture and form; stacks on screens 1024px and below
@@ -902,7 +902,7 @@ Buttons press down on hover (`translateY(3px)`, shadow 2px) and fully on click (
 |---|---|
 | 1024px and above | Phrase cards float in the hero sky; map beside text; postcard side by side |
 | Below 1024px | Phrase cards grouped above the hero picture (picture at 7:2) (superseded on phones, see section 6); map above text; postcard stacked |
-| 768px and below | Smaller text sizes, one-column feature cards, full-width button, two-column footer, 52px logo (46px under 375px) |
+| 768px and below | Smaller text sizes, one-column feature cards, full-width button, two-column footer, 48px logo (43px under 375px) |
 | 760px and below | Banner no longer sticky |
 | 520px and below | Smaller banner text |
 | 360px | Smallest checked width (superseded, see section 2); no sideways scrolling at any size |
