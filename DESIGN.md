@@ -382,7 +382,6 @@ Our mission and For organisations keep their pictures and lists of points with i
 ## Whole-site review fixes (26 December 2026)
 
 - **All text wraps naturally** (founder decision, 27 December 2026): a line fills its space and breaks only when it must, and one word alone on the last line is fine. Never use `text-wrap: balance` or `pretty`, non-breaking spaces or manual line breaks to even out lines. This replaces every earlier rule about short last lines.
-- Home hero subtitle: each sentence keeps together ('A new way to learn Mandarin. / Coming soon!').
 - Every inner page ends with a back link, including the profile ('← Back to our team', 48px below 'Find him on'). The profile's top back link is 17px with a 48px tap area on phone, like the others.
 - Under construction: the picture comes before the back link, so the back link is last.
 - Terms show 'Version 26.11, last updated 18 November 2026', the same pattern as the Privacy notice.
@@ -460,7 +459,7 @@ Say 'Our first course teaches Mandarin' or 'starting with Mandarin', never 'for 
 
 - 'Can I get a refund?' sits last in Plans and prices (founder decision, 27 December 2026): full refund within 14 days of paying, then cancel at any time and keep learning until the plan ends; App Store and Google Play purchases are refunded by them. 'contact us' opens the contact form with the topic Account chosen, which asks for the email address on their Yaglot account. It must match the app's refund wording. The app's Help page links to /faqs#refund, which opens this answer and scrolls to it, so never change the id; if the question is renamed, tell the App chat. Any question with an id works the same way. Before launch, add refunds to the terms and have a lawyer check both.
 - An answer with two paragraphs has 12px between them.
-- Hero subtitle: 'A new way to learn Mandarin. Coming soon!' with the star doodle.
+- Hero subtitle: 'We're transforming the way you learn languages!' with the star doodle (founder decision, 30 December 2026; the banner above already names Mandarin and says 'Coming soon!'. From 25 December it was 'A new way to learn Mandarin. Coming soon!').
 - Feature cards keep to about 20 words each, so they read quickly on a phone.
 - FAQ 'What does Yaglot mean?': 'Ya' means you, and 'glot' comes from the Greek word for tongue, which also means language.
 - The FAQs also answer 'Should I choose Traditional or Simplified?', 'Will I learn to speak and understand?' and 'What will Yaglot be like to use?' (the last one says we'll share it closer to launch).
