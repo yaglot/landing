@@ -509,7 +509,7 @@ Add '?topic=' and the topic's name to a contact link to pick it, with '%20' for 
 - No Oxford comma unless the sentence is unclear without it.
 - Avoid colons in sentences. Use lists or two sentences.
 - No invented numbers or claims, no prices and nothing confidential.
-- Page names are in sentence case when they stand alone (page title, heading, footer link: 'Privacy notice', 'Terms and conditions'), and all lower case inside a sentence: 'Read our privacy notice', 'See our page for organisations' (founder decisions, 26 December 2026).
+- Page names are in sentence case when they stand alone (page title, heading, footer link: 'Privacy notice', 'Terms and conditions'), and all lower case inside a sentence: 'Read our privacy notice', 'Read our terms and conditions', 'See our page for organisations' (founder decisions, 26 December 2026; capitals in sentences were tried and turned down on 30 December 2026).
 - Waitlist offers say 'Be first to hear about early access and launch offers', never 'exclusive price' (founder decision, 25 December 2026).
 
 ## 9. Accessibility
