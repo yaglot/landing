@@ -385,6 +385,7 @@ Our mission and For organisations keep their pictures and lists of points with i
 - Every inner page ends with a back link, including the profile ('← Back to our team', 48px below 'Find him on'). The profile's top back link is 17px with a 48px tap area on phone, like the others.
 - Under construction: the picture comes before the back link, so the back link is last.
 - Terms show 'Version 26.11, last updated 18 November 2026', the same pattern as the Privacy notice.
+- The registered office is written 'Lytchett House, 13 Freeland Park, Wareham Road, Poole, BH16 6FA, United Kingdom' in the Privacy notice and Terms (founder decision, 30 December 2026). Adding the building name kept the same version numbers, as the meaning didn't change.
 - Profile 'Find him on' icons keep their own LinkedIn blue and ORCID green (founder decision, 26 December 2026, replacing the grey tried the same day).
 - Blog: cards start on the left even with fewer than three posts; the row fills as posts are added (founder decision, 26 December 2026, replacing centring tried the same day).
 
