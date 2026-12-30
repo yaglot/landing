@@ -10,7 +10,7 @@
   <meta property="og:description" content="Why Yaglot exists and what we believe about learning languages, starting with Mandarin.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://yaglot.com/mission">
-  <meta property="og:image" content="https://yaglot.com/images/social-preview-v5.jpg">
+  <meta property="og:image" content="https://yaglot.com/images/social-preview-v6.jpg">
   <meta property="og:image:alt" content="Yaglot, language learning that makes sense. Two young travellers walk past a temple, mountains, a fast train and a tall tower.">
   <meta property="og:site_name" content="Yaglot">
   <meta property="og:locale" content="en_GB">
@@ -20,7 +20,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Our mission | Yaglot">
   <meta name="twitter:description" content="Why Yaglot exists and what we believe about learning languages, starting with Mandarin.">
-  <meta name="twitter:image" content="https://yaglot.com/images/social-preview-v5.jpg">
+  <meta name="twitter:image" content="https://yaglot.com/images/social-preview-v6.jpg">
   <meta name="twitter:image:alt" content="Yaglot, language learning that makes sense. Two young travellers walk past a temple, mountains, a fast train and a tall tower.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -78,7 +78,7 @@
       .logo-link { display: flex; align-items: center; text-decoration: none; transition: transform 0.2s; }
       /* A hand-drawn squiggle draws itself under the logo on hover or keyboard focus (appears at once with reduced motion) */
       .logo-link { position: relative; }
-      .logo-doodle { position: absolute; left: 7.4%; width: 85.2%; top: 88%; height: 13%; overflow: visible; color: #5f7146; pointer-events: none; }
+      .logo-doodle { position: absolute; left: 6.7%; width: 86.6%; top: 88%; height: 13%; overflow: visible; color: #5f7146; pointer-events: none; }
       .logo-doodle { opacity: 0; clip-path: inset(-50% 100% -50% 0); transition: clip-path 0.5s ease-out, opacity 0.1s; }
       .logo-link:focus-visible .logo-doodle { opacity: 1; clip-path: inset(-50% 0 -50% 0); }
       @media (hover: hover) { .logo-link:hover .logo-doodle { opacity: 1; clip-path: inset(-50% 0 -50% 0); } }
@@ -111,7 +111,7 @@
         h1 { font-size: 40px; }
         h2 { font-size: 32px; }
         .container { padding: 0 16px; }
-        .logo-img { height: 52px; }
+        .logo-img { height: 48px; }
         footer .footer-content { grid-template-columns: 1fr 1fr; }
         header { top: 41px; padding: 12px 0; }
         .btn { height: 48px; padding: 0 18px; }
@@ -119,12 +119,12 @@
         nav .btn { min-width: 0; } /* when space runs out the side padding shrinks evenly, the words stay whole and centred */
         @media (max-width: 359px) {
           /* 'Join the waitlist' sits under the logo and the header scrolls away */
-          header { position: static; padding: 12px 0 22px; }
+          header { position: static; padding: 13px 0 22px; }
           nav { flex-direction: column; align-items: flex-start; gap: 17px; }
           html { scroll-padding-top: 12px; }
-          /* The logo file has a 10px transparent edge at 46px tall, so the button moves in 10px to line up with the drawing.
+          /* The logo file has a 9px transparent edge at 43px tall, so the button moves in 9px to line up with the drawing.
              22px of clear space above the drawing, between the drawing and the button, and below the button's shadow */
-          nav .btn { margin-left: 10px; }
+          nav .btn { margin-left: 9px; }
         }
       }
 
@@ -259,7 +259,7 @@
       .legal .belief h3 { font-family: var(--font-display); font-weight: 500; font-size: 20px; line-height: 1.3; color: var(--fg); margin: 4px 0 6px; }
       .legal .belief p { margin: 0; }
       @media (max-width: 768px) { .belief { gap: 16px; } .belief-icon { width: 48px; height: 48px; } .belief-icon svg { width: 26px; height: 26px; } }
-      @media (max-width: 374px) { .logo-img { height: 46px; } }
+      @media (max-width: 374px) { .logo-img { height: 43px; } }
 
       /* Final pass (18 November 2026). Phone first: phone values come first, then tablet (769px up) and computer (1024px up) */
       :root { --link: #9b4d2f; }
@@ -363,7 +363,7 @@
     <div class="container">
       <nav>
         <a href="./" class="logo-link">
-          <img src="images/brand/yaglot_name_with_symbol.png" alt="Yaglot" class="logo-img" height="72" width="212"><svg class="logo-doodle" viewBox="0 0 120 14" preserveAspectRatio="none" fill="none" aria-hidden="true" focusable="false"><path d="M2 9 q 9 -8 18 0 t 18 0 t 18 0 t 18 0 t 18 0 t 18 0" stroke="currentColor" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
+          <img src="images/brand/yaglot_circle_with_name.png" alt="Yaglot" class="logo-img" height="72" width="228"><svg class="logo-doodle" viewBox="0 0 120 14" preserveAspectRatio="none" fill="none" aria-hidden="true" focusable="false"><path d="M2 9 q 9 -8 18 0 t 18 0 t 18 0 t 18 0 t 18 0 t 18 0" stroke="currentColor" stroke-width="3" stroke-linecap="round" vector-effect="non-scaling-stroke"/></svg>
         </a>
         <a href="./#waitlist" class="btn btn-primary">Join the waitlist</a>
       </nav>
