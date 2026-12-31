@@ -166,10 +166,8 @@
       .contact-form [aria-invalid="true"] { border-color: var(--accent-active); box-shadow: 0 0 0 4px rgba(131, 63, 38, 0.18); }
       .contact-thanks { text-align: center; padding: 24px 8px; }
       .contact-thanks h2 { margin: 0 0 8px; color: var(--fg); }
-      .legal .or-email { font-size: 18px; line-height: 1.6; margin-top: 40px; }
       @media (max-width: 768px) {
         .legal .lead-in { font-size: 17px; }
-        .legal .or-email { font-size: 17px; }
         .contact-form { padding: 24px 18px 22px; }
         .contact-form .two-up { grid-template-columns: 1fr; }
         .contact-form .btn { justify-self: stretch; text-align: center; }
@@ -247,7 +245,7 @@
       .legal .faq p, .legal .values li, .contact-form p { max-width: none; }
       .legal .updated, .legal .lead-in { margin: 20px 0 40px; }
       .legal .lead-in:has(+ p) { margin-bottom: 12px; }
-      .legal .lead-in, .legal .or-email { line-height: 1.65; }
+      .legal .lead-in { line-height: 1.65; }
       .postcard h2 { padding-right: 48px; }
       .faq { transition: background 0.2s; }
       @media (hover: hover) { .faq:hover { background: #f3efe6; } }
@@ -410,7 +408,7 @@
       <div class="legal-inner">
         <h1>Contact us</h1>
         <svg class="squiggle left" viewBox="0 0 120 14" fill="none" aria-hidden="true"><path d="M2 9 q 9 -8 18 0 t 18 0 t 18 0 t 18 0 t 18 0 t 18 0" stroke="currentColor" stroke-width="3" stroke-linecap="round"></path></svg>
-        <p class="lead-in">We'd love to hear whatever is on your mind. We aim to reply within 3 working days.</p>
+        <p class="lead-in">We'd love to hear whatever is on your mind. Send us a message here or email us at <a href="mailto:hello@yaglot.com">hello@yaglot.com</a>. We aim to reply within 3 working days.</p>
 
         <form class="contact-form" id="contact-form" novalidate>
           <div class="two-up">
@@ -456,8 +454,6 @@
           <p class="visually-hidden" id="cf-status" role="status"></p>
           <p class="form-fail" id="cf-fail" role="alert" hidden></p>
         </form>
-
-        <p class="or-email">Or email us at <a href="mailto:hello@yaglot.com">hello@yaglot.com</a>.</p>
 
         <p class="uc-back"><a href="./"><span aria-hidden="true">←</span> Back to the home page</a></p>
       </div>
