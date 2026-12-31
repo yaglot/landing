@@ -427,12 +427,6 @@
       .contact-form label, .contact-form .field-error, .waitlist-label, .waitlist-inline #waitlist-error { padding-left: 0; }
       .contact-form .word-count { padding-right: 0; }
 
-/* Whole-site review 2 (26 December 2026): back link at the end of each article */
-.waitlist-sec .article-end { padding: 0 24px; }
-@media (min-width: 1024px) { .waitlist-sec .article-end { max-width: 768px; } } /* 720px column plus its 24px edges, so it lines up with the top back link */
-.waitlist-sec .article-end .uc-back { margin: 48px 0 0; }
-.waitlist-sec:has(.article-end) { padding-bottom: 64px; }
-@media (max-width: 768px) { .waitlist-sec .article-end { padding: 0 16px; } }
 .waitlist-form .trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; } /* spam trap, hidden from people (26 December 2026) */
       /* Page buttons are the same size as the app's: 52px tall, at least 220px wide, 32px beside the words. The header button keeps its own size */
       main .btn, main .btn-notify, main .contact-form .btn { height: 52px; min-width: 220px; padding: 0 32px; }
