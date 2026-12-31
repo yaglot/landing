@@ -57,6 +57,7 @@
       .btn-primary:active { background: var(--accent-active); transform: translateY(5px); box-shadow: none; }
 
       /* Footer */
+      .wave { display: block; width: 100%; height: 72px; }
       .footer-wave { display: block; width: 100%; height: 72px; background: var(--bg); }
       footer { background: var(--fg); color: var(--surface); padding: 24px 0 30px; }
       footer .footer-content { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 30px; margin-bottom: 30px; }
@@ -172,7 +173,7 @@
         .uc-heading { font-size: 40px; }
         .uc-desc { font-size: 18px; }
         .uc-back a { font-size: 17px; }
-        .footer-wave { height: 40px; }
+        .wave, .footer-wave { height: 40px; }
         .squiggle { width: 96px; height: 12px; }
       }
       @media (max-width: 480px) {
@@ -427,12 +428,6 @@
       .contact-form label, .contact-form .field-error, .waitlist-label, .waitlist-inline #waitlist-error { padding-left: 0; }
       .contact-form .word-count { padding-right: 0; }
 
-/* Whole-site review 2 (26 December 2026): back link at the end of each article */
-.waitlist-sec .article-end { padding: 0 24px; }
-@media (min-width: 1024px) { .waitlist-sec .article-end { max-width: 768px; } } /* 720px column plus its 24px edges, so it lines up with the top back link */
-.waitlist-sec .article-end .uc-back { margin: 48px 0 0; }
-.waitlist-sec:has(.article-end) { padding-bottom: 64px; }
-@media (max-width: 768px) { .waitlist-sec .article-end { padding: 0 16px; } }
 .waitlist-form .trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; } /* spam trap, hidden from people (26 December 2026) */
       /* Page buttons are the same size as the app's: 52px tall, at least 220px wide, 32px beside the words. The header button keeps its own size */
       main .btn, main .btn-notify, main .contact-form .btn { height: 52px; min-width: 220px; padding: 0 32px; }
